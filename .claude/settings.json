@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python captacao.py *)",
+      "Bash(py captacao.py *)",
+      "Bash(python3 captacao.py *)",
+      "Read(./trabalho/**)",
+      "Edit(./trabalho/**)"
+    ]
+  }
+}

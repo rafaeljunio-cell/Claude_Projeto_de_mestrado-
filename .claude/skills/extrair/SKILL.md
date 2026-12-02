@@ -1,0 +1,86 @@
+---
+description: Extrai os dados de sORFs/miPEPs dos artigos da pasta do Google Drive respondendo, uma a uma, às perguntas geradas pelo pipeline, e monta os resultados. Use quando o pesquisador pedir para extrair, captar ou processar artigos.
+argument-hint: "[artigos separados por vírgula, ou vazio para todos os pendentes]"
+allowed-tools: Bash(python captacao.py *) Bash(py captacao.py *) Bash(python3 captacao.py *) Read Write Glob Grep Task Agent
+---
+
+# Extração de artigos (captação)
+
+Você faz a captação dos dados, mas **não gera conteúdo**: responde perguntas específicas,
+uma por vez, copiando do artigo ou escolhendo entre opções. O código em Python decide o
+que entra no banco e descarta qualquer resposta que não esteja literalmente no PDF.
+
+Artigos pedidos: $ARGUMENTS (vazio = todos os pendentes)
+
+## Passo 1: preparar as perguntas (Python, sem IA)
+
+Na raiz do projeto, rode:
+
+```
+python captacao.py preparar
+```
+
+Se `$ARGUMENTS` não estiver vazio, acrescente `--only $ARGUMENTS`. No Windows, se `python`
+não existir, use `py`. A última linha diz quais artigos estão `PENDENTES`. Se nenhum,
+pule para o passo 4.
+
+## Passo 2: responder às perguntas de cada artigo pendente
+
+Para cada artigo pendente, leia `trabalho/<artigo>/perguntas.json`. Responda a CADA item
+de `perguntas`, na ordem, um de cada vez:
+
+- **literal**: copie a resposta e a frase de onde ela saiu, **exatamente** como estão no
+  `contexto` da pergunta. Se o contexto não bastar, procure em `trabalho/<artigo>/texto.md`
+  (use Grep). Se a informação não estiver escrita, use `null` nos dois. Nunca use
+  conhecimento próprio, nunca resuma, traduza, complete ou corrija o texto.
+- **escolha**: responda com **uma** das `opcoes`, exatamente como listada. Para perguntas de
+  coluna, olhe o cabeçalho e as linhas de exemplo no `contexto`; se nenhuma coluna contém o
+  que se pede, escolha `NENHUMA`.
+- **lista** (nomes de ORFs/peptídeos descritos individualmente, como miPEP165a): copie cada
+  nome exatamente; lista vazia se o artigo não descreve nenhum individualmente.
+
+Depois da pergunta de nomes, para cada nome encontrado responda os `modelos_orf`, trocando
+`<NOME>` pelo nome no `id` e na pergunta, procurando o nome em `texto.md`.
+
+Grave `trabalho/<artigo>/respostas.json` neste formato (um objeto por `id`):
+
+```json
+{
+  "respostas": {
+    "campo:P1:species": {"resposta": "Zea mays", "trecho": "frase completa copiada do texto"},
+    "tabela:P1:Data_Sheet_1.xlsx::sORFs:tem_orfs": {"escolha": "SIM"},
+    "tabela:P1:Data_Sheet_1.xlsx::sORFs:coluna:Start": {"escolha": "start"},
+    "orfs:P1:nomes": {"respostas": ["miPEP165a"]},
+    "orf:P1:miPEP165a:associated_mirna": {"resposta": "pri-miR165a", "trecho": "..."}
+  }
+}
+```
+
+Não pule perguntas: uma pergunta sem resposta vira NA no banco.
+
+## Passo 3: conferência independente
+
+Para cada artigo respondido, chame o subagente **conferente** (ferramenta Agent, também chamada Task), passando
+só o nome da pasta `trabalho/<artigo>`. Ele trabalha com contexto limpo, revisa cada
+resposta contra o texto e grava `trabalho/<artigo>/conferencia.json`. Não mostre a ele o
+seu raciocínio nem diga quais respostas acha duvidosas.
+
+## Passo 4: montar os resultados (Python, sem IA)
+
+Na raiz do projeto, rode:
+
+```
+python captacao.py montar
+```
+
+(com `--only $ARGUMENTS` se houver). O comando confere cada resposta no PDF, copia as
+linhas das planilhas, padroniza, valida (Biopython, NCBI) e grava tudo em `_resultados/`,
+na pasta do Drive, e em `public/data/` se `publicar_no_site` estiver ligado.
+
+## Passo 5: relatar
+
+Leia `_resultados/relatorio.md` (o caminho aparece no fim da saída do `montar`) e diga ao
+pesquisador, em poucas linhas: quantas sORFs por artigo, quantas ok/aviso/erro, a
+concordância do conferente, as respostas descartadas por não estarem no PDF e as
+perguntas que ficaram sem resposta. Lembre que, para o site mostrar os dados novos, é
+preciso enviar `public/data/` ao GitHub.

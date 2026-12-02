@@ -1,0 +1,208 @@
+"""Ponte entre o pipeline e o Claude Code.
+
+Nesta versão quem faz a captação é o Claude Code, no seu computador. O fluxo
+tem três passos, e só o do meio usa IA:
+
+1. `preparar`  (Python, sem IA) lê cada artigo da pasta do Google Drive e
+   escreve em trabalho/<artigo>/ as perguntas do pipeline, exatamente as
+   mesmas que um modelo local receberia: uma por campo do artigo, uma por
+   coluna do banco em cada planilha, com o trecho do texto ou a prévia da
+   tabela que interessa a cada uma.
+2. `/extrair`  (Claude Code) responde às perguntas uma a uma, só copiando do
+   texto ou escolhendo entre as opções, e grava trabalho/<artigo>/respostas.json.
+   Um subagente conferente, com contexto limpo, revisa cada resposta e grava
+   conferencia.json.
+3. `montar`    (Python, sem IA) aplica as respostas: confere cada trecho no
+   PDF (o que não estiver lá é descartado), copia as linhas das planilhas,
+   padroniza, valida (Biopython, NCBI) e grava os resultados no Drive e no site.
+
+Assim o Claude Code nunca escreve uma linha do banco diretamente: ele só
+responde perguntas, e o código decide o que entra.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import time
+from pathlib import Path
+
+from .consulta import Choice, LiteralList, Literal_
+from .extract import extract_article
+from .ingest import list_articles, load_article
+from .llm import LLM
+
+ORF_FIELD_QUESTIONS = [
+    ("associated_mirna", "Qual pri-miRNA ou miRNA codifica o {nome}?"),
+    ("original_evidence", "Como a tradução ou a atividade do {nome} foi comprovada (método)?"),
+    ("functional_information", "Qual efeito ou função biológica o artigo atribui ao {nome}?"),
+    ("tissue_or_cell", "Em qual tecido ou tipo de célula o {nome} foi estudado?"),
+]
+
+INSTRUCTIONS = (
+    "Responda cada pergunta separadamente, na ordem. Não gere texto: "
+    "para tipo 'literal', copie a resposta e a frase de onde ela saiu exatamente como estão no "
+    "contexto (ou em texto.md), ou use null se não estiver escrito; para 'escolha', use uma das "
+    "opções exatamente como listada; para 'lista', copie os nomes exatamente. Depois de responder "
+    "a pergunta de nomes de ORFs, responda os 'modelos_orf' para cada nome encontrado."
+)
+
+
+def folder_hash(folder: Path) -> str:
+    h = hashlib.sha256()
+    for p in sorted(folder.rglob("*")):
+        if p.is_file() and not p.name.startswith("."):
+            st = p.stat()
+            h.update(f"{p.relative_to(folder)}|{st.st_size}|{int(st.st_mtime)}".encode())
+    return h.hexdigest()[:16]
+
+
+def _kind(model_cls) -> str:
+    return {Literal_: "literal", Choice: "escolha", LiteralList: "lista"}.get(model_cls, "outro")
+
+
+def _split(user: str) -> tuple[str, str]:
+    text = user.removeprefix("Pergunta: ")
+    q, _, ctx = text.partition("\n\n")
+    return q.strip(), ctx.strip()
+
+
+class RecordingLLM(LLM):
+    """Anota cada pergunta que o pipeline faria, sem responder nada."""
+
+    provider = "gravador"
+
+    def __init__(self):
+        super().__init__(model="nenhum")
+        self.questions: list[dict] = []
+
+    def structured(self, task, system, user, model_cls, schema=None):
+        q, ctx = _split(user)
+        item = {"id": task, "tipo": _kind(model_cls), "pergunta": q, "contexto": ctx}
+        if schema and "enum" in json.dumps(schema):
+            item["opcoes"] = schema["properties"]["escolha"]["enum"]
+        self.questions.append(item)
+        if model_cls is Choice:  # "SIM" para que as perguntas de coluna também sejam anotadas
+            return Choice(escolha="SIM" if task.endswith(":tem_orfs") else "NENHUMA")
+        return model_cls()
+
+
+def preparar(articles_dir: Path, work_dir: Path, only: set[str] | None = None, force: bool = False) -> list[dict]:
+    """Escreve trabalho/<artigo>/{perguntas.json, texto.md}. Devolve um resumo por artigo."""
+    work_dir.mkdir(parents=True, exist_ok=True)
+    summary = []
+    for folder in list_articles(articles_dir):
+        if only and folder.name not in only:
+            continue
+        art = load_article(folder)
+        dest = work_dir / art.artigo
+        dest.mkdir(parents=True, exist_ok=True)
+        h = folder_hash(folder)
+        qfile = dest / "perguntas.json"
+        answered = (dest / "respostas.json").exists()
+        if qfile.exists() and not force:
+            try:
+                if json.loads(qfile.read_text(encoding="utf-8")).get("hash") == h:
+                    summary.append({"artigo": art.artigo, "estado": "respondido" if answered else "pendente",
+                                    "perguntas": None})
+                    continue
+            except json.JSONDecodeError:
+                pass
+        rec = RecordingLLM()
+        extract_article(art, rec)
+        data = {
+            "artigo": art.artigo, "pasta": str(folder), "hash": h,
+            "gerado_em": time.strftime("%Y-%m-%d %H:%M"),
+            "arquivo_principal": art.main_file,
+            "instrucoes": INSTRUCTIONS,
+            "formato_respostas": {
+                "literal": {"resposta": "texto copiado ou null", "trecho": "frase completa copiada ou null"},
+                "escolha": {"escolha": "uma das opcoes"},
+                "lista": {"respostas": ["nome copiado", "..."]},
+            },
+            "perguntas": rec.questions,
+            "modelos_orf": [{"id": f"orf:{art.artigo}:<NOME>:{campo}", "tipo": "literal",
+                             "pergunta": q.replace("{nome}", "<NOME>")} for campo, q in ORF_FIELD_QUESTIONS],
+        }
+        qfile.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+        (dest / "texto.md").write_text(
+            art.full_text + "".join(f"\n\n===== {k} =====\n{v}" for k, v in art.supp_text.items()),
+            encoding="utf-8")
+        if answered and not force:
+            (dest / "respostas.json").rename(dest / f"respostas.antigo.{int(time.time())}.json")
+        summary.append({"artigo": art.artigo, "estado": "pendente", "perguntas": len(rec.questions)})
+    return summary
+
+
+def _default(model_cls, schema):
+    if model_cls is Choice:
+        opts = (schema or {}).get("properties", {}).get("escolha", {}).get("enum", [])
+        return {"escolha": "NENHUMA" if "NENHUMA" in opts else ("NAO" if "NAO" in opts else "INCERTO")}
+    if model_cls is LiteralList:
+        return {"respostas": []}
+    return {"resposta": None, "trecho": None}
+
+
+class ReplayLLM(LLM):
+    """Devolve as respostas que o Claude Code gravou em respostas.json."""
+
+    provider = "claude-code"
+
+    def __init__(self, work_dir: Path):
+        super().__init__(model="respostas.json")
+        self.work_dir = Path(work_dir)
+        self.answers: dict = {}
+        self.missing: dict[str, list[str]] = {}
+        self.current = ""
+
+    def use_article(self, artigo: str) -> None:
+        self.current = artigo
+        f = self.work_dir / artigo / "respostas.json"
+        if not f.exists():
+            raise RuntimeError(f"{artigo}: falta trabalho/{artigo}/respostas.json. Rode /extrair no Claude Code.")
+        data = json.loads(f.read_text(encoding="utf-8"))
+        self.answers = data.get("respostas", data)
+        self.missing[artigo] = []
+
+    def reviewer_for(self, artigo: str):
+        f = self.work_dir / artigo / "conferencia.json"
+        return ReplayReviewer(f) if f.exists() else None
+
+    def structured(self, task, system, user, model_cls, schema=None):
+        ans = self.answers.get(task)
+        self.usage["calls"] += 1
+        if ans is None:
+            self.missing.setdefault(self.current, []).append(task)
+            ans = _default(model_cls, schema)
+        try:
+            return model_cls.model_validate(ans)
+        except Exception:
+            self.missing.setdefault(self.current, []).append(f"{task} (formato inválido)")
+            return model_cls.model_validate(_default(model_cls, schema))
+
+
+class ReplayReviewer(LLM):
+    """Vereditos do subagente conferente (conferencia.json)."""
+
+    provider = "claude-code-conferente"
+
+    def __init__(self, path: Path):
+        super().__init__(model="conferencia.json")
+        data = json.loads(Path(path).read_text(encoding="utf-8"))
+        self.verdicts = data.get("vereditos", data)
+
+    @staticmethod
+    def answer_id(task: str) -> str:
+        # conferir:A:campo:F -> campo:A:F ; conferir:A:T:coluna:F -> tabela:A:T:coluna:F ;
+        # conferir:A:orf:N:F -> orf:A:N:F
+        rest = task.removeprefix("conferir:")
+        art, _, tail = rest.partition(":")
+        if tail.startswith("campo:"):
+            return f"campo:{art}:{tail.removeprefix('campo:')}"
+        if tail.startswith("orf:"):
+            return f"orf:{art}:{tail.removeprefix('orf:')}"
+        return f"tabela:{art}:{tail}"
+
+    def structured(self, task, system, user, model_cls, schema=None):
+        v = str(self.verdicts.get(self.answer_id(task), "INCERTO")).upper()
+        return Choice(escolha=v if v in ("CONFIRMA", "DISCORDA", "INCERTO") else "INCERTO")

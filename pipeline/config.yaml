@@ -1,0 +1,37 @@
+# Configuração da captação com o Claude Code.
+# Edite só os valores depois dos dois-pontos e salve.
+
+# Pasta do Google Drive com os artigos (uma subpasta por artigo, com o PDF e o
+# material suplementar). Com o "Google Drive para computador" instalado, ela
+# aparece como uma pasta comum. Exemplos:
+#   Windows: G:/Meu Drive/Mestrado/artigos
+#   Mac:     /Users/seu_nome/Library/CloudStorage/GoogleDrive-seu_email/Meu Drive/Mestrado/artigos
+pasta_artigos: "G:/Meu Drive/Mestrado/artigos"
+
+# Onde salvar os resultados (relatório, tabelas, fila de revisão).
+# Vazio = uma pasta "_resultados" dentro da pasta dos artigos, no próprio Drive.
+pasta_resultados: ""
+
+# Código genético usado para traduzir e conferir as sequências (tabela do NCBI):
+# 1 = padrão (núcleo de plantas e fungos), 11 = plastídeos, 4 = mitocôndria de fungos...
+tabela_genetica: 1
+
+# Conferências no NCBI (Biopython/Entrez; precisa de internet):
+#   - espécie -> TaxID, linhagem e reino (planta ou fungo) no NCBI Taxonomy
+#   - DOI -> PMID no PubMed, conferindo o título; completa a citação se faltar
+#   - acessos GEO/SRA/BioProject citados no artigo: confere se existem
+#   - genoma: com "assembly_ncbi: GCF_..." no meta.yaml do artigo, confere a
+#     sequência de cada ORF nas coordenadas, na mesma versão do genoma do artigo
+conferir_ncbi: true
+ncbi_email: ""          # obrigatório para usar o NCBI (seu e-mail)
+ncbi_api_key: ""        # opcional, gratuita em ncbi.nlm.nih.gov/account (deixa mais rápido)
+ncbi_max_sequencias: 50 # ORFs conferidas no genoma por artigo
+
+# Atualizar os dados do site (public/data) com os artigos processados.
+publicar_no_site: true
+
+# Conferir DOI no Crossref e sequências no Ensembl (precisa de internet).
+conferir_online: false
+
+# Processar só alguns artigos (nomes das subpastas separados por vírgula). Vazio = todos.
+artigos: ""

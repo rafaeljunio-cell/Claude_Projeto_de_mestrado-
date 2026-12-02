@@ -1,0 +1,21 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# pipeline de extração
+__pycache__/
+*.pyc
+.pytest_cache/
+output/.cache/
+
+# captação com o Claude Code (perguntas, texto e respostas de cada artigo)
+trabalho/
