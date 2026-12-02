@@ -164,6 +164,39 @@ class ReplayLLM(LLM):
         self.answers = data.get("respostas", data)
         self.missing[artigo] = []
 
+    def answers_table(self, art, reviewer=None):
+        """Tabela (CSV) com cada pergunta, a resposta dada, se ela está no PDF e o veredito."""
+        import pandas as pd
+
+        from .validate import _squash
+
+        corpus = _squash(art.full_text + "\n" + "\n".join(art.supp_text.values()))
+        qfile = self.work_dir / art.artigo / "perguntas.json"
+        perguntas = {}
+        if qfile.exists():
+            for q in json.loads(qfile.read_text(encoding="utf-8")).get("perguntas", []):
+                perguntas[q["id"]] = q
+        verdicts = getattr(reviewer, "verdicts", {}) if reviewer is not None else {}
+        rows = []
+        for qid in list(perguntas) + [k for k in self.answers if k not in perguntas]:
+            a = self.answers.get(qid)
+            q = perguntas.get(qid, {})
+            if a is None:
+                resp, trecho, no_pdf = "", "", "sem resposta"
+            elif "escolha" in a:
+                resp, trecho, no_pdf = a["escolha"], "", "não se aplica"
+            elif "respostas" in a:
+                resp, trecho, no_pdf = "; ".join(a["respostas"]), "", \
+                    ("sim" if all(_squash(n) in corpus for n in a["respostas"]) else "não")
+            else:
+                resp, trecho = a.get("resposta") or "", a.get("trecho") or ""
+                no_pdf = "vazio" if not resp else ("sim" if _squash(resp) in corpus else "não (descartada)")
+            rows.append({"id": qid, "tipo": q.get("tipo", ""), "pergunta": q.get("pergunta", ""),
+                         "resposta": resp, "trecho": trecho, "resposta_no_pdf": no_pdf,
+                         "veredito_conferente": verdicts.get(qid, "")})
+        return pd.DataFrame(rows, columns=["id", "tipo", "pergunta", "resposta", "trecho",
+                                           "resposta_no_pdf", "veredito_conferente"])
+
     def reviewer_for(self, artigo: str):
         f = self.work_dir / artigo / "conferencia.json"
         return ReplayReviewer(f) if f.exists() else None

@@ -116,6 +116,22 @@ def process_article(folder: Path, llm, llm2, vocab: Vocab, args, unmapped: set) 
         "avisos_extracao": ext.warnings, "flags_artigo": pflags,
     }, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    # CSVs do artigo, além dos JSON: as sORFs com o resultado da validação e,
+    # na captação pelo Claude Code, cada pergunta com a resposta e o veredito.
+    tabela = export.to_frame(recs).merge(
+        pd.DataFrame(qc_rows)[["chave", "status", "nivel_evidencia", "flags", "mensagens"]]
+        .rename(columns={"status": "status_qc", "flags": "flags_qc", "mensagens": "mensagens_qc"}),
+        on="chave", how="left")
+    tabela.to_csv(out_dir / f"{art.artigo}_sorfs.csv", index=False, encoding="utf-8-sig")
+    if hasattr(llm, "answers_table"):
+        llm.answers_table(art, llm2).to_csv(out_dir / f"{art.artigo}_respostas.csv",
+                                             index=False, encoding="utf-8-sig")
+        import shutil
+        for name in ("respostas.json", "conferencia.json"):  # cópia para a trilha de auditoria
+            src = llm.work_dir / art.artigo / name
+            if src.exists():
+                shutil.copy2(src, out_dir / name)
+
     article_row = {
         "artigo": art.artigo,
         "paper_title": art.meta.get("paper_title") or paper.paper_title or NA,
@@ -136,29 +152,42 @@ def process_article(folder: Path, llm, llm2, vocab: Vocab, args, unmapped: set) 
 
 
 def write_report(results, out: Path, usage: dict, model: str):
-    lines = ["# Relatório da extração", "", f"Modelo: `{model}`  ",
-             f"Chamadas à API: {usage['calls']} (cache: {usage['cached']}), "
-             f"tokens de entrada: {usage['input_tokens']:,}, saída: {usage['output_tokens']:,}", ""]
-    lines += ["| artigo | ORFs | ok | aviso | erro | tabelas com ORFs |", "|---|---|---|---|---|---|"]
+    """Uma seção por artigo em <artigo>/relatorio_artigo.md; o relatorio.md geral junta
+    todos os artigos já processados (rodar só um artigo não apaga os outros)."""
     for res in results:
         c = Counter(q["status"] for q in res["qc"])
-        lines.append(f"| {res['artigo']} | {len(res['records'])} | {c['ok']} | {c['aviso']} | "
-                     f"{c['erro']} | {res['n_orf_tables']}/{res['n_tables']} |")
-    for res in results:
-        lines += ["", f"## {res['artigo']}"]
+        sec = [f"## {res['artigo']}", "",
+               f"ORFs: {len(res['records'])} | ok: {c['ok']} | aviso: {c['aviso']} | erro: {c['erro']} | "
+               f"tabelas com ORFs: {res['n_orf_tables']}/{res['n_tables']} | captação: {model}", ""]
         if res.get("conferencia"):
             from .revisao import summarize
-            lines.append(summarize(res["conferencia"]) + " Detalhes em conferencia.csv.")
+            sec.append(summarize(res["conferencia"]) + " Detalhes em conferencia.csv.")
         if res["paper_flags"]:
-            lines.append("**Alertas do artigo:**")
-            lines += [f"- [{f['gravidade']}] {f['codigo']}: {f['mensagem']}" for f in res["paper_flags"]]
+            sec.append("**Alertas do artigo:**")
+            sec += [f"- [{f['gravidade']}] {f['codigo']}: {f['mensagem']}" for f in res["paper_flags"]]
         codes = Counter(c for q in res["qc"] for c in q["flags"].split(";") if c != NA)
         if codes:
-            lines.append("**Flags mais comuns nas ORFs:** " +
-                         ", ".join(f"{k} ({v})" for k, v in codes.most_common(8)))
+            sec.append("**Flags mais comuns nas ORFs:** " +
+                       ", ".join(f"{k} ({v})" for k, v in codes.most_common(8)))
         if res["warnings"]:
-            lines.append("**Avisos da extração:**")
-            lines += [f"- {w}" for w in res["warnings"][:20]]
+            sec.append("**Avisos da extração:**")
+            sec += [f"- {w}" for w in res["warnings"][:20]]
+        d = out / res["artigo"]
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "relatorio_artigo.md").write_text("\n".join(sec) + "\n", encoding="utf-8")
+
+    lines = ["# Relatório da extração", "",
+             f"Última execução: `{model}`, {usage['calls']} perguntas/chamadas "
+             f"(tokens de entrada: {usage['input_tokens']:,}, saída: {usage['output_tokens']:,})", ""]
+    qc_all = pd.read_csv(out / "qc.csv", dtype=str, keep_default_na=False) if (out / "qc.csv").exists() else None
+    if qc_all is not None and len(qc_all):
+        lines += ["| artigo | ORFs | ok | aviso | erro |", "|---|---|---|---|---|"]
+        for art, g in qc_all.groupby("artigo"):
+            c = g["status"].value_counts()
+            lines.append(f"| {art} | {len(g)} | {c.get('ok', 0)} | {c.get('aviso', 0)} | {c.get('erro', 0)} |")
+        lines.append("")
+    for f in sorted(out.glob("*/relatorio_artigo.md")):
+        lines += [f.read_text(encoding="utf-8"), ""]
     (out / "relatorio.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -255,16 +284,18 @@ def cmd_run(args, llm=None):
     qc = pd.DataFrame([q for res in results for q in res["qc"]],
                       columns=["chave", "artigo", "status", "nivel_evidencia", "fonte", "flags", "mensagens"])
     arts = pd.DataFrame([res["article"] for res in results], columns=export.ARTICLE_COLUMNS)
-    df.to_csv(out / "sorfs.csv", index=False, encoding="utf-8")
-    arts.to_csv(out / "artigos.csv", index=False, encoding="utf-8")
-    qc.to_csv(out / "qc.csv", index=False, encoding="utf-8")
-    review = df.merge(qc[["chave", "status", "flags", "mensagens"]], on="chave")
+    # Arquivos gerais: trocam só as linhas dos artigos processados agora
+    all_df = export.publish(df, out / "sorfs.csv")
+    export.publish(arts, out / "artigos.csv", export.ARTICLE_COLUMNS)
+    all_qc = export.publish(qc, out / "qc.csv", list(qc.columns))
+    review = all_df.merge(all_qc[["chave", "status", "flags", "mensagens"]], on="chave")
     review[review["status"] == "erro"].to_csv(out / "revisao.csv", index=False, encoding="utf-8")
     pd.DataFrame(sorted(x.split("\t", 1) for x in unmapped), columns=["campo", "termo_original"]) \
         .to_csv(out / "termos_nao_mapeados.csv", index=False, encoding="utf-8")
     conf = [r for res in results for r in res.get("conferencia", [])]
     if conf:
-        pd.DataFrame(conf).to_csv(out / "conferencia.csv", index=False, encoding="utf-8")
+        cdf = pd.DataFrame(conf)
+        export.publish(cdf, out / "conferencia.csv", list(cdf.columns))
     write_report(results, out, llm.usage, f"{llm.provider} / {llm.model}"
                  + (f" | conferente: {llm2.provider} / {llm2.model}" if llm2 else ""))
 

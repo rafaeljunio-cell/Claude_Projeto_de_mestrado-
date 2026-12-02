@@ -1,0 +1,463 @@
+{
+ "respostas": {
+  "campo:P5_YIXIN2025_Medicago:paper_title": {
+   "resposta": "Translational Landscape of Medicago truncatula Seedlings under Salt Stress",
+   "trecho": "Translational Landscape of Medicago truncatula Seedlings under Salt Stress"
+  },
+  "campo:P5_YIXIN2025_Medicago:paper_citation": {
+   "resposta": "J. Agric. Food Chem. 2023, 71, 16657−16668",
+   "trecho": "Cite This: J. Agric. Food Chem. 2023, 71, 16657−16668"
+  },
+  "campo:P5_YIXIN2025_Medicago:species": {
+   "resposta": "Medicago truncatula",
+   "trecho": "In this study, Ribo-seq and RNA-seq analyses were conducted in Medicago truncatula seedlings grown under normal and salt stress conditions."
+  },
+  "campo:P5_YIXIN2025_Medicago:original_genome_version": {
+   "resposta": "MedtrA17_4.0",
+   "trecho": "These clean reads were mapped to the reference genome of M. truncatula (MedtrA17_4.0) by using the short read alignment tool Bowtie2 software."
+  },
+  "campo:P5_YIXIN2025_Medicago:original_evidence": {
+   "resposta": "Ribo-seq and RNA-seq analyses",
+   "trecho": "In this study, Ribo-seq and RNA-seq analyses were conducted in Medicago truncatula seedlings grown under normal and salt stress conditions."
+  },
+  "campo:P5_YIXIN2025_Medicago:tissue_or_cell": {
+   "resposta": "leaves",
+   "trecho": "After 1 week, the leaves of plants in the CK and Salt groups were collected."
+  },
+  "orfs:P5_YIXIN2025_Medicago:nomes": {
+   "respostas": []
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S1:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S2:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S3:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S4:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S5:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:tem_orfs": {
+   "escolha": "SIM"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:original_orf_id": {
+   "escolha": "ORFid"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:original_orf_type": {
+   "escolha": "type"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:aa_orf_sequence": {
+   "escolha": "protein"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:nt_orf_sequence": {
+   "escolha": "sequence"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:aa_orf_length": {
+   "escolha": "pep_length"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:transcript_id": {
+   "escolha": "id"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S6:coluna:ribo_support": {
+   "escolha": "CK-FPKM"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:tem_orfs": {
+   "escolha": "SIM"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:original_orf_id": {
+   "escolha": "ORFid"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:original_orf_type": {
+   "escolha": "type"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:aa_orf_sequence": {
+   "escolha": "protein"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:nt_orf_sequence": {
+   "escolha": "sequence"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:aa_orf_length": {
+   "escolha": "pep_length"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:transcript_id": {
+   "escolha": "id"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S7:coluna:ribo_support": {
+   "escolha": "CK-FPKM"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:tem_orfs": {
+   "escolha": "SIM"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:original_orf_id": {
+   "escolha": "ORFid"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:original_orf_type": {
+   "escolha": "type"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:aa_orf_sequence": {
+   "escolha": "protein"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:nt_orf_sequence": {
+   "escolha": "sequence"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:aa_orf_length": {
+   "escolha": "pep_length"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:transcript_id": {
+   "escolha": "id"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P5_YIXIN2025_Medicago:jf3c03922_si_002.xlsx::Table S8:coluna:ribo_support": {
+   "escolha": "CK_FPKM"
+  }
+ }
+}

@@ -535,3 +535,10 @@ def test_replay_missing_answers_become_na(tmp_path):
     assert llm.structured("tabela:A:t:coluna:z", "", "", Choice, schema=sch).escolha == "NENHUMA"
     assert llm.structured("campo:A:x", "", "", Literal_).resposta is None     # formato inválido
     assert len(llm.missing["A"]) == 3
+
+
+def test_literal_translation_of_near_cognate_start_is_accepted():
+    v = Vocab.load()
+    r = normalize_record({"nt_orf_sequence": "CTGAAACCCGAGTGGTAG", "aa_orf_sequence": "LKPEW*"}, v, set())
+    codes = [f["codigo"] for f in check_record(r)]
+    assert "traducao_diverge" not in codes and "inicio_nao_aug_traduzido_literal" in codes

@@ -1,0 +1,144 @@
+{
+  "artigo": "P5_YIXIN2025_Medicago",
+  "meta": {},
+  "paper": {
+    "paper": {
+      "DOI": "10.1021/acs.jafc.3c03922",
+      "paper_title": "Translational Landscape of Medicago truncatula Seedlings under Salt Stress",
+      "paper_citation": "J. Agric. Food Chem. 2023, 71, 16657−16668",
+      "species": "Medicago truncatula",
+      "original_genome_version": "MedtrA17_4.0",
+      "original_evidence": "Ribo-seq and RNA-seq analyses",
+      "evidence_methods": [],
+      "tissue_or_cell": "leaves",
+      "data_source": "PRJNA813502",
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "Translational Landscape of Medicago truncatula Seedlings under Salt Stress",
+          "page": null
+        },
+        {
+          "field": "paper_citation",
+          "quote": "Cite This: J. Agric. Food Chem. 2023, 71, 16657−16668",
+          "page": null
+        },
+        {
+          "field": "species",
+          "quote": "In this study, Ribo-seq and RNA-seq analyses were conducted in Medicago truncatula seedlings grown under normal and salt stress conditions.",
+          "page": null
+        },
+        {
+          "field": "original_genome_version",
+          "quote": "These clean reads were mapped to the reference genome of M. truncatula (MedtrA17_4.0) by using the short read alignment tool Bowtie2 software.",
+          "page": null
+        },
+        {
+          "field": "original_evidence",
+          "quote": "In this study, Ribo-seq and RNA-seq analyses were conducted in Medicago truncatula seedlings grown under normal and salt stress conditions.",
+          "page": null
+        },
+        {
+          "field": "tissue_or_cell",
+          "quote": "After 1 week, the leaves of plants in the CK and Salt groups were collected.",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": []
+  },
+  "mapeamentos": {
+    "jf3c03922_si_002.xlsx::Table S1": {
+      "contains_orfs": false,
+      "header_row": 1,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "jf3c03922_si_002.xlsx::Table S2": {
+      "contains_orfs": false,
+      "header_row": 1,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "jf3c03922_si_002.xlsx::Table S3": {
+      "contains_orfs": false,
+      "header_row": 1,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "jf3c03922_si_002.xlsx::Table S4": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "jf3c03922_si_002.xlsx::Table S5": {
+      "contains_orfs": false,
+      "header_row": 1,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "jf3c03922_si_002.xlsx::Table S6": {
+      "contains_orfs": true,
+      "header_row": 1,
+      "column_map": {
+        "original_orf_id": "ORFid",
+        "original_orf_type": "type",
+        "aa_orf_sequence": "protein",
+        "nt_orf_sequence": "sequence",
+        "aa_orf_length": "pep_length",
+        "transcript_id": "id",
+        "ribo_support": "CK-FPKM"
+      },
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "jf3c03922_si_002.xlsx::Table S7": {
+      "contains_orfs": true,
+      "header_row": 1,
+      "column_map": {
+        "original_orf_id": "ORFid",
+        "original_orf_type": "type",
+        "aa_orf_sequence": "protein",
+        "nt_orf_sequence": "sequence",
+        "aa_orf_length": "pep_length",
+        "transcript_id": "id",
+        "ribo_support": "CK-FPKM"
+      },
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "jf3c03922_si_002.xlsx::Table S8": {
+      "contains_orfs": true,
+      "header_row": 1,
+      "column_map": {
+        "original_orf_id": "ORFid",
+        "original_orf_type": "type",
+        "aa_orf_sequence": "protein",
+        "nt_orf_sequence": "sequence",
+        "aa_orf_length": "pep_length",
+        "transcript_id": "id",
+        "ribo_support": "CK_FPKM"
+      },
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    }
+  },
+  "avisos_extracao": [],
+  "flags_artigo": []
+}

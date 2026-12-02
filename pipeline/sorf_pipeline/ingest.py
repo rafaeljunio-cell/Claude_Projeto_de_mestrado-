@@ -158,8 +158,11 @@ def load_article(folder: Path) -> Article:
 
     # Material suplementar: a pasta supplementary/ E qualquer outro arquivo
     # solto na pasta do artigo (planilhas, docx, PDFs menores).
+    # Notas .md do pesquisador (ex.: conferência de contagens) não são material do
+    # artigo: entrariam no texto e deixariam passar respostas que não estão no PDF.
     supp_files = [p for p in sorted(folder.iterdir())
-                  if p.is_file() and p != main and p.name.lower() not in SKIP_NAMES]
+                  if p.is_file() and p != main and p.name.lower() not in SKIP_NAMES
+                  and p.suffix.lower() != ".md"]
     supp = folder / "supplementary"
     if supp.is_dir():
         supp_files += [p for p in sorted(supp.rglob("*"))

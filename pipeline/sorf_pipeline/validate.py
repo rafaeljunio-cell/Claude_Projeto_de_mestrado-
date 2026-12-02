@@ -35,7 +35,12 @@ def check_record(r: dict, max_aa: int = 100) -> list[dict]:
     if nt and set(nt) <= NT_CHARS:
         STOPS = stop_codons()
         tr = translate(nt)
-        if aa and tr != aa:
+        # Alguns autores traduzem o códon inicial não-AUG ao pé da letra (CUG -> L, e não M).
+        tr_literal = translate(nt, start_as_m=False)
+        if aa and tr != aa and tr_literal == aa:
+            f.append(flag("info", "inicio_nao_aug_traduzido_literal",
+                          f"Início {nt[:3]} traduzido como {aa[:1]} pelos autores (o ribossomo usa M)"))
+        elif aa and tr != aa:
             f.append(flag("erro", "traducao_diverge",
                           f"Tradução do nt ({tr[:25]}…, {len(tr)} aa) não bate com aa ({aa[:25]}…, {len(aa)} aa)"))
         body = nt[:-3] if nt[-3:] in STOPS else nt
