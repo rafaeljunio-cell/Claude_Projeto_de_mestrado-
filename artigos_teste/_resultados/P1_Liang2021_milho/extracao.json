@@ -1,0 +1,84 @@
+{
+  "artigo": "P1_Liang2021_milho",
+  "meta": {
+    "artigo": "P1_Liang2021_milho",
+    "species": "Zea mays",
+    "assembly_ncbi": "GCF_000005005.2"
+  },
+  "paper": {
+    "paper": {
+      "DOI": "10.3389/fpls.2021.695439",
+      "paper_title": "Genome-Wide Identification and Characterization of Small Peptides in Maize",
+      "paper_citation": "Liang Y, Zhu W, Chen S, Qian J and Li L (2021) Genome-Wide Identification and Characterization of Small Peptides in Maize. Front. Plant Sci. 12:695439.",
+      "species": null,
+      "original_genome_version": "B73 reference genome (AGPv4)",
+      "original_evidence": "mRNA sequencing, ribosome profiling (Ribo-seq), and mass spectrometry (MS)",
+      "evidence_methods": [],
+      "tissue_or_cell": "stem, root, leaf, and whole seedling tissues were collected 14-days after planting, and the ear and tassel tissues",
+      "data_source": "PXD025997",
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "Genome-Wide Identification and Characterization of Small Peptides in Maize",
+          "page": null
+        },
+        {
+          "field": "paper_citation",
+          "quote": "Citation: Liang Y, Zhu W, Chen S, Qian J and Li L (2021) Genome-Wide Identification and Characterization of Small Peptides in Maize. Front. Plant Sci. 12:695439. doi: 10.3389/fpls.2021.695439",
+          "page": null
+        },
+        {
+          "field": "original_genome_version",
+          "quote": "The unaligned mRNA-seq and Ribo-seq reads were mapped to the exon sequences and coding sequences (CDSs) of the B73 reference genome (AGPv4), respectively, using STAR v2.7.3 with default parameters",
+          "page": null
+        },
+        {
+          "field": "original_evidence",
+          "quote": "In this study, we conducted a comprehensive study of maize (Zea mays) sPeptides using mRNA sequencing, ribosome profiling (Ribo-seq), and mass spectrometry (MS) on six tissues (each with at least two replicates).",
+          "page": null
+        },
+        {
+          "field": "tissue_or_cell",
+          "quote": "The stem, root, leaf, and whole seedling tissues were collected 14-days after planting, and the ear and tassel tissues were collected in the V12 stage with two biological replicates for each tissue.",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": []
+  },
+  "mapeamentos": {
+    "Data_Sheet_1.xlsx::sORFs": {
+      "contains_orfs": true,
+      "header_row": 0,
+      "column_map": {
+        "original_orf_id": "sORF",
+        "Start": "start",
+        "End": "end",
+        "aa_orf_sequence": "sequence"
+      },
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Data_Sheet_1.xlsx::sPeptides": {
+      "contains_orfs": true,
+      "header_row": 0,
+      "column_map": {
+        "original_orf_id": "sPeptides",
+        "ms_support": "Unique peptides root1"
+      },
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    }
+  },
+  "avisos_extracao": [
+    "Data_Sheet_1.xlsx::sORFs: fita deduzida da ordem das coordenadas (start > end = '-')",
+    "Data_Sheet_1.xlsx::sPeptides: colunas de MS detectadas (23); linhas com valor > 0 recebem evidência MS",
+    "Data_Sheet_2.xlsx::supply: anotação GTF/GFF; usada para atribuir Chr/transcrito (sem IA)",
+    "anotação GTF: Chr atribuído a 10021 ORFs; 127 ambíguas (vários cromossomos)"
+  ],
+  "flags_artigo": []
+}

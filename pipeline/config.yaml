@@ -6,7 +6,8 @@
 # aparece como uma pasta comum. Exemplos:
 #   Windows: G:/Meu Drive/Mestrado/artigos
 #   Mac:     /Users/seu_nome/Library/CloudStorage/GoogleDrive-seu_email/Meu Drive/Mestrado/artigos
-pasta_artigos: "G:/Meu Drive/Mestrado/artigos"
+# Para o primeiro teste, deixe "artigos_teste" (o artigo P1 de milho que vem no projeto).
+pasta_artigos: "artigos_teste"
 
 # Onde salvar os resultados (relatório, tabelas, fila de revisão).
 # Vazio = uma pasta "_resultados" dentro da pasta dos artigos, no próprio Drive.

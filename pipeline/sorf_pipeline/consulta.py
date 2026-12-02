@@ -200,9 +200,10 @@ def extract_text_orfs(art: Article, llm: LLM, max_orfs: int = 20) -> tuple[list[
     ctx = retrieve(chunks, ORF_NAME_KW, k=5)
     if not ctx:
         return [], notes
-    user = ("Pergunta: Liste os NOMES dos peptídeos ou ORFs que o texto descreve INDIVIDUALMENTE "
-            "(ex.: miPEP165a, miPEP171b). Copie cada nome exatamente. Não liste categorias "
-            "genéricas como 'sORFs' ou 'small peptides'. Se não houver, devolva lista vazia.\n\n"
+    user = ("Pergunta: Liste os NOMES dos peptídeos ou ORFs que ESTE trabalho identificou, "
+            "caracterizou ou testou INDIVIDUALMENTE (ex.: miPEP165a, miPEP171b). Copie cada nome "
+            "exatamente. Não liste exemplos citados de outros trabalhos (introdução, discussão), nem "
+            "categorias genéricas como 'sORFs' ou 'small peptides'. Se não houver, devolva lista vazia.\n\n"
             f"Texto:\n{ctx}")
     names = llm.structured(f"orfs:{art.artigo}:nomes", SYSTEM, user, LiteralList).respostas
     names = [n.strip() for n in names if n and _squash(n) in corpus_sq and len(n.strip()) >= 3]

@@ -186,6 +186,8 @@ def apply_config(args) -> None:
         val = cfg.get(key)
         if val in (None, "") or getattr(args, attr) not in (None, False):
             continue
+        if key in ("pasta_artigos", "pasta_resultados") and not Path(str(val)).expanduser().is_absolute():
+            val = str(REPO / str(val))  # caminho relativo = a partir da pasta do projeto
         setattr(args, attr, val)
 
 

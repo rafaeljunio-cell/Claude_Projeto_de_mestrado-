@@ -1,0 +1,135 @@
+{
+ "respostas": {
+  "campo:P1_Liang2021_milho:paper_title": {
+   "resposta": "Genome-Wide Identification and Characterization of Small Peptides in Maize",
+   "trecho": "Genome-Wide Identification and Characterization of Small Peptides in Maize"
+  },
+  "campo:P1_Liang2021_milho:paper_citation": {
+   "resposta": "Liang Y, Zhu W, Chen S, Qian J and Li L (2021) Genome-Wide Identification and Characterization of Small Peptides in Maize. Front. Plant Sci. 12:695439.",
+   "trecho": "Citation: Liang Y, Zhu W, Chen S, Qian J and Li L (2021) Genome-Wide Identification and Characterization of Small Peptides in Maize. Front. Plant Sci. 12:695439. doi: 10.3389/fpls.2021.695439"
+  },
+  "campo:P1_Liang2021_milho:original_genome_version": {
+   "resposta": "B73 reference genome (AGPv4)",
+   "trecho": "The unaligned mRNA-seq and Ribo-seq reads were mapped to the exon sequences and coding sequences (CDSs) of the B73 reference genome (AGPv4), respectively, using STAR v2.7.3 with default parameters"
+  },
+  "campo:P1_Liang2021_milho:original_evidence": {
+   "resposta": "mRNA sequencing, ribosome profiling (Ribo-seq), and mass spectrometry (MS)",
+   "trecho": "In this study, we conducted a comprehensive study of maize (Zea mays) sPeptides using mRNA sequencing, ribosome profiling (Ribo-seq), and mass spectrometry (MS) on six tissues (each with at least two replicates)."
+  },
+  "campo:P1_Liang2021_milho:tissue_or_cell": {
+   "resposta": "stem, root, leaf, and whole seedling tissues were collected 14-days after planting, and the ear and tassel tissues",
+   "trecho": "The stem, root, leaf, and whole seedling tissues were collected 14-days after planting, and the ear and tassel tissues were collected in the V12 stage with two biological replicates for each tissue."
+  },
+  "orfs:P1_Liang2021_milho:nomes": {
+   "respostas": []
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:tem_orfs": {
+   "escolha": "SIM"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:original_orf_id": {
+   "escolha": "sORF"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:Start": {
+   "escolha": "start"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:End": {
+   "escolha": "end"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:aa_orf_sequence": {
+   "escolha": "sequence"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sORFs:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:tem_orfs": {
+   "escolha": "SIM"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:original_orf_id": {
+   "escolha": "sPeptides"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:ms_support": {
+   "escolha": "Unique peptides root1"
+  },
+  "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  }
+ }
+}
