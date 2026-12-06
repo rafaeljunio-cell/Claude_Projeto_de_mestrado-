@@ -130,6 +130,204 @@
   },
   "tabela:P1_Liang2021_milho:Data_Sheet_1.xlsx::sPeptides:coluna:ribo_support": {
    "escolha": "NENHUMA"
+  },
+  "mipeps:P1_Liang2021_milho:nomes": {
+   "respostas": [
+    "ENSRNA049997513-T1",
+    "ENSRNA049997089-T1"
+   ]
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:especie": {
+   "resposta": "Zea mays",
+   "trecho": "In this study, we conducted a comprehensive study of maize (Zea mays) sPeptides using mRNA sequencing, ribosome profiling"
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:pri_mirna": {
+   "resposta": "ENSRNA049997513-T1",
+   "trecho": "Two sPeptides validated by the MS are encoded by pre-miRNAs: ENSRNA049997513-T1 and ENSRNA049997089-T1."
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:mirna_maduro": {
+   "resposta": "zma-miR159d",
+   "trecho": "In a previous study, zma-miR159d, the mature product of ENSRNA049997513-T1, was predicted to target genes encoding MYB transcription factors (Samad et al., 2017)."
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:evidencia_traducao": {
+   "resposta": "validated by the MS",
+   "trecho": "Two sPeptides validated by the MS are encoded by pre-miRNAs: ENSRNA049997513-T1 and ENSRNA049997089-T1."
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997513-T1:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:especie": {
+   "resposta": "Zea mays",
+   "trecho": "In this study, we conducted a comprehensive study of maize (Zea mays) sPeptides using mRNA sequencing, ribosome profiling"
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:pri_mirna": {
+   "resposta": "ENSRNA049997089-T1",
+   "trecho": "Two sPeptides validated by the MS are encoded by pre-miRNAs: ENSRNA049997513-T1 and ENSRNA049997089-T1."
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:gene_mir": {
+   "resposta": "zma-MIR2275d",
+   "trecho": "The other sPeptide is encoded by ENSRNA049997089T1, which is the primary transcript of zma-MIR2275d."
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:evidencia_traducao": {
+   "resposta": "validated by the MS",
+   "trecho": "Two sPeptides validated by the MS are encoded by pre-miRNAs: ENSRNA049997513-T1 and ENSRNA049997089-T1."
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P1_Liang2021_milho:ENSRNA049997089-T1:conservacao": {
+   "resposta": null,
+   "trecho": null
   }
  }
 }

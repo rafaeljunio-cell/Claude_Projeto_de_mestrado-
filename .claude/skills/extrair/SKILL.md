@@ -42,6 +42,29 @@ de `perguntas`, na ordem, um de cada vez:
 Depois da pergunta de nomes, para cada nome encontrado responda os `modelos_orf`, trocando
 `<NOME>` pelo nome no `id` e na pergunta, procurando o nome em `texto.md`.
 
+### miPEPs (planilha à parte, máxima precisão)
+
+Se houver a pergunta `mipeps:<artigo>:nomes`, liste só os miPEPs (peptídeos codificados por ORFs
+de pri-miRNAs) que **este** trabalho identificou, caracterizou ou testou. miPEPs citados de
+outros trabalhos na introdução ou na discussão não entram. Na dúvida, procure o nome em
+`texto.md` com Grep e veja se aparece em Resultados, figuras ou Métodos.
+
+Para **cada** miPEP listado, responda **todos** os `modelos_mipep` (cerca de 24 campos: pri-miRNA,
+miRNA maduro, gene MIR, posição da ORF, sequências, tamanho, códon de início, evidência de
+tradução, peptídeo sintético, concentração, superexpressão, efeitos no pri-miRNA e no miRNA,
+genes-alvo, fenótipo, função, tecido, condição, localização, mecanismo, especificidade e
+conservação). Troque `<NOME>` pelo nome no `id` e na pergunta. Para cada campo:
+
+- procure o nome do miPEP em `texto.md` com Grep e leia o parágrafo inteiro, as legendas de
+  figuras e o material suplementar (seção `=====` do arquivo);
+- copie a resposta e a frase completa de onde ela saiu, exatamente como estão;
+- a sequência de aminoácidos vai só com as letras, sem espaços nem números;
+- se o artigo não informa aquele campo para aquele miPEP, use `null`. Nunca preencha com o
+  que vale para outro miPEP do mesmo artigo nem com conhecimento próprio.
+
+O `montar` confere cada resposta no PDF, anota a página, compara tamanho e tradução da
+sequência e grava `mipeps.xlsx` (abas miPEPs, Evidências e Campos).
+
 Grave `trabalho/<artigo>/respostas.json` neste formato (um objeto por `id`):
 
 ```json
@@ -56,7 +79,9 @@ Grave `trabalho/<artigo>/respostas.json` neste formato (um objeto por `id`):
 }
 ```
 
-Não pule perguntas: uma pergunta sem resposta vira NA no banco.
+Não pule perguntas: uma pergunta sem resposta vira NA no banco. Se `respostas.json` já existir
+(o `preparar` disse que há perguntas novas), mantenha as respostas que já estão lá e acrescente
+só os ids que faltam.
 
 ## Passo 3: conferência independente
 
@@ -82,5 +107,6 @@ na pasta do Drive, e em `public/data/` se `publicar_no_site` estiver ligado.
 Leia `_resultados/relatorio.md` (o caminho aparece no fim da saída do `montar`) e diga ao
 pesquisador, em poucas linhas: quantas sORFs por artigo, quantas ok/aviso/erro, a
 concordância do conferente, as respostas descartadas por não estarem no PDF e as
-perguntas que ficaram sem resposta. Lembre que, para o site mostrar os dados novos, é
+perguntas que ficaram sem resposta. Se houver miPEPs, diga quantos, o status de cada um e
+onde está a planilha (`_resultados/mipeps.xlsx`). Lembre que, para o site mostrar os dados novos, é
 preciso enviar `public/data/` ao GitHub.

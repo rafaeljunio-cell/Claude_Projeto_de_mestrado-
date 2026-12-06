@@ -1,6 +1,6 @@
 # Relatório da extração
 
-Última execução: `claude-code / respostas.json`, 108 perguntas/chamadas (tokens de entrada: 0, saída: 0)
+Última execução: `claude-code / respostas.json`, 157 perguntas/chamadas (tokens de entrada: 0, saída: 0)
 
 | artigo | ORFs | ok | aviso | erro |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 
 ORFs: 10150 | ok: 10021 | aviso: 129 | erro: 0 | tabelas com ORFs: 2/3 | captação: claude-code / respostas.json
 
+miPEPs: 2 (ENSRNA049997513-T1, ENSRNA049997089-T1) | ok: 0 | aviso: 2 | erro: 0. Detalhes em P1_Liang2021_milho_mipeps.xlsx.
 Conferente: 11 decisões da IA revisadas; concordância 91% (10 confirmadas, 0 discordâncias, 1 incertas). Detalhes em conferencia.csv.
 **Flags mais comuns nas ORFs:** sem_cromossomo (129)
 **Avisos da extração:**

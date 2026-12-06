@@ -27,6 +27,7 @@ import json
 import time
 from pathlib import Path
 
+from . import mipep
 from .consulta import Choice, LiteralList, Literal_
 from .extract import extract_article
 from .ingest import list_articles, load_article
@@ -39,12 +40,18 @@ ORF_FIELD_QUESTIONS = [
     ("tissue_or_cell", "Em qual tecido ou tipo de célula o {nome} foi estudado?"),
 ]
 
+# Muda quando o conjunto de perguntas muda (ex.: perguntas de miPEP). Artigos já
+# respondidos ganham só as perguntas novas; as respostas antigas são mantidas.
+QUESTIONS_VERSION = 2
+
 INSTRUCTIONS = (
     "Responda cada pergunta separadamente, na ordem. Não gere texto: "
     "para tipo 'literal', copie a resposta e a frase de onde ela saiu exatamente como estão no "
     "contexto (ou em texto.md), ou use null se não estiver escrito; para 'escolha', use uma das "
     "opções exatamente como listada; para 'lista', copie os nomes exatamente. Depois de responder "
-    "a pergunta de nomes de ORFs, responda os 'modelos_orf' para cada nome encontrado."
+    "a pergunta de nomes de ORFs, responda os 'modelos_orf' para cada nome encontrado. Depois da "
+    "pergunta de nomes de miPEPs (mipeps:...:nomes), responda TODOS os 'modelos_mipep' para cada "
+    "miPEP listado. Se respostas.json já existir, responda só os ids que ainda não estão nele."
 )
 
 
@@ -100,9 +107,12 @@ def preparar(articles_dir: Path, work_dir: Path, only: set[str] | None = None, f
         h = folder_hash(folder)
         qfile = dest / "perguntas.json"
         answered = (dest / "respostas.json").exists()
+        same_files = False
         if qfile.exists() and not force:
             try:
-                if json.loads(qfile.read_text(encoding="utf-8")).get("hash") == h:
+                old_q = json.loads(qfile.read_text(encoding="utf-8"))
+                same_files = old_q.get("hash") == h
+                if same_files and old_q.get("versao_perguntas", 1) == QUESTIONS_VERSION:
                     summary.append({"artigo": art.artigo, "estado": "respondido" if answered else "pendente",
                                     "perguntas": None})
                     continue
@@ -111,7 +121,7 @@ def preparar(articles_dir: Path, work_dir: Path, only: set[str] | None = None, f
         rec = RecordingLLM()
         extract_article(art, rec)
         data = {
-            "artigo": art.artigo, "pasta": str(folder), "hash": h,
+            "artigo": art.artigo, "pasta": str(folder), "hash": h, "versao_perguntas": QUESTIONS_VERSION,
             "gerado_em": time.strftime("%Y-%m-%d %H:%M"),
             "arquivo_principal": art.main_file,
             "instrucoes": INSTRUCTIONS,
@@ -123,11 +133,21 @@ def preparar(articles_dir: Path, work_dir: Path, only: set[str] | None = None, f
             "perguntas": rec.questions,
             "modelos_orf": [{"id": f"orf:{art.artigo}:<NOME>:{campo}", "tipo": "literal",
                              "pergunta": q.replace("{nome}", "<NOME>")} for campo, q in ORF_FIELD_QUESTIONS],
+            "modelos_mipep": [{"id": mipep.task_id(art.artigo, "<NOME>", campo), "tipo": "literal",
+                               "pergunta": mipep.question(campo, "<NOME>")} for campo in mipep.MIPEP_FIELDS]
+            if mipep.is_mipep_article(art) else [],
         }
         qfile.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
         (dest / "texto.md").write_text(
             art.full_text + "".join(f"\n\n===== {k} =====\n{v}" for k, v in art.supp_text.items()),
             encoding="utf-8")
+        if answered and same_files and not force:
+            # só o conjunto de perguntas mudou: mantém as respostas e conta as que faltam
+            done = json.loads((dest / "respostas.json").read_text(encoding="utf-8")).get("respostas", {})
+            novas = [q["id"] for q in rec.questions if q["id"] not in done]
+            summary.append({"artigo": art.artigo, "estado": "pendente" if novas else "respondido",
+                            "perguntas": len(novas)})
+            continue
         if answered and not force:
             (dest / "respostas.json").rename(dest / f"respostas.antigo.{int(time.time())}.json")
         summary.append({"artigo": art.artigo, "estado": "pendente", "perguntas": len(rec.questions)})
@@ -181,6 +201,10 @@ class ReplayLLM(LLM):
         for qid in list(perguntas) + [k for k in self.answers if k not in perguntas]:
             a = self.answers.get(qid)
             q = perguntas.get(qid, {})
+            if not q and qid.startswith("mipep:") and qid.count(":") >= 3:
+                _, _, nome, campo = qid.split(":", 3)
+                if campo in mipep.MIPEP_FIELDS:
+                    q = {"tipo": "literal", "pergunta": mipep.question(campo, nome)}
             if a is None:
                 resp, trecho, no_pdf = "", "", "sem resposta"
             elif "escolha" in a:
@@ -234,6 +258,8 @@ class ReplayReviewer(LLM):
             return f"campo:{art}:{tail.removeprefix('campo:')}"
         if tail.startswith("orf:"):
             return f"orf:{art}:{tail.removeprefix('orf:')}"
+        if tail.startswith("mipep:"):
+            return f"mipep:{art}:{tail.removeprefix('mipep:')}"
         return f"tabela:{art}:{tail}"
 
     def structured(self, task, system, user, model_cls, schema=None):

@@ -145,6 +145,7 @@ def fake_llm(tmp_path):
                                           "We identified upstream ORFs using ribosome profiling (Ribo-seq) of roots."),
         "campo:P9:tissue_or_cell": lit("leaves and flowers"),             # inventado: tem de ser descartado
         "orfs:P9:nomes": {"respostas": ["miPEP165a", "miPEP999"]},       # o segundo não existe no texto
+        "mipeps:P9:nomes": {"respostas": []},
         "orf:P9:miPEP165a:associated_mirna": lit("pri-miR165a"),
         "orf:P9:miPEP165a:original_evidence": lit("LC-MS/MS and synthetic peptide"),
         "orf:P9:miPEP165a:functional_information": lit("increased root length"),
@@ -542,3 +543,109 @@ def test_literal_translation_of_near_cognate_start_is_accepted():
     r = normalize_record({"nt_orf_sequence": "CTGAAACCCGAGTGGTAG", "aa_orf_sequence": "LKPEW*"}, v, set())
     codes = [f["codigo"] for f in check_record(r)]
     assert "traducao_diverge" not in codes and "inicio_nao_aug_traduzido_literal" in codes
+
+
+# ---------------------------------------------------------------- miPEPs (planilha à parte)
+MIPEP_TEXT = """Title: miPEP165a enhances root growth in Arabidopsis thaliana
+
+The primary transcript pri-miR165a contains a short ORF upstream of the pre-miRNA that encodes miPEP165a.
+miPEP165a is a 9-amino-acid peptide (MKTLLRVAS) encoded by ATGAAAACTCTGCTGAGGGTTGCTTCTTAA.
+Translation of the ORF was confirmed with a GUS translational fusion.
+Watering seedlings with 0.1 uM synthetic miPEP165a increased the accumulation of pri-miR165a and of miR165a.
+Plants treated with miPEP165a showed longer primary roots.
+A similar peptide, miPEP171b, was previously described in Medicago truncatula.
+"""
+
+
+@pytest.fixture
+def mipep_article(tmp_path: Path) -> Path:
+    a = tmp_path / "articles" / "P8"
+    a.mkdir(parents=True)
+    (a / "paper.txt").write_text(MIPEP_TEXT)
+    (a / "meta.yaml").write_text("artigo: P8\nspecies: Arabidopsis thaliana\n")
+    return a
+
+
+def mipep_responses():
+    m = "mipep:P8:miPEP165a:"
+    return {
+        "mipeps:P8:nomes": {"respostas": ["miPEP165a", "miPEP000"]},   # o segundo não existe no texto
+        m + "pri_mirna": lit("pri-miR165a", "The primary transcript pri-miR165a contains a short ORF upstream of "
+                                             "the pre-miRNA that encodes miPEP165a."),
+        m + "mirna_maduro": lit("miR165a"),
+        m + "posicao_orf": lit("upstream of the pre-miRNA"),
+        m + "sequencia_aa": lit("MKTLLRVAS"),
+        m + "tamanho_aa": lit("9-amino-acid", "miPEP165a is a 9-amino-acid peptide (MKTLLRVAS)"),
+        m + "sequencia_nt": lit("ATGAAAACTCTGCTGAGGGTTGCTTCTTAA"),
+        m + "evidencia_traducao": lit("GUS translational fusion"),
+        m + "peptideo_sintetico": lit("Watering seedlings"),
+        m + "concentracao": lit("0.1 uM"),
+        m + "fenotipo": lit("longer primary roots", "Plants treated with miPEP165a showed longer primary roots."),
+        m + "tecido": lit("root hairs and leaves"),                       # inventado: tem de ser descartado
+        m: lit(None),
+        "campo:P8:": lit(None),
+        "orfs:P8:nomes": {"respostas": []},
+    }
+
+
+def test_mipep_sheet(mipep_article, tmp_path):
+    from openpyxl import load_workbook
+    from sorf_pipeline.cli import write_mipeps
+    args = Namespace(max_chars=100000, online=False, max_aa=100, max_genome_checks=0, out=str(tmp_path / "out"))
+    llm = FakeLLM(mipep_responses(), cache_dir=tmp_path / "cache")
+    res = process_article(mipep_article, llm, None, Vocab.load(), args, set())
+    df = res["mipeps"]
+    assert list(df["mipep"]) == ["miPEP165a"]                      # miPEP000 descartado
+    row = df.iloc[0]
+    assert row["sequencia_aa"] == "MKTLLRVAS" and row["tamanho_aa_contado"] == "9"
+    assert row["traducao_confere"] == "sim" and row["comeca_com_M"] == "sim"
+    assert row["pri_mirna"] == "pri-miR165a" and row["especie_artigo"] == "Arabidopsis thaliana"
+    assert row["tecido"] == "NA" and "tecido: resposta descartada" in row["alertas"]
+    assert row["status"] == "aviso"
+    assert any("miPEP171b" in w for w in res["warnings"])          # citado e fora da lista
+    ev = res["mipeps_evid"]
+    fen = ev[(ev.campo == "fenotipo")].iloc[0]
+    assert fen["pagina"] == "1" and fen["trecho"].startswith("Plants treated")
+    out = Path(args.out)
+    assert (out / "P8" / "P8_mipeps.csv").exists()
+    write_mipeps([res], out)
+    wb = load_workbook(out / "mipeps.xlsx")
+    assert wb.sheetnames == ["miPEPs", "Evidências", "Campos"]
+    assert wb["miPEPs"]["B2"].value == "miPEP165a"
+
+
+def test_mipep_wrong_length_is_error(mipep_article, tmp_path):
+    from sorf_pipeline.ingest import load_article
+    from sorf_pipeline import mipep
+    r = mipep_responses()
+    r["mipep:P8:miPEP165a:sequencia_aa"] = lit("MKTLLRVA")           # copiado pela metade
+    res = mipep.extract_mipeps(load_article(mipep_article), FakeLLM(r, cache_dir=tmp_path / "c"))
+    mipep.finish(res)
+    row = res.rows[0]
+    assert row["status"] == "erro" and "tamanho declarado (9 aa)" in row["alertas"]
+
+
+def test_mipep_reviewer_and_questions_upgrade(mipep_article, tmp_path):
+    import json
+    from sorf_pipeline.claude_code import ReplayLLM, ReplayReviewer, preparar
+    work = tmp_path / "trabalho"
+    preparar(mipep_article.parent, work)
+    q = json.loads((work / "P8" / "perguntas.json").read_text())
+    assert len(q["modelos_mipep"]) > 20 and any(x["id"] == "mipeps:P8:nomes" for x in q["perguntas"])
+    (work / "P8" / "respostas.json").write_text(json.dumps({"respostas": mipep_responses()}))
+    (work / "P8" / "conferencia.json").write_text(json.dumps(
+        {"vereditos": {"mipep:P8:miPEP165a:fenotipo": "DISCORDA", "mipep:P8:miPEP165a:pri_mirna": "CONFIRMA"}}))
+    assert ReplayReviewer.answer_id("conferir:P8:mipep:miPEP165a:fenotipo") == "mipep:P8:miPEP165a:fenotipo"
+
+    # perguntas de uma versão anterior: as respostas são mantidas e só as novas ficam pendentes
+    q["versao_perguntas"] = 1
+    (work / "P8" / "perguntas.json").write_text(json.dumps(q))
+    st = preparar(mipep_article.parent, work)[0]
+    assert (work / "P8" / "respostas.json").exists() and st["perguntas"] is not None
+
+    llm = ReplayLLM(work)
+    args = Namespace(max_chars=100000, online=False, max_aa=100, max_genome_checks=0, out=str(tmp_path / "out"))
+    res = process_article(mipep_article, llm, None, Vocab.load(), args, set())
+    row = res["mipeps"].iloc[0]
+    assert "fenotipo: conferente discorda" in row["alertas"]
+    assert row["conferente"].startswith("1 confirma, 1 discorda")

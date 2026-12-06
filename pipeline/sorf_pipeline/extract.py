@@ -47,6 +47,7 @@ class ArticleExtraction:
     mappings: dict[str, TableMapping] = field(default_factory=dict)
     records: list[dict] = field(default_factory=list)     # ORFs brutas (campos original)
     warnings: list[str] = field(default_factory=list)
+    mipeps: object = None                                   # mipep.MipepResult (planilha à parte)
 
 
 def extract_paper(art: Article, llm: LLM, max_chars: int = 0) -> PaperExtraction:
@@ -200,4 +201,10 @@ def extract_article(art: Article, llm: LLM, max_chars: int = 0) -> ArticleExtrac
         res.records.extend(recs)
         res.warnings.extend(warns)
     res.records.extend(text_orf_records(px))
+    from . import mipep
+    p = px.paper
+    res.mipeps = mipep.extract_mipeps(art, llm, paper={
+        "DOI": art.meta.get("DOI") or p.DOI, "paper_title": art.meta.get("paper_title") or p.paper_title,
+        "species": art.meta.get("species") or p.species})
+    res.warnings.extend(res.mipeps.warnings)
     return res

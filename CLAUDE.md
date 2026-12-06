@@ -26,5 +26,7 @@ Nunca escreva linhas em `public/data/` nem nos resultados à mão: quem monta o 
 - `pipeline/config.yaml`: pasta do Google Drive, NCBI, código genético.
 - `trabalho/`: perguntas, texto e respostas de cada artigo (não vai para o Git).
 - Resultados: `_resultados/` dentro da pasta do Drive; dados do site em `public/data/`.
+- miPEPs: planilha à parte em `_resultados/mipeps.xlsx` (e `mipeps.csv`, `mipeps_evidencias.csv`),
+  uma linha por miPEP com cerca de 24 campos, cada um com trecho, página e veredito do conferente.
 
 O pesquisador escreve em português e prefere textos sem travessão.

@@ -119,7 +119,8 @@ def process_article(folder: Path, llm, llm2, vocab: Vocab, args, unmapped: set) 
     # CSVs do artigo, além dos JSON: as sORFs com o resultado da validação e,
     # na captação pelo Claude Code, cada pergunta com a resposta e o veredito.
     tabela = export.to_frame(recs).merge(
-        pd.DataFrame(qc_rows)[["chave", "status", "nivel_evidencia", "flags", "mensagens"]]
+        pd.DataFrame(qc_rows, columns=["chave", "artigo", "status", "nivel_evidencia", "fonte", "flags", "mensagens"])
+        [["chave", "status", "nivel_evidencia", "flags", "mensagens"]]
         .rename(columns={"status": "status_qc", "flags": "flags_qc", "mensagens": "mensagens_qc"}),
         on="chave", how="left")
     tabela.to_csv(out_dir / f"{art.artigo}_sorfs.csv", index=False, encoding="utf-8-sig")
@@ -131,6 +132,16 @@ def process_article(folder: Path, llm, llm2, vocab: Vocab, args, unmapped: set) 
             src = llm.work_dir / art.artigo / name
             if src.exists():
                 shutil.copy2(src, out_dir / name)
+
+    # miPEPs: planilha à parte, uma linha por miPEP e uma por campo (com trecho e página)
+    from . import mipep
+    mres = ext.mipeps or mipep.MipepResult()
+    mipep.finish(mres, llm2)
+    mip_df, mip_ev = mipep.frames(mres)
+    if len(mip_df):
+        mip_df.to_csv(out_dir / f"{art.artigo}_mipeps.csv", index=False, encoding="utf-8-sig")
+        mip_ev.to_csv(out_dir / f"{art.artigo}_mipeps_evidencias.csv", index=False, encoding="utf-8-sig")
+        mipep.write_workbook(mip_df, mip_ev, out_dir / f"{art.artigo}_mipeps.xlsx")
 
     article_row = {
         "artigo": art.artigo,
@@ -146,7 +157,7 @@ def process_article(folder: Path, llm, llm2, vocab: Vocab, args, unmapped: set) 
         "linhagem": ncbi_info.get("linhagem", NA),
     }
     return {"artigo": art.artigo, "article": article_row, "records": recs, "qc": qc_rows, "paper_flags": pflags,
-            "conferencia": conferencia,
+            "conferencia": conferencia, "mipeps": mip_df, "mipeps_evid": mip_ev,
             "warnings": ext.warnings, "n_tables": len(art.tables),
             "n_orf_tables": sum(m.contains_orfs for m in ext.mappings.values())}
 
@@ -159,6 +170,11 @@ def write_report(results, out: Path, usage: dict, model: str):
         sec = [f"## {res['artigo']}", "",
                f"ORFs: {len(res['records'])} | ok: {c['ok']} | aviso: {c['aviso']} | erro: {c['erro']} | "
                f"tabelas com ORFs: {res['n_orf_tables']}/{res['n_tables']} | captação: {model}", ""]
+        mdf = res.get("mipeps")
+        if mdf is not None and len(mdf):
+            mc = Counter(mdf["status"])
+            sec.append(f"miPEPs: {len(mdf)} ({', '.join(mdf['mipep'])}) | ok: {mc['ok']} | aviso: {mc['aviso']} | "
+                       f"erro: {mc['erro']}. Detalhes em {res['artigo']}_mipeps.xlsx.")
         if res.get("conferencia"):
             from .revisao import summarize
             sec.append(summarize(res["conferencia"]) + " Detalhes em conferencia.csv.")
@@ -296,6 +312,7 @@ def cmd_run(args, llm=None):
     if conf:
         cdf = pd.DataFrame(conf)
         export.publish(cdf, out / "conferencia.csv", list(cdf.columns))
+    write_mipeps(results, out)
     write_report(results, out, llm.usage, f"{llm.provider} / {llm.model}"
                  + (f" | conferente: {llm2.provider} / {llm2.model}" if llm2 else ""))
 
@@ -309,6 +326,32 @@ def cmd_run(args, llm=None):
           f"tokens {llm.usage['input_tokens']:,}+{llm.usage['output_tokens']:,}")
     if len(results) < len(folders):
         sys.exit(1)
+
+
+def _replace_articles(new: pd.DataFrame, target: Path, artigos: set, columns: list[str]) -> pd.DataFrame:
+    """Como export.publish, mas também apaga as linhas de um artigo que agora não tem nenhuma."""
+    old = pd.read_csv(target, dtype=str, keep_default_na=False) if target.exists() else pd.DataFrame(columns=columns)
+    old = old[~old["artigo"].isin(artigos)] if "artigo" in old else old
+    out = pd.concat([old, new.astype(str)], ignore_index=True).reindex(columns=columns).fillna("NA")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    out.to_csv(target, index=False, encoding="utf-8-sig")
+    return out
+
+
+def write_mipeps(results, out: Path) -> None:
+    """mipeps.csv, mipeps_evidencias.csv e mipeps.xlsx gerais, somando todos os artigos."""
+    from . import mipep
+    artigos = {res["artigo"] for res in results}
+    new = [res["mipeps"] for res in results if res.get("mipeps") is not None and len(res["mipeps"])]
+    new_ev = [res["mipeps_evid"] for res in results if res.get("mipeps_evid") is not None and len(res["mipeps_evid"])]
+    if not new and not (out / "mipeps.csv").exists():
+        return
+    df = _replace_articles(pd.concat(new) if new else pd.DataFrame(columns=mipep.MIPEP_COLUMNS),
+                           out / "mipeps.csv", artigos, mipep.MIPEP_COLUMNS)
+    ev = _replace_articles(pd.concat(new_ev) if new_ev else pd.DataFrame(columns=mipep.EVIDENCE_COLUMNS),
+                           out / "mipeps_evidencias.csv", artigos, mipep.EVIDENCE_COLUMNS)
+    mipep.write_workbook(df, ev, out / "mipeps.xlsx")
+    print(f"miPEPs: {len(df)} no total em {out / 'mipeps.xlsx'}")
 
 
 WORK_DIR = REPO / "trabalho"

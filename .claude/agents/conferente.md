@@ -20,7 +20,10 @@ Na pasta que receber (`trabalho/<artigo>`):
      a informação existe e foi deixada de fora.
    - `INCERTO`: a evidência não basta para decidir.
    Use só o que está escrito no artigo, nunca conhecimento próprio. Para respostas de ORFs
-   (`orf:...`), procure o nome do peptídeo em `texto.md` com Grep.
+   (`orf:...`) e de miPEPs (`mipep:...`), procure o nome do peptídeo em `texto.md` com Grep.
+   Num miPEP, discorde também quando o valor pertence a outro miPEP do mesmo artigo, e na
+   lista `mipeps:...:nomes` quando entrou um miPEP só citado de outro trabalho ou ficou de fora
+   um miPEP estudado no próprio artigo.
 3. Grave `conferencia.json` na mesma pasta:
 
 ```json

@@ -1,0 +1,49 @@
+﻿artigo,mipep,campo,rotulo,pergunta,valor,trecho,pagina,resposta_no_pdf,veredito_conferente
+P1_Liang2021_milho,ENSRNA049997513-T1,especie,Espécie,Em qual espécie (nome científico) o ENSRNA049997513-T1 foi identificado ou estudado?,Zea mays,"In this study, we conducted a comprehensive study of maize (Zea mays) sPeptides using mRNA sequencing, ribosome profiling",1,sim,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,pri_mirna,pri-miRNA,Qual pri-miRNA (transcrito primário do miRNA) contém a ORF que codifica o ENSRNA049997513-T1?,ENSRNA049997513-T1,Two sPeptides validated by the MS are encoded by pre-miRNAs: ENSRNA049997513-T1 and ENSRNA049997089-T1.,10,sim,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,mirna_maduro,miRNA maduro,Qual miRNA maduro corresponde ao pri-miRNA do ENSRNA049997513-T1?,zma-miR159d,"In a previous study, zma-miR159d, the mature product of ENSRNA049997513-T1, was predicted to target genes encoding MYB transcription factors (Samad et al., 2017).",10,sim,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,gene_mir,Gene MIR / locus,"Qual é o identificador do gene MIR ou do locus que codifica o ENSRNA049997513-T1 (ex.: AT1G01183, MtrunA17Chr4g...)?",NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,posicao_orf,Posição da ORF no pri-miRNA,"Onde fica a ORF do ENSRNA049997513-T1 dentro do pri-miRNA (ex.: a montante do pré-miRNA, na região 5')?",NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,sequencia_aa,Sequência de aminoácidos,Qual é a sequência de aminoácidos do ENSRNA049997513-T1? Copie só as letras.,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,tamanho_aa,Tamanho (aa),Quantos aminoácidos tem o ENSRNA049997513-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,sequencia_nt,Sequência de nucleotídeos da ORF,Qual é a sequência de nucleotídeos da ORF do ENSRNA049997513-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,codon_inicio,Códon de início,Qual é o códon de início da ORF do ENSRNA049997513-T1 (ex.: ATG)?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,evidencia_traducao,Evidência de tradução,"Como o artigo comprovou que a ORF do ENSRNA049997513-T1 é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?",validated by the MS,Two sPeptides validated by the MS are encoded by pre-miRNAs: ENSRNA049997513-T1 and ENSRNA049997089-T1.,10,sim,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,peptideo_sintetico,Tratamento com peptídeo sintético,"Como o peptídeo sintético ENSRNA049997513-T1 foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,concentracao,Concentração usada,Qual concentração do peptídeo ENSRNA049997513-T1 foi usada?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,superexpressao,Superexpressão da ORF,A ORF do ENSRNA049997513-T1 foi superexpressa? Com qual construção ou promotor?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,efeito_pri_mirna,Efeito no pri-miRNA,Qual efeito o ENSRNA049997513-T1 teve no acúmulo do seu pri-miRNA?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,efeito_mirna_maduro,Efeito no miRNA maduro,Qual efeito o ENSRNA049997513-T1 teve no acúmulo do miRNA maduro?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,genes_alvo,Genes-alvo afetados,Quais genes-alvo do miRNA foram afetados pelo ENSRNA049997513-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,fenotipo,Fenótipo,Qual fenótipo foi observado com o ENSRNA049997513-T1 (tratamento ou superexpressão)?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,funcao_biologica,Função biológica,Qual função biológica o artigo atribui ao ENSRNA049997513-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,tecido,Tecido / órgão,"Em qual tecido, órgão ou tipo de célula o ENSRNA049997513-T1 foi estudado?",NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,condicao,Condição experimental,"Em qual condição experimental, estresse ou tratamento o ENSRNA049997513-T1 foi testado?",NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,localizacao_subcelular,Localização subcelular,Em qual compartimento celular o ENSRNA049997513-T1 foi localizado?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,mecanismo,Mecanismo de ação,Qual mecanismo de ação o artigo propõe para o ENSRNA049997513-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,especificidade,Especificidade,O efeito do ENSRNA049997513-T1 é específico do seu próprio pri-miRNA? O que o artigo diz sobre outros miRNAs?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997513-T1,conservacao,Conservação,O ENSRNA049997513-T1 ou a sua ORF é conservado em outras espécies? Quais?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,especie,Espécie,Em qual espécie (nome científico) o ENSRNA049997089-T1 foi identificado ou estudado?,Zea mays,"In this study, we conducted a comprehensive study of maize (Zea mays) sPeptides using mRNA sequencing, ribosome profiling",1,sim,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,pri_mirna,pri-miRNA,Qual pri-miRNA (transcrito primário do miRNA) contém a ORF que codifica o ENSRNA049997089-T1?,ENSRNA049997089-T1,Two sPeptides validated by the MS are encoded by pre-miRNAs: ENSRNA049997513-T1 and ENSRNA049997089-T1.,10,sim,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,mirna_maduro,miRNA maduro,Qual miRNA maduro corresponde ao pri-miRNA do ENSRNA049997089-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,gene_mir,Gene MIR / locus,"Qual é o identificador do gene MIR ou do locus que codifica o ENSRNA049997089-T1 (ex.: AT1G01183, MtrunA17Chr4g...)?",zma-MIR2275d,"The other sPeptide is encoded by ENSRNA049997089T1, which is the primary transcript of zma-MIR2275d.",10,sim,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,posicao_orf,Posição da ORF no pri-miRNA,"Onde fica a ORF do ENSRNA049997089-T1 dentro do pri-miRNA (ex.: a montante do pré-miRNA, na região 5')?",NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,sequencia_aa,Sequência de aminoácidos,Qual é a sequência de aminoácidos do ENSRNA049997089-T1? Copie só as letras.,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,tamanho_aa,Tamanho (aa),Quantos aminoácidos tem o ENSRNA049997089-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,sequencia_nt,Sequência de nucleotídeos da ORF,Qual é a sequência de nucleotídeos da ORF do ENSRNA049997089-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,codon_inicio,Códon de início,Qual é o códon de início da ORF do ENSRNA049997089-T1 (ex.: ATG)?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,evidencia_traducao,Evidência de tradução,"Como o artigo comprovou que a ORF do ENSRNA049997089-T1 é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?",validated by the MS,Two sPeptides validated by the MS are encoded by pre-miRNAs: ENSRNA049997513-T1 and ENSRNA049997089-T1.,10,sim,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,peptideo_sintetico,Tratamento com peptídeo sintético,"Como o peptídeo sintético ENSRNA049997089-T1 foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,concentracao,Concentração usada,Qual concentração do peptídeo ENSRNA049997089-T1 foi usada?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,superexpressao,Superexpressão da ORF,A ORF do ENSRNA049997089-T1 foi superexpressa? Com qual construção ou promotor?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,efeito_pri_mirna,Efeito no pri-miRNA,Qual efeito o ENSRNA049997089-T1 teve no acúmulo do seu pri-miRNA?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,efeito_mirna_maduro,Efeito no miRNA maduro,Qual efeito o ENSRNA049997089-T1 teve no acúmulo do miRNA maduro?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,genes_alvo,Genes-alvo afetados,Quais genes-alvo do miRNA foram afetados pelo ENSRNA049997089-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,fenotipo,Fenótipo,Qual fenótipo foi observado com o ENSRNA049997089-T1 (tratamento ou superexpressão)?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,funcao_biologica,Função biológica,Qual função biológica o artigo atribui ao ENSRNA049997089-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,tecido,Tecido / órgão,"Em qual tecido, órgão ou tipo de célula o ENSRNA049997089-T1 foi estudado?",NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,condicao,Condição experimental,"Em qual condição experimental, estresse ou tratamento o ENSRNA049997089-T1 foi testado?",NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,localizacao_subcelular,Localização subcelular,Em qual compartimento celular o ENSRNA049997089-T1 foi localizado?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,mecanismo,Mecanismo de ação,Qual mecanismo de ação o artigo propõe para o ENSRNA049997089-T1?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,especificidade,Especificidade,O efeito do ENSRNA049997089-T1 é específico do seu próprio pri-miRNA? O que o artigo diz sobre outros miRNAs?,NA,NA,NA,não informado,NA
+P1_Liang2021_milho,ENSRNA049997089-T1,conservacao,Conservação,O ENSRNA049997089-T1 ou a sua ORF é conservado em outras espécies? Quais?,NA,NA,NA,não informado,NA
