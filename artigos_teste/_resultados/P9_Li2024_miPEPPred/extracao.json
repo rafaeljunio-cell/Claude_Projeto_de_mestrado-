@@ -1,0 +1,44 @@
+{
+  "artigo": "P9_Li2024_miPEPPred",
+  "meta": {
+    "artigo": "P9_Li2024_miPEPPred",
+    "DOI": "10.1021/acs.jcim.3c01020"
+  },
+  "paper": {
+    "paper": {
+      "DOI": "10.1021/acs.jcim.3c01020",
+      "paper_title": "miPEPPred-FRL: A Novel Method for Predicting Plant MiRNA-Encoded Peptides Using Adaptive Feature Representation Learning",
+      "paper_citation": "J. Chem. Inf. Model. 2024, 64, 2889−2900",
+      "species": null,
+      "original_genome_version": null,
+      "original_evidence": null,
+      "evidence_methods": [],
+      "tissue_or_cell": null,
+      "data_source": null,
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "miPEPPred-FRL: A Novel Method for Predicting Plant MiRNA-Encoded Peptides Using Adaptive Feature Representation Learning",
+          "page": null
+        },
+        {
+          "field": "paper_citation",
+          "quote": "Cite This: J. Chem. Inf. Model. 2024, 64, 2889−2900",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": []
+  },
+  "mapeamentos": {},
+  "avisos_extracao": [],
+  "flags_artigo": [
+    {
+      "gravidade": "aviso",
+      "codigo": "sem_versao_genoma",
+      "mensagem": "Versão do genoma não encontrada; coordenadas ficam ambíguas"
+    }
+  ]
+}

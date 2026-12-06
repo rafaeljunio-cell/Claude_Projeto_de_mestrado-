@@ -1,0 +1,488 @@
+{
+ "respostas": {
+  "campo:P7_Chen2020_videira:paper_title": {
+   "resposta": "A miRNA-Encoded Small Peptide, vvi-miPEP171d1, Regulates Adventitious Root Formation",
+   "trecho": "A miRNA-Encoded Small Peptide, vvi-miPEP171d1, Regulates Adventitious Root Formation"
+  },
+  "campo:P7_Chen2020_videira:paper_citation": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P7_Chen2020_videira:original_genome_version": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P7_Chen2020_videira:original_evidence": {
+   "resposta": "PromiR171d-ATG1 could initiate transcription of the GUS gene",
+   "trecho": "The results showed that PromiR171d-ATG1 could initiate transcription of the GUS gene in grape tissue culture plantlets and N. benthamiana leaves, and the activity of the GUS protein could be detected"
+  },
+  "campo:P7_Chen2020_videira:tissue_or_cell": {
+   "resposta": "grape tissue culture plantlets",
+   "trecho": "Exogenous application of vvimiPEP171d1 to grape tissue culture plantlets promoted adventitious root development by activating the expression of vvi-MIR171d."
+  },
+  "orfs:P7_Chen2020_videira:nomes": {
+   "respostas": [
+    "vvi-miPEP171d1",
+    "vvi-miPEP171d2",
+    "vvi-miPEP171d3",
+    "ath-miPEP171c"
+   ]
+  },
+  "mipeps:P7_Chen2020_videira:nomes": {
+   "respostas": [
+    "vvi-miPEP171d1",
+    "vvi-miPEP171d2",
+    "vvi-miPEP171d3",
+    "ath-miPEP171c"
+   ]
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:especie": {
+   "resposta": "Vitis vinifera",
+   "trecho": "Micropropagated ‘Thompson Seedless’ grape (Vitis vinifera) plantlets were grown in tissue culture at Shanghai Jiao Tong University, Shanghai, China."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:pri_mirna": {
+   "resposta": "primary-miR171d",
+   "trecho": "characterized the function of vvi-miPEP171d1, a functional, small peptide encoded by primary-miR171d."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:mirna_maduro": {
+   "resposta": "vvi-miR171d (MIMAT0005694)",
+   "trecho": "Accession numbers for this study are as follows: vvi-miR171a (MIMAT0005691), vvi-miR171d (MIMAT0005694)"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:gene_mir": {
+   "resposta": "vvi-MIR171d",
+   "trecho": "One of them encoded a small peptide, vvi-miPEP171d1, which could increase the transcription of vvi-MIR171d."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:posicao_orf": {
+   "resposta": "the 500-bp upstream sequence of pre-miR171d",
+   "trecho": "There were three small open reading frames in the 500-bp upstream sequence of pre-miR171d."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:sequencia_aa": {
+   "resposta": "MGYGTTP",
+   "trecho": "vvi-miPEP171d1—MGYGTTP"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:tamanho_aa": {
+   "resposta": "seven amino acids",
+   "trecho": "the first reading frame encoded seven amino acids and was named as sORF1 (vvi-miPEP171d1)"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:codon_inicio": {
+   "resposta": "ATG",
+   "trecho": "the region from the vvi-MIR171d promoter to the ATG start site of either sORF1 (PromiR171d-ATG1) or sORF3 (PromiR171dATG3) was fused with the GUS gene"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:evidencia_traducao": {
+   "resposta": "PromiR171d-ATG1 could initiate transcription of the GUS gene in grape tissue culture plantlets and N. benthamiana leaves, and the activity of the GUS protein could be detected",
+   "trecho": "The results showed that PromiR171d-ATG1 could initiate transcription of the GUS gene in grape tissue culture plantlets and N. benthamiana leaves, and the activity of the GUS protein could be detected"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:peptideo_sintetico": {
+   "resposta": "subcultured on solid MS medium",
+   "trecho": "about 5-cm tips were cut and subcultured on solid MS medium containing 0.2 mM vvi-miPEP171d1 or 0.2 mM ath-miPEP171c"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:concentracao": {
+   "resposta": "0.2 μM",
+   "trecho": "0.2 μM"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:superexpressao": {
+   "resposta": "separate overexpression vectors for each of these three reading frames were constructed with the Cauliflower mosaic virus (CaMV) 35S promoter",
+   "trecho": "separate overexpression vectors for each of these three reading frames were constructed with the Cauliflower mosaic virus (CaMV) 35S promoter"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:efeito_pri_mirna": {
+   "resposta": "the abundance of pri-miR171d and pre-miR171d increased with the treatment duration",
+   "trecho": "Under vvi-miPEP171d1 treatment, the abundance of pri-miR171d and pre-miR171d increased with the treatment duration, and the abundance of premiR171d was always higher than that of pri-miR171d (Supplemental Fig. S10D)."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:efeito_mirna_maduro": {
+   "resposta": "The abundance of vvi-miR171 decreased at the beginning of the vvi-miPEP171d1 treatment and then increased with the treatment duration",
+   "trecho": "The abundance of vvi-miR171 decreased at the beginning of the vvi-miPEP171d1 treatment and then increased with the treatment duration (Fig. 7B)."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:genes_alvo": {
+   "resposta": "VvSCL15 and VvSCL27",
+   "trecho": "Then, we scored the abundance of vvi-miR171 and the expression levels of the target genes VvSCL15 and VvSCL27."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:fenotipo": {
+   "resposta": "the adventitious root number increased under vvimiPEP171d1 treatment, and the length of the adventitious roots became significantly shorter",
+   "trecho": "The results showed that, for the group without IAA, the adventitious root number increased under vvimiPEP171d1 treatment, and the length of the adventitious roots became significantly shorter"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:funcao_biologica": {
+   "resposta": "regulates root development by promoting vvi-MIR171d expression in a species-specific manner",
+   "trecho": "Our findings reveal that miPEP171d1 regulates root development by promoting vvi-MIR171d expression in a species-specific manner"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:tecido": {
+   "resposta": "grape tissue culture plantlets",
+   "trecho": "Exogenous application of vvimiPEP171d1 to grape tissue culture plantlets promoted adventitious root development by activating the expression of vvi-MIR171d."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:condicao": {
+   "resposta": "the solid MS medium either contained 1 mg/l IAA or was hormone-free",
+   "trecho": "the solid MS medium either contained 1 mg/l IAA or was hormone-free."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:localizacao_subcelular": {
+   "resposta": "the fluorescence signal was aggregated in the cytoplasm and partially in the nucleus",
+   "trecho": "We found that the fluorescence signal was aggregated in the cytoplasm and partially in the nucleus, while the fluorescence signal in the cells treated with FITC was evenly distributed throughout the cells (Fig. 6A)."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:mecanismo": {
+   "resposta": "vvi-miPEP171d1 might regulate its own promoter activity",
+   "trecho": "According to the results of the promoter-reporter and FITC-miPEP171d1 infecting embryogenic calli penetration experiments, vvi-miPEP171d1 might regulate its own promoter activity, just as Waterhouse and Hellens (2015) assumed."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:especificidade": {
+   "resposta": "only the expression of vvi-MIR171d was induced and that of vviMIR171e and other vvi-MIRNAs was scarcely changed",
+   "trecho": "In this study, after treatment with synthetic vvi-miPEP171d1, we found that only the expression of vvi-MIR171d was induced and that of vviMIR171e and other vvi-MIRNAs was scarcely changed; the expression of vvi-MIR171a and vvi-MIR171i was decreased significantly"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:especie": {
+   "resposta": "Vitis vinifera",
+   "trecho": "Micropropagated ‘Thompson Seedless’ grape (Vitis vinifera) plantlets were grown in tissue culture at Shanghai Jiao Tong University, Shanghai, China."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:posicao_orf": {
+   "resposta": "upstream of premiR171d",
+   "trecho": "Through the previous analysis, we knew that there were three reading frames upstream of premiR171d"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:tamanho_aa": {
+   "resposta": "17 amino acids",
+   "trecho": "the second reading frame encoded 17 amino acids and was named as sORF2 (vvimiPEP171d2)"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:superexpressao": {
+   "resposta": "separate overexpression vectors for each of these three reading frames were constructed with the Cauliflower mosaic virus (CaMV) 35S promoter",
+   "trecho": "separate overexpression vectors for each of these three reading frames were constructed with the Cauliflower mosaic virus (CaMV) 35S promoter"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:efeito_pri_mirna": {
+   "resposta": "sORF2 and sORF3 had no effect on the expression of vvi-MIR171d",
+   "trecho": "The RT-qPCR results showed that sORF1 increased the expression level of vvi-MIR171d, while sORF2 and sORF3 had no effect on the expression of vvi-MIR171d (Fig. 5B)."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:efeito_mirna_maduro": {
+   "resposta": "the abundance did not change in the sORF2 and sORF3 treatment groups",
+   "trecho": "In addition, the abundance of vvi-miR171 decreased after sORF1 treatment compared with that of the control, while the abundance did not change in the sORF2 and sORF3 treatment groups (Supplemental Fig. S10A)."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:especie": {
+   "resposta": "Vitis vinifera",
+   "trecho": "Micropropagated ‘Thompson Seedless’ grape (Vitis vinifera) plantlets were grown in tissue culture at Shanghai Jiao Tong University, Shanghai, China."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:posicao_orf": {
+   "resposta": "upstream of premiR171d",
+   "trecho": "Through the previous analysis, we knew that there were three reading frames upstream of premiR171d"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:tamanho_aa": {
+   "resposta": "six amino acids",
+   "trecho": "the third reading frame encoded six amino acids, and was named as sORF3 (vvimiPEP171d3; Supplemental Fig. S9D)"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:codon_inicio": {
+   "resposta": "ATG",
+   "trecho": "the region from the vvi-MIR171d promoter to the ATG start site of either sORF1 (PromiR171d-ATG1) or sORF3 (PromiR171dATG3) was fused with the GUS gene"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:evidencia_traducao": {
+   "resposta": "the activity of the GUS protein was almost undetectable",
+   "trecho": "while the PromiR171d-ATG3 could also initiate the transcription of the GUS gene, but the activity of the GUS protein was almost undetectable (Fig. 5, D and E)"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:superexpressao": {
+   "resposta": "separate overexpression vectors for each of these three reading frames were constructed with the Cauliflower mosaic virus (CaMV) 35S promoter",
+   "trecho": "separate overexpression vectors for each of these three reading frames were constructed with the Cauliflower mosaic virus (CaMV) 35S promoter"
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:efeito_pri_mirna": {
+   "resposta": "sORF2 and sORF3 had no effect on the expression of vvi-MIR171d",
+   "trecho": "The RT-qPCR results showed that sORF1 increased the expression level of vvi-MIR171d, while sORF2 and sORF3 had no effect on the expression of vvi-MIR171d (Fig. 5B)."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:efeito_mirna_maduro": {
+   "resposta": "the abundance did not change in the sORF2 and sORF3 treatment groups",
+   "trecho": "In addition, the abundance of vvi-miR171 decreased after sORF1 treatment compared with that of the control, while the abundance did not change in the sORF2 and sORF3 treatment groups (Supplemental Fig. S10A)."
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "The Arabidopsis (Arabidopsis thaliana) Columbia accession (Col) was used as the wild type."
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:gene_mir": {
+   "resposta": "the Arabidopsis ortholog of vvi-MIR171d",
+   "trecho": "application of synthetic ath-miPEP171c, the small peptide encoded by the Arabidopsis ortholog of vvi-MIR171d, inhibited the growth of primary roots"
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:sequencia_aa": {
+   "resposta": "MLSLSHFHIC",
+   "trecho": "ath-miPEP171c—MLSLSHFHIC"
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:peptideo_sintetico": {
+   "resposta": "Murashige and Skoog (MS) medium",
+   "trecho": "We cultured Arabidopsis on Murashige and Skoog (MS) medium containing 0.2 mM ath-miPEP171c"
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:concentracao": {
+   "resposta": "0.2 μM",
+   "trecho": "0.2 μM"
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:fenotipo": {
+   "resposta": "the primary roots of plants treated with ath-miPEP171c were inhibited significantly, and the number of lateral roots and adventitious roots increased significantly in the early stage of root development",
+   "trecho": "Compared with the control group, the primary roots of plants treated with ath-miPEP171c were inhibited significantly, and the number of lateral roots and adventitious roots increased significantly in the early stage of root development (Supplemental Fig. S8)"
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:funcao_biologica": {
+   "resposta": "could modify the root development in Arabidopsis",
+   "trecho": "These results suggested that athmiPEP171c was active and could modify the root development in Arabidopsis."
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:especificidade": {
+   "resposta": "ath-miPEP171c had no effect on the formation and development of grape adventitious roots",
+   "trecho": "These results suggested that exogenous application of synthetic vvi-miPEP171d1 could increase the formation of adventitious roots, while ath-miPEP171c had no effect on the formation and development of grape adventitious roots."
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d1:associated_mirna": {
+   "resposta": "primary-miR171d",
+   "trecho": "characterized the function of vvi-miPEP171d1, a functional, small peptide encoded by primary-miR171d."
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d1:original_evidence": {
+   "resposta": "PromiR171d-ATG1 could initiate transcription of the GUS gene in grape tissue culture plantlets and N. benthamiana leaves, and the activity of the GUS protein could be detected",
+   "trecho": "The results showed that PromiR171d-ATG1 could initiate transcription of the GUS gene in grape tissue culture plantlets and N. benthamiana leaves, and the activity of the GUS protein could be detected"
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d1:functional_information": {
+   "resposta": "regulates root development by promoting vvi-MIR171d expression in a species-specific manner",
+   "trecho": "Our findings reveal that miPEP171d1 regulates root development by promoting vvi-MIR171d expression in a species-specific manner"
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d1:tissue_or_cell": {
+   "resposta": "grape tissue culture plantlets",
+   "trecho": "Exogenous application of vvimiPEP171d1 to grape tissue culture plantlets promoted adventitious root development by activating the expression of vvi-MIR171d."
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d2:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d2:original_evidence": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d2:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d2:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d3:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d3:original_evidence": {
+   "resposta": "the activity of the GUS protein was almost undetectable",
+   "trecho": "while the PromiR171d-ATG3 could also initiate the transcription of the GUS gene, but the activity of the GUS protein was almost undetectable (Fig. 5, D and E)"
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d3:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P7_Chen2020_videira:vvi-miPEP171d3:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P7_Chen2020_videira:ath-miPEP171c:associated_mirna": {
+   "resposta": "the Arabidopsis ortholog of vvi-MIR171d",
+   "trecho": "application of synthetic ath-miPEP171c, the small peptide encoded by the Arabidopsis ortholog of vvi-MIR171d, inhibited the growth of primary roots"
+  },
+  "orf:P7_Chen2020_videira:ath-miPEP171c:original_evidence": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P7_Chen2020_videira:ath-miPEP171c:functional_information": {
+   "resposta": "could modify the root development in Arabidopsis",
+   "trecho": "These results suggested that athmiPEP171c was active and could modify the root development in Arabidopsis."
+  },
+  "orf:P7_Chen2020_videira:ath-miPEP171c:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  }
+ }
+}

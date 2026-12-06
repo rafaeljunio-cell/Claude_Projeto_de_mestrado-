@@ -649,3 +649,20 @@ def test_mipep_reviewer_and_questions_upgrade(mipep_article, tmp_path):
     row = res["mipeps"].iloc[0]
     assert "fenotipo: conferente discorda" in row["alertas"]
     assert row["conferente"].startswith("1 confirma, 1 discorda")
+
+
+def test_mipep_from_table_rows():
+    from sorf_pipeline import mipep
+    res = mipep.MipepResult()
+    recs = [
+        {"_source": "TableS1.xlsx::cat", "original_orf_id": "sly-MIPEP10533", "aa_orf_sequence": "MPHLKHVSKDL",
+         "nt_orf_sequence": "ATGCCGCATCTGAAACATGTGAGCAAAGATCTGTAA", "aa_orf_length": "11", "Chr": "SL3.0ch01", "Strand": "+"},
+        {"_source": "TableS1.xlsx::cat", "original_orf_id": "ORF_7", "aa_orf_sequence": "MKK"},   # não é miPEP
+        {"_source": "texto", "original_orf_name": "miPEP165a"},                                 # já vem do texto
+    ]
+    mipep.add_from_records(res, recs, "P99", {"species": "Solanum lycopersicum"})
+    mipep.finish(res)
+    assert [r["mipep"] for r in res.rows] == ["sly-MIPEP10533"]
+    r = res.rows[0]
+    assert r["origem"] == "planilha: TableS1.xlsx::cat" and r["posicao_orf"] == "SL3.0ch01(+)"
+    assert r["traducao_confere"] == "sim" and r["status"] == "ok" and r["tamanho_aa_contado"] == "11"

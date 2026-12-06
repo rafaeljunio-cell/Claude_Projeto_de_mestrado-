@@ -76,7 +76,7 @@ MIPEP_FIELDS: dict[str, tuple[str, str]] = {
 # Colunas calculadas pelo código, sem IA
 CHECK_COLUMNS = ["tamanho_aa_contado", "comeca_com_M", "traducao_confere", "paginas",
                  "campos_preenchidos", "conferente", "status", "alertas"]
-BASE_COLUMNS = ["artigo", "mipep", "DOI", "paper_title", "especie_artigo"]
+BASE_COLUMNS = ["artigo", "mipep", "origem", "DOI", "paper_title", "especie_artigo"]
 MIPEP_COLUMNS = BASE_COLUMNS + list(MIPEP_FIELDS) + CHECK_COLUMNS
 EVIDENCE_COLUMNS = ["artigo", "mipep", "campo", "rotulo", "pergunta", "valor", "trecho", "pagina",
                     "resposta_no_pdf", "veredito_conferente"]
@@ -117,11 +117,13 @@ class MipepResult:
 
 
 def _verdict(reviewer, artigo: str, nome: str, campo: str, valor: str, trecho: str | None) -> str:
-    if reviewer is None or not valor:
+    if reviewer is None:
         return ""
     if hasattr(reviewer, "verdicts"):  # conferencia.json do Claude Code: campo não conferido fica vazio
         v = str(reviewer.verdicts.get(task_id(artigo, nome, campo), "")).upper()
         return v if v in ("CONFIRMA", "DISCORDA", "INCERTO") else ""
+    if not valor:
+        return ""
     from .revisao import _ask
     return _ask(reviewer, f"conferir:{artigo}:mipep:{nome}:{campo}",
                 f"Peptídeo: {nome}\nCampo: {MIPEP_FIELDS[campo][0]}\nValor extraído: {valor}\n\n"
@@ -167,7 +169,7 @@ def extract_mipeps(art: Article, llm: LLM, paper: dict | None = None,
     for nome in names:
         kw = re.escape(nome)
         ctx = retrieve(chunks, kw, k=5) or retrieve(chunks, MIPEP_KW, k=4)
-        row = {"artigo": art.artigo, "mipep": nome, "DOI": paper.get("DOI") or NA,
+        row = {"artigo": art.artigo, "mipep": nome, "origem": "texto", "DOI": paper.get("DOI") or NA,
                "paper_title": paper.get("paper_title") or NA, "especie_artigo": paper.get("species") or NA}
         alerts: list[str] = []
         pages: set[str] = set()
@@ -189,32 +191,90 @@ def extract_mipeps(art: Article, llm: LLM, paper: dict | None = None,
             })
 
         # 3) conferências por código
-        aa = bio.clean_aa(row["sequencia_aa"]) if row["sequencia_aa"] != NA else ""
-        nt = bio.clean_nt(row["sequencia_nt"]) if row["sequencia_nt"] != NA else ""
-        status = "ok"
-        if aa and not AA_RE.match(aa):
-            alerts.append("sequência de aminoácidos com caracteres inválidos")
-            status = "erro"
-        row["tamanho_aa_contado"] = str(len(aa)) if aa else NA
-        row["comeca_com_M"] = ("sim" if aa.startswith("M") else "não") if aa else NA
-        declared = re.search(r"\d+", row["tamanho_aa"]) if row["tamanho_aa"] != NA else None
-        if aa and declared and int(declared.group(0)) != len(aa):
-            alerts.append(f"tamanho declarado ({declared.group(0)} aa) diferente do contado ({len(aa)} aa)")
-            status = "erro"
-        if nt and aa:
-            tr = bio.translate(nt)
-            ok = tr == aa or bio.translate(nt, start_as_m=False) == aa
-            row["traducao_confere"] = "sim" if ok else "não"
-            if not ok:
-                alerts.append(f"tradução da ORF ({tr[:30]}) não bate com a sequência de aminoácidos")
-                status = "erro"
-        else:
-            row["traducao_confere"] = NA
-        if not aa:
-            alerts.append("sem sequência de aminoácidos no texto")
+        status = _check_row(row, alerts)
         filled = sum(row[c] != NA for c in MIPEP_FIELDS)
         row["campos_preenchidos"] = f"{filled}/{len(MIPEP_FIELDS)}"
         row["paginas"] = ",".join(sorted(pages, key=lambda p: (len(p), p))) or NA
+        row["_alerts"], row["_status"] = alerts, status
+        res.rows.append(row)
+    return res
+
+
+def _check_row(row: dict, alerts: list[str]) -> str:
+    """Conferências feitas pelo código (sem IA). Devolve ok ou erro; os alertas vão para a lista."""
+    aa = bio.clean_aa(row["sequencia_aa"]) if row["sequencia_aa"] != NA else ""
+    nt = bio.clean_nt(row["sequencia_nt"]) if row["sequencia_nt"] != NA else ""
+    status = "ok"
+    if aa and not AA_RE.match(aa):
+        alerts.append("sequência de aminoácidos com caracteres inválidos")
+        status = "erro"
+    row["tamanho_aa_contado"] = str(len(aa)) if aa else NA
+    row["comeca_com_M"] = ("sim" if aa.startswith("M") else "não") if aa else NA
+    declared = re.search(r"\d+", row["tamanho_aa"]) if row["tamanho_aa"] != NA else None
+    if aa and declared and int(declared.group(0)) != len(aa):
+        alerts.append(f"tamanho declarado ({declared.group(0)} aa) diferente do contado ({len(aa)} aa)")
+        status = "erro"
+    if nt and aa:
+        tr = bio.translate(nt)
+        ok = tr == aa or bio.translate(nt, start_as_m=False) == aa
+        row["traducao_confere"] = "sim" if ok else "não"
+        if not ok:
+            alerts.append(f"tradução da ORF ({tr[:30]}) não bate com a sequência de aminoácidos")
+            status = "erro"
+    else:
+        row["traducao_confere"] = NA
+    if not aa:
+        alerts.append("sem sequência de aminoácidos")
+    if row["concentracao"] != NA and re.search(r"\d\s*mM\b", row["concentracao"]):
+        alerts.append("concentração em mM: confira no PDF, a conversão do texto às vezes troca μM por mM")
+    return status
+
+
+TABLE_FIELDS = {"sequencia_aa": "aa_orf_sequence", "sequencia_nt": "nt_orf_sequence", "tamanho_aa": "aa_orf_length"}
+
+
+def add_from_records(res: MipepResult, recs: list[dict], artigo: str, paper: dict | None = None) -> MipepResult:
+    """Leva para a planilha de miPEPs as linhas de PLANILHAS do artigo cujo identificador ou nome
+    contém 'miPEP' (ex.: o catálogo sly-MIPEP10528...). Os valores são copiados da tabela pelo
+    código, sem IA; a origem fica registrada. miPEPs já extraídos do texto não são repetidos."""
+    paper = paper or {}
+    have = {_squash(r["mipep"]) for r in res.rows}
+    for rec in recs:
+        src = str(rec.get("_source") or "")
+        if not src or src == "texto":
+            continue
+        nome = next((str(rec[k]) for k in ("original_orf_name", "original_orf_id", "orf_name")
+                     if rec.get(k) not in (None, "", NA) and re.search(r"mipep", str(rec[k]), re.I)), None)
+        if not nome or _squash(nome) in have:
+            continue
+        have.add(_squash(nome))
+        row = {"artigo": artigo, "mipep": nome, "origem": f"planilha: {src}",
+               "DOI": paper.get("DOI") or NA, "paper_title": paper.get("paper_title") or NA,
+               "especie_artigo": paper.get("species") or NA}
+        row.update({c: NA for c in MIPEP_FIELDS})
+        for campo, col in TABLE_FIELDS.items():
+            v = rec.get(col)
+            if v not in (None, "", NA):
+                row[campo] = str(v)
+        coords = [rec.get(k) for k in ("Chr", "Start", "End", "Strand")]
+        if rec.get("Chr") not in (None, "", NA):
+            pos = str(rec["Chr"])
+            if rec.get("Start") not in (None, "", NA):
+                pos += f":{rec['Start']}-{rec.get('End') or '?'}"
+            if rec.get("Strand") not in (None, "", NA):
+                pos += f"({rec['Strand']})"
+            row["posicao_orf"] = pos
+        for campo in MIPEP_FIELDS:
+            if row[campo] != NA:
+                res.evidence.append({
+                    "artigo": artigo, "mipep": nome, "campo": campo, "rotulo": MIPEP_FIELDS[campo][0],
+                    "pergunta": "copiado da planilha pelo código", "valor": row[campo], "trecho": src,
+                    "pagina": "planilha", "resposta_no_pdf": "planilha", "veredito_conferente": NA})
+        alerts: list[str] = []
+        status = _check_row(row, alerts)
+        filled = sum(row[c] != NA for c in MIPEP_FIELDS)
+        row["campos_preenchidos"] = f"{filled}/{len(MIPEP_FIELDS)}"
+        row["paginas"] = "planilha"
         row["_alerts"], row["_status"] = alerts, status
         res.rows.append(row)
     return res
@@ -229,15 +289,17 @@ def finish(res: MipepResult, reviewer=None) -> MipepResult:
         alerts, status = list(row.pop("_alerts")), row.pop("_status")
         verdicts = []
         for ev in res.evidence:
-            if ev["mipep"] != row["mipep"] or ev["valor"] == NA:
+            if ev["mipep"] != row["mipep"] or ev["resposta_no_pdf"] == "planilha":
                 continue
-            v = _verdict(reviewer, row["artigo"], row["mipep"], ev["campo"], ev["valor"],
+            vazio = ev["valor"] == NA
+            v = _verdict(reviewer, row["artigo"], row["mipep"], ev["campo"], "" if vazio else ev["valor"],
                          None if ev["trecho"] == NA else ev["trecho"])
             if v:
                 ev["veredito_conferente"] = v
                 verdicts.append(v)
                 if v == "DISCORDA":
-                    alerts.append(f"{ev['campo']}: conferente discorda")
+                    alerts.append(f"{ev['campo']}: conferente diz que o artigo informa (ficou vazio)" if vazio
+                                  else f"{ev['campo']}: conferente discorda")
         if status == "ok" and alerts:
             status = "aviso"
         row["conferente"] = (f"{verdicts.count('CONFIRMA')} confirma, {verdicts.count('DISCORDA')} discorda, "
@@ -254,7 +316,8 @@ def frames(res: MipepResult) -> tuple[pd.DataFrame, pd.DataFrame]:
 
 
 FIELD_GUIDE = (
-    [("artigo", "Pasta do artigo"), ("mipep", "Nome do miPEP copiado do texto"),
+    [("artigo", "Pasta do artigo"), ("mipep", "Nome do miPEP copiado do texto ou da planilha"),
+     ("origem", "texto (perguntas campo a campo) ou planilha (linha copiada pelo código)"),
      ("DOI", "DOI do artigo"), ("paper_title", "Título do artigo"), ("especie_artigo", "Espécie do artigo")]
     + [(k, f"{lbl}: copiado do artigo e conferido no PDF") for k, (lbl, _) in MIPEP_FIELDS.items()]
     + [("tamanho_aa_contado", "Calculado pelo código a partir da sequência"),

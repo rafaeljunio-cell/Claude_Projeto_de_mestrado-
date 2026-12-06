@@ -1,0 +1,150 @@
+{
+ "respostas": {
+  "campo:P10_Guo2024_alamo:paper_title": {
+   "resposta": "A genome-wide identification of miPEPs in hybrid poplar reveals regulatory functions of miPEP166i in adventitious root elongation",
+   "trecho": "A genome-wide identification of miPEPs in hybrid poplar reveals regulatory functions of miPEP166i in adventitious root elongation"
+  },
+  "campo:P10_Guo2024_alamo:paper_citation": {
+   "resposta": "Industrial Crops & Products 210 (2024) 118150",
+   "trecho": "Industrial Crops & Products 210 (2024) 118150"
+  },
+  "campo:P10_Guo2024_alamo:species": {
+   "resposta": "P. alba × P. tremula var. glandulosa",
+   "trecho": "integrated peptidomics and genomics methods were applied to identify miPEPs in hybrid poplar 84 K (P. alba × P. tremula var. glandulosa)"
+  },
+  "campo:P10_Guo2024_alamo:original_genome_version": {
+   "resposta": "CNP0000339",
+   "trecho": "The processed sRNA reads were further mapped onto 84 K poplar reference genome (https://db.cngb.org/ search/project/CNP0000339/)"
+  },
+  "campo:P10_Guo2024_alamo:original_evidence": {
+   "resposta": "LC-MS/MS data from leaf, stem, and root tissues of 84 K poplar were analyzed using PEAKS software package",
+   "trecho": "LC-MS/MS data from leaf, stem, and root tissues of 84 K poplar were analyzed using PEAKS software package, resulting in the detection of 104,116 short peptides (Table S6)."
+  },
+  "campo:P10_Guo2024_alamo:tissue_or_cell": {
+   "resposta": "leaf, stem, and root samples",
+   "trecho": "More than 1200 unique miPEPs from 544 pri-miRNAs were detected in leaf, stem, and root samples, covering 86% of the miRNA loci."
+  },
+  "orfs:P10_Guo2024_alamo:nomes": {
+   "respostas": [
+    "miPEP166i"
+   ]
+  },
+  "mipeps:P10_Guo2024_alamo:nomes": {
+   "respostas": [
+    "miPEP166i"
+   ]
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:especie": {
+   "resposta": "P. alba × P. tremula var. glandulosa",
+   "trecho": "integrated peptidomics and genomics methods were applied to identify miPEPs in hybrid poplar 84 K (P. alba × P. tremula var. glandulosa)"
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:pri_mirna": {
+   "resposta": "the primary transcript of Pal-miR166i",
+   "trecho": "We further focused on a root-specific miPEP (miPEP166i), which encoded by the primary transcript of Pal-miR166i (described as miR166i) and closest to TSS (26 bp) (Table S8 and Table S9)."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:mirna_maduro": {
+   "resposta": "Pal-miR166i",
+   "trecho": "We further focused on a root-specific miPEP (miPEP166i), which encoded by the primary transcript of Pal-miR166i (described as miR166i) and closest to TSS (26 bp) (Table S8 and Table S9)."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:posicao_orf": {
+   "resposta": "closest to TSS (26 bp)",
+   "trecho": "We further focused on a root-specific miPEP (miPEP166i), which encoded by the primary transcript of Pal-miR166i (described as miR166i) and closest to TSS (26 bp) (Table S8 and Table S9)."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:sequencia_aa": {
+   "resposta": "MDGQTPCSLPSLSFGPLFLSNKTK",
+   "trecho": "the pri-miRNA166i encoded peptide (miPEP166i, MDGQTPCSLPSLSFGPLFLSNKTK)"
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:evidencia_traducao": {
+   "resposta": "LC-MS/MS data from leaf, stem, and root tissues of 84 K poplar were analyzed using PEAKS software package",
+   "trecho": "LC-MS/MS data from leaf, stem, and root tissues of 84 K poplar were analyzed using PEAKS software package, resulting in the detection of 104,116 short peptides (Table S6)."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:peptideo_sintetico": {
+   "resposta": "dissolved separately in 10 ml sterile water and mixed with MS media",
+   "trecho": "Dry powder of synthetic NSP, IP, and miPEP166i were dissolved separately in 10 ml sterile water and mixed with MS media to a final peptide concentration of 5 μM."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:concentracao": {
+   "resposta": "5 μM",
+   "trecho": "Dry powder of synthetic NSP, IP, and miPEP166i were dissolved separately in 10 ml sterile water and mixed with MS media to a final peptide concentration of 5 μM."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:efeito_pri_mirna": {
+   "resposta": "did not result in a significant change in the expression of pri-miR166i",
+   "trecho": "we found that the addition of miPEP166i to the growth medium did not result in a significant change in the expression of pri-miR166i (Fig. 4a)"
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:efeito_mirna_maduro": {
+   "resposta": "expression of the miR166i was enhanced significantly in miPEP166i samples compared to the three control treatments",
+   "trecho": "expression of the miR166i was enhanced significantly in miPEP166i samples compared to the three control treatments (Fig. 4b)."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:genes_alvo": {
+   "resposta": "PagHB8 and PagREV",
+   "trecho": "Among them, the expression of two target genes (PagHB8 and PagREV, P < 0.05) decreased significantly in the T1 stage of miPEP166 treatment (Fig. 5c)"
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:fenotipo": {
+   "resposta": "a significant increase in the length and number of adventitious roots",
+   "trecho": "the application of synthetic miPEP166i led to a significant increase in the length and number of adventitious roots compared with the three control treatments (Figs. 4g and 4h)."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:funcao_biologica": {
+   "resposta": "miPEP166i could promote the formation and elongation of 84 K poplar adventitious root in a sequence-specific manner",
+   "trecho": "No significant differences were found among the samples of three control treatments, indicating that miPEP166i could promote the formation and elongation of 84 K poplar adventitious root in a sequence-specific manner."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:tecido": {
+   "resposta": "84 K poplar stem explants",
+   "trecho": "After culturing 84 K poplar stem explants on treated MS for 24 h, the bottom 1 cm stem segments were collected for detecting the expression of primiR166i and miRNA166i."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:mecanismo": {
+   "resposta": "genes in auxin synthesis and transport were induced by miPEP166i application, whereas genes encoding cytokininactivating enzymes were inhibited",
+   "trecho": "Transcriptional profiling data also indicated that genes in auxin synthesis and transport were induced by miPEP166i application, whereas genes encoding cytokininactivating enzymes were inhibited."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P10_Guo2024_alamo:miPEP166i:associated_mirna": {
+   "resposta": "the primary transcript of Pal-miR166i",
+   "trecho": "We further focused on a root-specific miPEP (miPEP166i), which encoded by the primary transcript of Pal-miR166i (described as miR166i) and closest to TSS (26 bp) (Table S8 and Table S9)."
+  },
+  "orf:P10_Guo2024_alamo:miPEP166i:original_evidence": {
+   "resposta": "LC-MS/MS data from leaf, stem, and root tissues of 84 K poplar were analyzed using PEAKS software package",
+   "trecho": "LC-MS/MS data from leaf, stem, and root tissues of 84 K poplar were analyzed using PEAKS software package, resulting in the detection of 104,116 short peptides (Table S6)."
+  },
+  "orf:P10_Guo2024_alamo:miPEP166i:functional_information": {
+   "resposta": "miPEP166i could promote the formation and elongation of 84 K poplar adventitious root in a sequence-specific manner",
+   "trecho": "No significant differences were found among the samples of three control treatments, indicating that miPEP166i could promote the formation and elongation of 84 K poplar adventitious root in a sequence-specific manner."
+  },
+  "orf:P10_Guo2024_alamo:miPEP166i:tissue_or_cell": {
+   "resposta": "84 K poplar stem explants",
+   "trecho": "After culturing 84 K poplar stem explants on treated MS for 24 h, the bottom 1 cm stem segments were collected for detecting the expression of primiR166i and miRNA166i."
+  }
+ }
+}

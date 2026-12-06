@@ -1,0 +1,146 @@
+{
+ "respostas": {
+  "campo:P11_Wang2024_tomate:paper_title": {
+   "resposta": "Regulatory Peptide Encoded by the Primary Transcript of miR396a Influences Gene Expression and Root Development in Solanum lycopersicum",
+   "trecho": "Regulatory Peptide Encoded by the Primary Transcript of miR396a Influences Gene Expression and Root Development in Solanum lycopersicum"
+  },
+  "campo:P11_Wang2024_tomate:paper_citation": {
+   "resposta": "J. Agric. Food Chem. 2024, 72, 16390−16402",
+   "trecho": "Cite This: J. Agric. Food Chem. 2024, 72, 16390−16402"
+  },
+  "campo:P11_Wang2024_tomate:original_genome_version": {
+   "resposta": "SL4.0",
+   "trecho": "Gene IDs are derived from the S. lycopersicum SL4.0 (https://solgenomics. net/)."
+  },
+  "campo:P11_Wang2024_tomate:original_evidence": {
+   "resposta": "mutation of ATG to ATT resulted in the disappearance of GUS staining",
+   "trecho": "Furthermore, mutation of ATG to ATT resulted in the disappearance of GUS staining, thereby confirming the translational activity of ATG3."
+  },
+  "campo:P11_Wang2024_tomate:tissue_or_cell": {
+   "resposta": "tomato seedlings",
+   "trecho": "RNA-seq analysis was conducted on tomato seedlings treated with miPEP396a and on controls treated with water for a duration of 3 h."
+  },
+  "orfs:P11_Wang2024_tomate:nomes": {
+   "respostas": [
+    "miPEP396a"
+   ]
+  },
+  "mipeps:P11_Wang2024_tomate:nomes": {
+   "respostas": [
+    "miPEP396a"
+   ]
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:especie": {
+   "resposta": "Solanum lycopersicum Zaofen No.2",
+   "trecho": "Tomato (Solanum lycopersicum Zaofen No.2) and tobacco (Nicotiana benthamiana) seeds were previously conserved in our laboratory."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:pri_mirna": {
+   "resposta": "pri-miR396a",
+   "trecho": "In this study, we discovered that pri-miR396a in tomato encodes a small peptide, miPEP396a, that regulates miR396a expression at the transcriptional level."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:mirna_maduro": {
+   "resposta": "miR396a-5p and miR396a-3p",
+   "trecho": "we quantified the expression changes of pri-miR396a and the mature forms, miR396a-5p and miR396a-3p."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:posicao_orf": {
+   "resposta": "the first ATG downstream of the transcription start site",
+   "trecho": "The previously predicted ATG3 corresponds to the first ATG downstream of the transcription start site, whereas ATG1 and ATG2, located upstream, are no longer considered potential start codons."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:sequencia_aa": {
+   "resposta": "MRFYL",
+   "trecho": "The sequence of the miPEP396a peptide is MRFYL"
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:codon_inicio": {
+   "resposta": "ATG",
+   "trecho": "Therefore, our results show that the initiation codon ATG3 in pri-miR396a ORF3 has translational activity"
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:evidencia_traducao": {
+   "resposta": "we fused the GUS reporter gene with the translation initiation codon ATG3 and its upstream promoter region",
+   "trecho": "To investigate the activity of sORF3 in plants, we fused the GUS reporter gene with the translation initiation codon ATG3 and its upstream promoter region (Pro-miR396a, ca. 2000 bp)."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:peptideo_sintetico": {
+   "resposta": "added to the medium",
+   "trecho": "seedlings were sampled 3 h after miPEP396a and water were added to the medium"
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:concentracao": {
+   "resposta": "1.0 μM",
+   "trecho": "reaching a peak increase of approximately 4-fold at a concentration of 1.0 μM (Figure 3A)"
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:superexpressao": {
+   "resposta": "transient overexpression in N. benthamiana",
+   "trecho": "we fused miPEP396a with enhanced green fluorescent protein (eGFP) and observed its transient overexpression in N. benthamiana"
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:efeito_pri_mirna": {
+   "resposta": "the exogenous application of miPEP396a can enhance the expression of pri-miR396a",
+   "trecho": "These findings suggest that the exogenous application of miPEP396a can enhance the expression of pri-miR396a, thereby increasing the levels of miR396a mature forms and ultimately affecting the expression of target genes."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:efeito_mirna_maduro": {
+   "resposta": "increasing the levels of miR396a mature forms",
+   "trecho": "These findings suggest that the exogenous application of miPEP396a can enhance the expression of pri-miR396a, thereby increasing the levels of miR396a mature forms and ultimately affecting the expression of target genes."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:genes_alvo": {
+   "resposta": "Sl-GRF1, SlNBSRR, Sl-TGA1, and Sl-PR1",
+   "trecho": "Additionally, we examined the expression levels of miR396a downstream target genes, Sl-GRF1, SlNBSRR, Sl-TGA1, and Sl-PR1."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:fenotipo": {
+   "resposta": "significantly inhibited the elongation of tomato primary roots",
+   "trecho": "Meanwhile, our in vitro application of miPEP396a in tomato significantly inhibited the elongation of tomato primary roots."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:funcao_biologica": {
+   "resposta": "regulates root growth in tomato by specifically promoting miR396a expression",
+   "trecho": "In conclusion, our results indicate that miPEP396a regulates root growth in tomato by specifically promoting miR396a expression"
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:tecido": {
+   "resposta": "7-week-old WT seedlings",
+   "trecho": "(A) Quantification of pri-miR396a, miR396a-5p and miR396a3p in 7-week-old WT seedlings after treat with different concentrations of miPEP396a."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:condicao": {
+   "resposta": "1/2 MS liquid medium",
+   "trecho": "Following a week of germination, the seedlings were transferred to 1/2 MS liquid medium."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:localizacao_subcelular": {
+   "resposta": "miPEP396a is primarily localized in the nucleus, with a minor distribution in other cellular compartments",
+   "trecho": "Our results indicate that miPEP396a is primarily localized in the nucleus, with a minor distribution in other cellular compartments (Figure 2A)."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:mecanismo": {
+   "resposta": "regulates miR396a expression at the transcriptional level",
+   "trecho": "In this study, we discovered that pri-miR396a in tomato encodes a small peptide, miPEP396a, that regulates miR396a expression at the transcriptional level."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:especificidade": {
+   "resposta": "miPEP396a did not enhance the expression of miR396b, indicating a strong specificity",
+   "trecho": "The results showed that miPEP396a did not enhance the expression of miR396b, indicating a strong specificity (Figure 3F)."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:conservacao": {
+   "resposta": "the similarity was low, only 55.89%, indicating poor homology",
+   "trecho": "The homology comparison with the upstream 500 bp sequence of premiR396a in other Solanaceae species showed that the similarity was low, only 55.89%, indicating poor homology (Figure S2)."
+  },
+  "orf:P11_Wang2024_tomate:miPEP396a:associated_mirna": {
+   "resposta": "pri-miR396a",
+   "trecho": "In this study, we discovered that pri-miR396a in tomato encodes a small peptide, miPEP396a, that regulates miR396a expression at the transcriptional level."
+  },
+  "orf:P11_Wang2024_tomate:miPEP396a:original_evidence": {
+   "resposta": "we fused the GUS reporter gene with the translation initiation codon ATG3 and its upstream promoter region",
+   "trecho": "To investigate the activity of sORF3 in plants, we fused the GUS reporter gene with the translation initiation codon ATG3 and its upstream promoter region (Pro-miR396a, ca. 2000 bp)."
+  },
+  "orf:P11_Wang2024_tomate:miPEP396a:functional_information": {
+   "resposta": "regulates root growth in tomato by specifically promoting miR396a expression",
+   "trecho": "In conclusion, our results indicate that miPEP396a regulates root growth in tomato by specifically promoting miR396a expression"
+  },
+  "orf:P11_Wang2024_tomate:miPEP396a:tissue_or_cell": {
+   "resposta": "7-week-old WT seedlings",
+   "trecho": "(A) Quantification of pri-miR396a, miR396a-5p and miR396a3p in 7-week-old WT seedlings after treat with different concentrations of miPEP396a."
+  }
+ }
+}

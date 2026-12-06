@@ -1,0 +1,533 @@
+{
+  "artigo": "P14_PescadorDionisio2026_tomate",
+  "meta": {
+    "artigo": "P14_PescadorDionisio2026_tomate",
+    "species": "Solanum lycopersicum",
+    "DOI": "10.1007/s44372-026-00923-3"
+  },
+  "paper": {
+    "paper": {
+      "DOI": "10.1007/s44372-026-00923-3",
+      "paper_title": "Transcription start site aware catalogue of microRNA encoded peptides in tomato (Solanum lycopersicum)",
+      "paper_citation": "Pescador-Dionisio et al. Discover Plants (2026) 3:456",
+      "species": null,
+      "original_genome_version": "assembly SL3.0, Ensembl Plants",
+      "original_evidence": "strand-specific (stranded) library",
+      "evidence_methods": [],
+      "tissue_or_cell": "leaves and roots",
+      "data_source": "PRJNA149; PRJNA1499154",
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "Transcription start site aware catalogue of microRNA encoded peptides in tomato (Solanum lycopersicum)",
+          "page": null
+        },
+        {
+          "field": "paper_citation",
+          "quote": "Pescador-Dionisio et al. Discover Plants (2026) 3:456",
+          "page": null
+        },
+        {
+          "field": "original_genome_version",
+          "quote": "The filtered and high-quality reads were aligned against the Solanum lycopersicum reference genome (assembly SL3.0, Ensembl Plants) [34] using STAR (v2.7.9a) [48].",
+          "page": null
+        },
+        {
+          "field": "original_evidence",
+          "quote": "One microgram of total RNA was used to prepare a poly(A)enriched, strand-specific (stranded) library, which was sequenced as single-end 75-nt reads on a NextSeq 550 (Illumina).",
+          "page": null
+        },
+        {
+          "field": "tissue_or_cell",
+          "quote": "Sampling corresponded to four biological replicates per tissue, leaves and roots.",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": []
+  },
+  "mapeamentos": {
+    "TableS1.xlsx::Legend": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS1.xlsx::mipep_metadata_EN": {
+      "contains_orfs": true,
+      "header_row": 0,
+      "column_map": {
+        "original_orf_id": "mipep_id",
+        "original_orf_type": "genomic_context",
+        "Chr": "chromosome",
+        "Strand": "strand",
+        "aa_orf_sequence": "mipep_seq",
+        "nt_orf_sequence": "mipep_nt_seq",
+        "aa_orf_length": "mipep_len_aa"
+      },
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS3.xlsx::Legend": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS3.xlsx::Arabidopsis": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS3.xlsx::Rice": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS3.xlsx::Maize": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS3.xlsx::Grapevine": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS3.xlsx::Potato": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS3.xlsx::Eggplant": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS3.xlsx::Tobacco": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::Legend": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::potato": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::eggplant": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::tobacco": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::rice": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::maize": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::grapevine": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::arabidopsis": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::combined": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::summary": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "TableS4.xlsx::summary_by_k": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S2.xlsx::Legend": {
+      "contains_orfs": false,
+      "header_row": 2,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S2.xlsx::Raw_all_properties": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S2.xlsx::Raw_Tomato": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S2.xlsx::Raw_Tomatofull": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S2.xlsx::Raw_Poplar": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S2.xlsx::Raw_Grapevine": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S2.xlsx::Dataset_summary": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S2.xlsx::Proteome_descriptives": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S2.xlsx::Proteome_stats": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S2.xlsx::Cross_dataset_stats_Fig6": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S5.xlsx::Legend": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S5.xlsx::All_tests": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S5.xlsx::Key_length_results": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S5.xlsx::Counts": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S5.xlsx::README": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::Legend": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::Summary": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::Table_S6_all_109_loci": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::Leaves_log2CPM_all_109": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::Roots_log2CPM_all_109": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::Table_S6_robust_21_loci": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::Shared_robust": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::Leaf_only_robust": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::Root_only_robust": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::QC_mapping_statistics": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S6.xlsx::QC_mapping_summary": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::Legend": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::Context_summary": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::Context_detail_counts": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::Peptide_tests": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::mipep_nt_seq_tests": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::mipep_nt_codon_tests": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::pri_mir_seq_optional": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::All_tests_combined": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::Descriptives": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::Analysis_input": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    },
+    "Table_S7.xlsx::README": {
+      "contains_orfs": false,
+      "header_row": 0,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    }
+  },
+  "avisos_extracao": [],
+  "flags_artigo": [
+    {
+      "gravidade": "aviso",
+      "codigo": "conferente_discorda",
+      "mensagem": "campo do artigo original_evidence = 'strand-specific (stranded) library'"
+    }
+  ]
+}

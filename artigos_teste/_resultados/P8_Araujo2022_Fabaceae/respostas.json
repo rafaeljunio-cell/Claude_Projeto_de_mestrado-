@@ -1,0 +1,34 @@
+{
+ "respostas": {
+  "campo:P8_Araujo2022_Fabaceae:paper_title": {
+   "resposta": "In silico identification of candidate miRNA-encoded Peptides in four Fabaceae species",
+   "trecho": "In silico identification of candidate miRNA-encoded Peptides in four Fabaceae species"
+  },
+  "campo:P8_Araujo2022_Fabaceae:paper_citation": {
+   "resposta": "Computational Biology and Chemistry 97 (2022) 107644",
+   "trecho": "Computational Biology and Chemistry 97 (2022) 107644"
+  },
+  "campo:P8_Araujo2022_Fabaceae:species": {
+   "resposta": "the soybean, Phaseolus vulgaris (common bean), Vigna unguiculata (cowpea), and M. truncatula",
+   "trecho": "we aimed to identify candidate miPEPs encoded by ORFs present in pri-miRNAs of the soybean, Phaseolus vulgaris (common bean), Vigna unguiculata (cowpea), and M. truncatula."
+  },
+  "campo:P8_Araujo2022_Fabaceae:original_genome_version": {
+   "resposta": "G. max Wm82.a2.v1, P. vulgaris v2.1, M. truncatula Mt4.0v1, and V. unguiculata v1.1",
+   "trecho": "Genome versions used were G. max Wm82.a2.v1, P. vulgaris v2.1, M. truncatula Mt4.0v1, and V. unguiculata v1.1."
+  },
+  "campo:P8_Araujo2022_Fabaceae:original_evidence": {
+   "resposta": "ORFs encoding putative miPEPs were predicted",
+   "trecho": "From the sequences of the pri-miRNAs and the genomic regions where they were located, ORFs encoding putative miPEPs were predicted."
+  },
+  "campo:P8_Araujo2022_Fabaceae:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orfs:P8_Araujo2022_Fabaceae:nomes": {
+   "respostas": []
+  },
+  "mipeps:P8_Araujo2022_Fabaceae:nomes": {
+   "respostas": []
+  }
+ }
+}

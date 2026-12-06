@@ -92,6 +92,26 @@ def process_article(folder: Path, llm, llm2, vocab: Vocab, args, unmapped: set) 
             r["orf_type"] = r.get("orf_type") or art.meta["orf_type"]
     recs = export.finalize(recs, art.artigo)
 
+    # Peptídeos tirados do texto: as sequências que a extração de miPEPs copiou do artigo
+    # (já conferidas no PDF) completam a linha correspondente do banco principal.
+    if ext.mipeps is not None and ext.mipeps.rows:
+        from . import bio
+        from .validate import _squash
+        seqs = {_squash(m["mipep"]): m for m in ext.mipeps.rows}
+        for r in recs:
+            if r.get("_source") != "texto":
+                continue
+            m = seqs.get(_squash(str(r.get("original_orf_name") or r.get("orf_name") or "")))
+            if not m:
+                continue
+            # a extração de miPEPs pergunta a sequência de CADA nome e confere no PDF; ela vale
+            # mais que a busca por sequências perto do nome (que pode pegar a de outro peptídeo)
+            aa = bio.clean_aa(m["sequencia_aa"]) if m.get("sequencia_aa", "NA") != "NA" else None
+            nt = bio.clean_nt(m["sequencia_nt"]) if m.get("sequencia_nt", "NA") != "NA" else None
+            r["aa_orf_sequence"] = aa
+            r["aa_orf_length"] = str(len(aa)) if aa else None
+            r["nt_orf_sequence"] = nt
+
     qc_rows = []
     for r in recs:
         fl = check_record(r, max_aa=args.max_aa)
@@ -136,6 +156,9 @@ def process_article(folder: Path, llm, llm2, vocab: Vocab, args, unmapped: set) 
     # miPEPs: planilha à parte, uma linha por miPEP e uma por campo (com trecho e página)
     from . import mipep
     mres = ext.mipeps or mipep.MipepResult()
+    mipep.add_from_records(mres, recs, art.artigo, {
+        "DOI": art.meta.get("DOI") or paper.DOI, "paper_title": paper.paper_title,
+        "species": art.meta.get("species") or paper.species})
     mipep.finish(mres, llm2)
     mip_df, mip_ev = mipep.frames(mres)
     if len(mip_df):

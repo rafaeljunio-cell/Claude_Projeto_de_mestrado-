@@ -1,0 +1,269 @@
+{
+  "artigo": "P6_Lauressergues2015_Medicago",
+  "meta": {
+    "artigo": "P6_Lauressergues2015_Medicago",
+    "DOI": "10.1038/nature14346"
+  },
+  "paper": {
+    "paper": {
+      "DOI": "10.1038/nature14346",
+      "paper_title": "Primary transcripts of microRNAs encode regulatory peptides",
+      "paper_citation": null,
+      "species": "Medicago truncatula",
+      "original_genome_version": null,
+      "original_evidence": "we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF",
+      "evidence_methods": [],
+      "tissue_or_cell": "lateral root initiations",
+      "data_source": null,
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "Primary transcripts of microRNAs encode regulatory peptides",
+          "page": null
+        },
+        {
+          "field": "species",
+          "quote": "The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively",
+          "page": null
+        },
+        {
+          "field": "original_evidence",
+          "quote": "Finally, we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated (Fig. 1d and Extended Data Fig. 2d–f), demonstrating that ORF1 is translated in the plant.",
+          "page": null
+        },
+        {
+          "field": "tissue_or_cell",
+          "quote": "Immunofluorescence microscopy using this antibody indicated the presence of the peptide in lateral root initiations",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": [
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP171b",
+        "original_orf_type": null,
+        "associated_mirna": "pri-miR171b",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": "we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated",
+        "tissue_or_cell": "lateral root initiations",
+        "functional_information": "reduction of lateral root development",
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively",
+            "page": null
+          },
+          {
+            "field": "original_evidence",
+            "quote": "Finally, we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated (Fig. 1d and Extended Data Fig. 2d–f), demonstrating that ORF1 is translated in the plant.",
+            "page": null
+          },
+          {
+            "field": "functional_information",
+            "quote": "Synthetic miPEP171b and miPEP165a peptides applied to plants specifically trigger the accumulation of miR171b and miR165a, leading to reduction of lateral root development and stimulation of main root growth, respectively",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "Immunofluorescence microscopy using this antibody indicated the presence of the peptide in lateral root initiations",
+            "page": null
+          }
+        ]
+      },
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP165a",
+        "original_orf_type": null,
+        "associated_mirna": "pri-miR165a",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": "immunoblotting with an antibody recognizing the miPEP165a showed the presence of this peptide in wild-type (Col-0) seedlings",
+        "tissue_or_cell": "endodermis cells",
+        "functional_information": "stimulation of main root growth",
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively",
+            "page": null
+          },
+          {
+            "field": "original_evidence",
+            "quote": "Indeed, immunoblotting with an antibody recognizing the miPEP165a showed the presence of this peptide in wild-type (Col-0) seedlings, and the amount of the peptide increased when overexpressing the miPEP165a (Fig. 3a).",
+            "page": null
+          },
+          {
+            "field": "functional_information",
+            "quote": "Synthetic miPEP171b and miPEP165a peptides applied to plants specifically trigger the accumulation of miR171b and miR165a, leading to reduction of lateral root development and stimulation of main root growth, respectively",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "The first ATG was active in endodermis cells, whereas the CTG and GTG codons were not active",
+            "page": null
+          }
+        ]
+      },
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP160b",
+        "original_orf_type": null,
+        "associated_mirna": "miR160b",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": null,
+        "tissue_or_cell": null,
+        "functional_information": null,
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "a, Expression of miR160b in response to overexpression of miPEP160b.",
+            "page": null
+          }
+        ]
+      },
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP164a",
+        "original_orf_type": null,
+        "associated_mirna": "miR164a",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": "MPSWHGMVLLPYVKHTHASTHTHTHNIYGCACE",
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": null,
+        "tissue_or_cell": null,
+        "functional_information": null,
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "b, Expression of miR164a in response to treatment with 0.1 mM of miPEP164a.",
+            "page": null
+          }
+        ]
+      },
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP319a",
+        "original_orf_type": null,
+        "associated_mirna": "miR319a",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": null,
+        "tissue_or_cell": null,
+        "functional_information": null,
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "c, Expression of miR319a in response to overexpression of miPEP319a.",
+            "page": null
+          }
+        ]
+      },
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP169d",
+        "original_orf_type": null,
+        "associated_mirna": "miR169d",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": "MPSWHGMVLLPYVKHTHASTHTHTHNIYGCACE",
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": null,
+        "tissue_or_cell": null,
+        "functional_information": null,
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "d, Expression of miR169d in response to treatment with 0.1 mM of miPEP169d.",
+            "page": null
+          }
+        ]
+      },
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP171e",
+        "original_orf_type": null,
+        "associated_mirna": "miR171e",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": null,
+        "tissue_or_cell": null,
+        "functional_information": null,
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "e, Expression of miR171e in response to overexpression of miPEP171e.",
+            "page": null
+          }
+        ]
+      }
+    ]
+  },
+  "mapeamentos": {},
+  "avisos_extracao": [
+    "Nomes de miPEP citados no texto e fora da lista (confira se são deste trabalho): miPEP65a"
+  ],
+  "flags_artigo": [
+    {
+      "gravidade": "aviso",
+      "codigo": "sem_versao_genoma",
+      "mensagem": "Versão do genoma não encontrada; coordenadas ficam ambíguas"
+    }
+  ]
+}

@@ -1,0 +1,1247 @@
+{
+ "respostas": {
+  "campo:P12_Zhou2025_arroz:paper_title": {
+   "resposta": "Identification of multiple miRNA‑encoded peptide reveals OsmiPEP162a putatively stabilizes OsMIR162 in rice",
+   "trecho": "Identification of multiple miRNA‑encoded peptide reveals OsmiPEP162a putatively stabilizes OsMIR162 in rice"
+  },
+  "campo:P12_Zhou2025_arroz:paper_citation": {
+   "resposta": "Plant Cell Reports (2025) 44:9",
+   "trecho": "Plant Cell Reports (2025) 44:9"
+  },
+  "campo:P12_Zhou2025_arroz:original_genome_version": {
+   "resposta": "reference genome (http://rice.uga.edu/)",
+   "trecho": "The miRNA and mRNA-seq data of WT plants and other mutants were aligned to the miRbase (https://www.mirbase.org/) and reference genome (http://rice.uga.edu/), respectively."
+  },
+  "campo:P12_Zhou2025_arroz:original_evidence": {
+   "resposta": "transient protoplast expression system",
+   "trecho": "In this study, we identified 10 miPEPs using a transient protoplast expression system."
+  },
+  "campo:P12_Zhou2025_arroz:tissue_or_cell": {
+   "resposta": "Whole plants aged 50 days",
+   "trecho": "Whole plants aged 50 days, grown under long-day conditions (16 h of light at 28 °C and 8 h of dark at 22 °C) in a growth chamber, were harvested."
+  },
+  "orfs:P12_Zhou2025_arroz:nomes": {
+   "respostas": [
+    "OsmiPEP162a",
+    "OsmiPEP156j",
+    "OsmiPEP168a",
+    "OsmiPEP159a",
+    "OsmiPEP160e",
+    "OsmiPEP166c",
+    "OsmiPEP169j",
+    "OsmiPEP319b",
+    "OsmiPEP393b",
+    "OsmiPEP528"
+   ]
+  },
+  "mipeps:P12_Zhou2025_arroz:nomes": {
+   "respostas": [
+    "OsmiPEP162a",
+    "OsmiPEP156j",
+    "OsmiPEP168a",
+    "OsmiPEP159a",
+    "OsmiPEP160e",
+    "OsmiPEP166c",
+    "OsmiPEP169j",
+    "OsmiPEP319b",
+    "OsmiPEP393b",
+    "OsmiPEP528"
+   ]
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:tem_orfs": {
+   "escolha": "SIM"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:original_orf_id": {
+   "escolha": "pri-miRNA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:aa_orf_length": {
+   "escolha": "Peptide length ( number of  amino acid)"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:gene_id": {
+   "escolha": "Gene locus ID"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 1.xlsx::Supplementary Table 1:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:especie": {
+   "resposta": "Oryza sativa L. japonica",
+   "trecho": "The rice cultivar Nipponbare (Oryza sativa L. japonica) was used as the WT control and transformation host."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:pri_mirna": {
+   "resposta": "pri-miR162a",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:mirna_maduro": {
+   "resposta": "OsMIR162a and OsMIR162b",
+   "trecho": "In addition, knocking out OsmiPEP162a led to decreased expression levels of mature OsMIR162a and OsMIR162b."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:posicao_orf": {
+   "resposta": "positioned at the 3' end of the miR162a gene, with a distance of 1109 bp from the pre-miR162a stem-loop site",
+   "trecho": "Among these analyses of expressed miPEPs, the ORF encoding miPEP162a is positioned at the 3' end of the miR162a gene, with a distance of 1109 bp from the pre-miR162a stem-loop site (Fig. S1 –S5)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:tamanho_aa": {
+   "resposta": "71",
+   "trecho": "resulting in the truncation of the encoded peptide from 71 to 43 amino acids"
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:evidencia_traducao": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:superexpressao": {
+   "resposta": "overexpression vectors pHQQ026 to pHQQ035",
+   "trecho": "To investigate the potential regulatory roles of miPEPs in rice growth and development, we cloned ten miPEPs (OsmiPEP162a, OsmiPEP156j, OsmiPEP168a, OsmiPEP159a, OsmiPEP160e, OsmiPEP166c, OsmiPEP169j, OsmiPEP319b, OsmiPEP393b, and OsmiPEP528) into the backbone vector pLSD298 to generate overexpression vectors pHQQ026 to pHQQ035 (Figure S2A)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:efeito_pri_mirna": {
+   "resposta": "it did not alter the transcription level of pri-miR162a",
+   "trecho": "However, it did not alter the transcription level of pri-miR162a (Fig. 3E, H, I)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:efeito_mirna_maduro": {
+   "resposta": "decreased expression levels of mature OsMIR162a and OsMIR162b",
+   "trecho": "In addition, knocking out OsmiPEP162a led to decreased expression levels of mature OsMIR162a and OsMIR162b."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:genes_alvo": {
+   "resposta": "LOC_Os05g03000 and LOC_Os09g26540",
+   "trecho": "Further analysis of the expression levels of predicted target genes of OsMIR162 demonstrated that LOC_Os05g03000 and LOC_Os09g26540 were significantly upregulated in OsmiPEP162a-KO-1 compared to WT"
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:fenotipo": {
+   "resposta": "reduced plant height",
+   "trecho": "OsmiPEP162a-edited plants exhibited reduced plant height, similar to mature OsmiR162-edited plants."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:funcao_biologica": {
+   "resposta": "OsmiPEP162a potentially plays a crucial role in stabilizing mature OsMIR162",
+   "trecho": "This study suggests that OsmiPEP162a potentially plays a crucial role in stabilizing mature OsMIR162."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:tecido": {
+   "resposta": "Whole plants aged 50 days",
+   "trecho": "Whole plants aged 50 days, grown under long-day conditions (16 h of light at 28 °C and 8 h of dark at 22 °C) in a growth chamber, were harvested."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:condicao": {
+   "resposta": "long-day conditions (16 h of light at 28 °C and 8 h of dark at 22 °C)",
+   "trecho": "Whole plants aged 50 days, grown under long-day conditions (16 h of light at 28 °C and 8 h of dark at 22 °C) in a growth chamber, were harvested."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:mecanismo": {
+   "resposta": "rice miPEP162a ensures the stability of rice growth and development by stabilizing mature miR162",
+   "trecho": "We hypothesize that rice miPEP162a ensures the stability of rice growth and development by stabilizing mature miR162."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:especificidade": {
+   "resposta": "knocking out rice miPEP162a not only downregulated the expression of mature miR162a but also decreased the expression of mature miR162b",
+   "trecho": "Our study found that knocking out rice miPEP162a not only downregulated the expression of mature miR162a but also decreased the expression of mature miR162b (Fig. 3G)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:especie": {
+   "resposta": "Oryza sativa L. japonica",
+   "trecho": "The rice cultivar Nipponbare (Oryza sativa L. japonica) was used as the WT control and transformation host."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:pri_mirna": {
+   "resposta": "pri-miR156j",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:evidencia_traducao": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:superexpressao": {
+   "resposta": "overexpression vectors pHQQ026 to pHQQ035",
+   "trecho": "To investigate the potential regulatory roles of miPEPs in rice growth and development, we cloned ten miPEPs (OsmiPEP162a, OsmiPEP156j, OsmiPEP168a, OsmiPEP159a, OsmiPEP160e, OsmiPEP166c, OsmiPEP169j, OsmiPEP319b, OsmiPEP393b, and OsmiPEP528) into the backbone vector pLSD298 to generate overexpression vectors pHQQ026 to pHQQ035 (Figure S2A)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:especie": {
+   "resposta": "Oryza sativa L. japonica",
+   "trecho": "The rice cultivar Nipponbare (Oryza sativa L. japonica) was used as the WT control and transformation host."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:pri_mirna": {
+   "resposta": "pri-miR168a",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:evidencia_traducao": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:superexpressao": {
+   "resposta": "overexpression vectors pHQQ026 to pHQQ035",
+   "trecho": "To investigate the potential regulatory roles of miPEPs in rice growth and development, we cloned ten miPEPs (OsmiPEP162a, OsmiPEP156j, OsmiPEP168a, OsmiPEP159a, OsmiPEP160e, OsmiPEP166c, OsmiPEP169j, OsmiPEP319b, OsmiPEP393b, and OsmiPEP528) into the backbone vector pLSD298 to generate overexpression vectors pHQQ026 to pHQQ035 (Figure S2A)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:especie": {
+   "resposta": "Oryza sativa L. japonica",
+   "trecho": "The rice cultivar Nipponbare (Oryza sativa L. japonica) was used as the WT control and transformation host."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:pri_mirna": {
+   "resposta": "pri-miR159a",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:evidencia_traducao": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:superexpressao": {
+   "resposta": "overexpression vectors pHQQ026 to pHQQ035",
+   "trecho": "To investigate the potential regulatory roles of miPEPs in rice growth and development, we cloned ten miPEPs (OsmiPEP162a, OsmiPEP156j, OsmiPEP168a, OsmiPEP159a, OsmiPEP160e, OsmiPEP166c, OsmiPEP169j, OsmiPEP319b, OsmiPEP393b, and OsmiPEP528) into the backbone vector pLSD298 to generate overexpression vectors pHQQ026 to pHQQ035 (Figure S2A)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:especie": {
+   "resposta": "Oryza sativa L. japonica",
+   "trecho": "The rice cultivar Nipponbare (Oryza sativa L. japonica) was used as the WT control and transformation host."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:pri_mirna": {
+   "resposta": "pri-miR160e",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:evidencia_traducao": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:superexpressao": {
+   "resposta": "overexpression vectors pHQQ026 to pHQQ035",
+   "trecho": "To investigate the potential regulatory roles of miPEPs in rice growth and development, we cloned ten miPEPs (OsmiPEP162a, OsmiPEP156j, OsmiPEP168a, OsmiPEP159a, OsmiPEP160e, OsmiPEP166c, OsmiPEP169j, OsmiPEP319b, OsmiPEP393b, and OsmiPEP528) into the backbone vector pLSD298 to generate overexpression vectors pHQQ026 to pHQQ035 (Figure S2A)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:especie": {
+   "resposta": "Oryza sativa L. japonica",
+   "trecho": "The rice cultivar Nipponbare (Oryza sativa L. japonica) was used as the WT control and transformation host."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:pri_mirna": {
+   "resposta": "pri-miR166c",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:evidencia_traducao": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:superexpressao": {
+   "resposta": "overexpression vectors pHQQ026 to pHQQ035",
+   "trecho": "To investigate the potential regulatory roles of miPEPs in rice growth and development, we cloned ten miPEPs (OsmiPEP162a, OsmiPEP156j, OsmiPEP168a, OsmiPEP159a, OsmiPEP160e, OsmiPEP166c, OsmiPEP169j, OsmiPEP319b, OsmiPEP393b, and OsmiPEP528) into the backbone vector pLSD298 to generate overexpression vectors pHQQ026 to pHQQ035 (Figure S2A)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:especie": {
+   "resposta": "Oryza sativa L. japonica",
+   "trecho": "The rice cultivar Nipponbare (Oryza sativa L. japonica) was used as the WT control and transformation host."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:pri_mirna": {
+   "resposta": "pri-miR169j",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:evidencia_traducao": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:superexpressao": {
+   "resposta": "overexpression vectors pHQQ026 to pHQQ035",
+   "trecho": "To investigate the potential regulatory roles of miPEPs in rice growth and development, we cloned ten miPEPs (OsmiPEP162a, OsmiPEP156j, OsmiPEP168a, OsmiPEP159a, OsmiPEP160e, OsmiPEP166c, OsmiPEP169j, OsmiPEP319b, OsmiPEP393b, and OsmiPEP528) into the backbone vector pLSD298 to generate overexpression vectors pHQQ026 to pHQQ035 (Figure S2A)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:especie": {
+   "resposta": "Oryza sativa L. japonica",
+   "trecho": "The rice cultivar Nipponbare (Oryza sativa L. japonica) was used as the WT control and transformation host."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:pri_mirna": {
+   "resposta": "pri-miR319b",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:evidencia_traducao": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:superexpressao": {
+   "resposta": "overexpression vectors pHQQ026 to pHQQ035",
+   "trecho": "To investigate the potential regulatory roles of miPEPs in rice growth and development, we cloned ten miPEPs (OsmiPEP162a, OsmiPEP156j, OsmiPEP168a, OsmiPEP159a, OsmiPEP160e, OsmiPEP166c, OsmiPEP169j, OsmiPEP319b, OsmiPEP393b, and OsmiPEP528) into the backbone vector pLSD298 to generate overexpression vectors pHQQ026 to pHQQ035 (Figure S2A)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:especie": {
+   "resposta": "Oryza sativa L. japonica",
+   "trecho": "The rice cultivar Nipponbare (Oryza sativa L. japonica) was used as the WT control and transformation host."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:pri_mirna": {
+   "resposta": "primiR393b",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:evidencia_traducao": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:superexpressao": {
+   "resposta": "overexpression vectors pHQQ026 to pHQQ035",
+   "trecho": "To investigate the potential regulatory roles of miPEPs in rice growth and development, we cloned ten miPEPs (OsmiPEP162a, OsmiPEP156j, OsmiPEP168a, OsmiPEP159a, OsmiPEP160e, OsmiPEP166c, OsmiPEP169j, OsmiPEP319b, OsmiPEP393b, and OsmiPEP528) into the backbone vector pLSD298 to generate overexpression vectors pHQQ026 to pHQQ035 (Figure S2A)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:especie": {
+   "resposta": "Oryza sativa L. japonica",
+   "trecho": "The rice cultivar Nipponbare (Oryza sativa L. japonica) was used as the WT control and transformation host."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:pri_mirna": {
+   "resposta": "pri-miR528",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:evidencia_traducao": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:superexpressao": {
+   "resposta": "overexpression vectors pHQQ026 to pHQQ035",
+   "trecho": "To investigate the potential regulatory roles of miPEPs in rice growth and development, we cloned ten miPEPs (OsmiPEP162a, OsmiPEP156j, OsmiPEP168a, OsmiPEP159a, OsmiPEP160e, OsmiPEP166c, OsmiPEP169j, OsmiPEP319b, OsmiPEP393b, and OsmiPEP528) into the backbone vector pLSD298 to generate overexpression vectors pHQQ026 to pHQQ035 (Figure S2A)."
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP162a:associated_mirna": {
+   "resposta": "pri-miR162a",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP162a:original_evidence": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP162a:functional_information": {
+   "resposta": "OsmiPEP162a potentially plays a crucial role in stabilizing mature OsMIR162",
+   "trecho": "This study suggests that OsmiPEP162a potentially plays a crucial role in stabilizing mature OsMIR162."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP162a:tissue_or_cell": {
+   "resposta": "Whole plants aged 50 days",
+   "trecho": "Whole plants aged 50 days, grown under long-day conditions (16 h of light at 28 °C and 8 h of dark at 22 °C) in a growth chamber, were harvested."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP156j:associated_mirna": {
+   "resposta": "pri-miR156j",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP156j:original_evidence": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP156j:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP156j:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP168a:associated_mirna": {
+   "resposta": "pri-miR168a",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP168a:original_evidence": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP168a:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP168a:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP159a:associated_mirna": {
+   "resposta": "pri-miR159a",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP159a:original_evidence": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP159a:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP159a:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP160e:associated_mirna": {
+   "resposta": "pri-miR160e",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP160e:original_evidence": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP160e:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP160e:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP166c:associated_mirna": {
+   "resposta": "pri-miR166c",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP166c:original_evidence": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP166c:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP166c:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP169j:associated_mirna": {
+   "resposta": "pri-miR169j",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP169j:original_evidence": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP169j:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP169j:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP319b:associated_mirna": {
+   "resposta": "pri-miR319b",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP319b:original_evidence": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP319b:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP319b:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP393b:associated_mirna": {
+   "resposta": "primiR393b",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP393b:original_evidence": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP393b:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP393b:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP528:associated_mirna": {
+   "resposta": "pri-miR528",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP528:original_evidence": {
+   "resposta": "significant fluorescence signals were observed",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP528:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P12_Zhou2025_arroz:OsmiPEP528:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  }
+ }
+}

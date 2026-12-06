@@ -1,0 +1,102 @@
+{
+  "artigo": "P10_Guo2024_alamo",
+  "meta": {
+    "artigo": "P10_Guo2024_alamo",
+    "DOI": "10.1016/j.indcrop.2024.118150"
+  },
+  "paper": {
+    "paper": {
+      "DOI": "10.1016/j.indcrop.2024.118150",
+      "paper_title": "A genome-wide identification of miPEPs in hybrid poplar reveals regulatory functions of miPEP166i in adventitious root elongation",
+      "paper_citation": "Industrial Crops & Products 210 (2024) 118150",
+      "species": "P. alba × P. tremula var. glandulosa",
+      "original_genome_version": "CNP0000339",
+      "original_evidence": "LC-MS/MS data from leaf, stem, and root tissues of 84 K poplar were analyzed using PEAKS software package",
+      "evidence_methods": [],
+      "tissue_or_cell": "leaf, stem, and root samples",
+      "data_source": "CNP0000339; SRR10483424; SRR10483425; SRR10483426",
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "A genome-wide identification of miPEPs in hybrid poplar reveals regulatory functions of miPEP166i in adventitious root elongation",
+          "page": null
+        },
+        {
+          "field": "paper_citation",
+          "quote": "Industrial Crops & Products 210 (2024) 118150",
+          "page": null
+        },
+        {
+          "field": "species",
+          "quote": "integrated peptidomics and genomics methods were applied to identify miPEPs in hybrid poplar 84 K (P. alba × P. tremula var. glandulosa)",
+          "page": null
+        },
+        {
+          "field": "original_genome_version",
+          "quote": "The processed sRNA reads were further mapped onto 84 K poplar reference genome (https://db.cngb.org/ search/project/CNP0000339/)",
+          "page": null
+        },
+        {
+          "field": "original_evidence",
+          "quote": "LC-MS/MS data from leaf, stem, and root tissues of 84 K poplar were analyzed using PEAKS software package, resulting in the detection of 104,116 short peptides (Table S6).",
+          "page": null
+        },
+        {
+          "field": "tissue_or_cell",
+          "quote": "More than 1200 unique miPEPs from 544 pri-miRNAs were detected in leaf, stem, and root samples, covering 86% of the miRNA loci.",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": [
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP166i",
+        "original_orf_type": null,
+        "associated_mirna": "the primary transcript of Pal-miR166i",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": "LC-MS/MS data from leaf, stem, and root tissues of 84 K poplar were analyzed using PEAKS software package",
+        "tissue_or_cell": "84 K poplar stem explants",
+        "functional_information": "miPEP166i could promote the formation and elongation of 84 K poplar adventitious root in a sequence-specific manner",
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "We further focused on a root-specific miPEP (miPEP166i), which encoded by the primary transcript of Pal-miR166i (described as miR166i) and closest to TSS (26 bp) (Table S8 and Table S9).",
+            "page": null
+          },
+          {
+            "field": "original_evidence",
+            "quote": "LC-MS/MS data from leaf, stem, and root tissues of 84 K poplar were analyzed using PEAKS software package, resulting in the detection of 104,116 short peptides (Table S6).",
+            "page": null
+          },
+          {
+            "field": "functional_information",
+            "quote": "No significant differences were found among the samples of three control treatments, indicating that miPEP166i could promote the formation and elongation of 84 K poplar adventitious root in a sequence-specific manner.",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "After culturing 84 K poplar stem explants on treated MS for 24 h, the bottom 1 cm stem segments were collected for detecting the expression of primiR166i and miRNA166i.",
+            "page": null
+          }
+        ]
+      }
+    ]
+  },
+  "mapeamentos": {},
+  "avisos_extracao": [
+    "Nomes de miPEP citados no texto e fora da lista (confira se são deste trabalho): miPEP164c, miPEP165a, miPEP166, miPEP172c, miPEP858a"
+  ],
+  "flags_artigo": []
+}

@@ -1,9 +1,10 @@
-# Artigo de teste
+# Artigos de teste
 
-`P1_Liang2021_milho/` é o artigo de Liang et al. (2021), *Frontiers in Plant Science*
-12:695439, publicado em acesso aberto sob licença CC BY, com as planilhas suplementares.
-Ele serve para testar a captação sem configurar nada: o `pipeline/config.yaml` já vem
-apontando para esta pasta. Depois do teste, troque `pasta_artigos` pela pasta do Google Drive.
+Uma pasta por artigo (P6 a P14), todos sobre miPEPs (peptídeos codificados por pri-miRNAs).
+Cada pasta tem o PDF (`paper.pdf`), um `meta.yaml` com o DOI (e a espécie, quando o artigo
+estuda uma só) e um `FONTES.md` com a referência, a licença e os links do material
+suplementar. Planilhas, docx e PDFs soltos na pasta entram como material suplementar;
+arquivos `.md` e subpastas (exceto `supplementary/`) são ignorados pela extração.
 
-Resultado esperado: cerca de 10.150 sORFs; cerca de 10.021 "ok" e 129 "aviso" (cromossomo
-ambíguo no GTF); sequências, coordenadas e fitas iguais à curadoria anterior.
+O `pipeline/config.yaml` já aponta para esta pasta. Os resultados vão para `_resultados/`,
+e os miPEPs detalhados para `_resultados/mipeps.xlsx`.

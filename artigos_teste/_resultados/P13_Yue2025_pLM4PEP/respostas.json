@@ -1,0 +1,34 @@
+{
+ "respostas": {
+  "campo:P13_Yue2025_pLM4PEP:paper_title": {
+   "resposta": "Protein language model-based prediction for plant miRNA encoded peptides",
+   "trecho": "Protein language model-based prediction for plant miRNA encoded peptides"
+  },
+  "campo:P13_Yue2025_pLM4PEP:paper_citation": {
+   "resposta": "Yue Y, Fan H, Zhao J, Xia J. 2025. Protein language model-based prediction for plant miRNA encoded peptides. PeerJ Comput. Sci. 11:e2733",
+   "trecho": "How to cite this article Yue Y, Fan H, Zhao J, Xia J. 2025. Protein language model-based prediction for plant miRNA encoded peptides. PeerJ Comput. Sci. 11:e2733 DOI 10.7717/peerj-cs.2733"
+  },
+  "campo:P13_Yue2025_pLM4PEP:species": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P13_Yue2025_pLM4PEP:original_genome_version": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P13_Yue2025_pLM4PEP:original_evidence": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P13_Yue2025_pLM4PEP:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orfs:P13_Yue2025_pLM4PEP:nomes": {
+   "respostas": []
+  },
+  "mipeps:P13_Yue2025_pLM4PEP:nomes": {
+   "respostas": []
+  }
+ }
+}

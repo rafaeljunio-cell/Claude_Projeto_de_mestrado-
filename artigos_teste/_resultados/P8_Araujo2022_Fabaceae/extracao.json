@@ -1,0 +1,53 @@
+{
+  "artigo": "P8_Araujo2022_Fabaceae",
+  "meta": {
+    "artigo": "P8_Araujo2022_Fabaceae",
+    "DOI": "10.1016/j.compbiolchem.2022.107644"
+  },
+  "paper": {
+    "paper": {
+      "DOI": "10.1016/j.compbiolchem.2022.107644",
+      "paper_title": "In silico identification of candidate miRNA-encoded Peptides in four Fabaceae species",
+      "paper_citation": "Computational Biology and Chemistry 97 (2022) 107644",
+      "species": "the soybean, Phaseolus vulgaris (common bean), Vigna unguiculata (cowpea), and M. truncatula",
+      "original_genome_version": "G. max Wm82.a2.v1, P. vulgaris v2.1, M. truncatula Mt4.0v1, and V. unguiculata v1.1",
+      "original_evidence": "ORFs encoding putative miPEPs were predicted",
+      "evidence_methods": [],
+      "tissue_or_cell": null,
+      "data_source": null,
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "In silico identification of candidate miRNA-encoded Peptides in four Fabaceae species",
+          "page": null
+        },
+        {
+          "field": "paper_citation",
+          "quote": "Computational Biology and Chemistry 97 (2022) 107644",
+          "page": null
+        },
+        {
+          "field": "species",
+          "quote": "we aimed to identify candidate miPEPs encoded by ORFs present in pri-miRNAs of the soybean, Phaseolus vulgaris (common bean), Vigna unguiculata (cowpea), and M. truncatula.",
+          "page": null
+        },
+        {
+          "field": "original_genome_version",
+          "quote": "Genome versions used were G. max Wm82.a2.v1, P. vulgaris v2.1, M. truncatula Mt4.0v1, and V. unguiculata v1.1.",
+          "page": null
+        },
+        {
+          "field": "original_evidence",
+          "quote": "From the sequences of the pri-miRNAs and the genomic regions where they were located, ORFs encoding putative miPEPs were predicted.",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": []
+  },
+  "mapeamentos": {},
+  "avisos_extracao": [],
+  "flags_artigo": []
+}

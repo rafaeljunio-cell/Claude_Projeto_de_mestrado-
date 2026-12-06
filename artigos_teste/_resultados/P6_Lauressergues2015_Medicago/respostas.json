@@ -1,0 +1,834 @@
+{
+ "respostas": {
+  "campo:P6_Lauressergues2015_Medicago:paper_title": {
+   "resposta": "Primary transcripts of microRNAs encode regulatory peptides",
+   "trecho": "Primary transcripts of microRNAs encode regulatory peptides"
+  },
+  "campo:P6_Lauressergues2015_Medicago:paper_citation": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P6_Lauressergues2015_Medicago:species": {
+   "resposta": "Medicago truncatula",
+   "trecho": "The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively"
+  },
+  "campo:P6_Lauressergues2015_Medicago:original_genome_version": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P6_Lauressergues2015_Medicago:original_evidence": {
+   "resposta": "we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF",
+   "trecho": "Finally, we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated (Fig. 1d and Extended Data Fig. 2d–f), demonstrating that ORF1 is translated in the plant."
+  },
+  "campo:P6_Lauressergues2015_Medicago:tissue_or_cell": {
+   "resposta": "lateral root initiations",
+   "trecho": "Immunofluorescence microscopy using this antibody indicated the presence of the peptide in lateral root initiations"
+  },
+  "orfs:P6_Lauressergues2015_Medicago:nomes": {
+   "respostas": [
+    "miPEP171b",
+    "miPEP165a",
+    "miPEP160b",
+    "miPEP164a",
+    "miPEP319a",
+    "miPEP169d",
+    "miPEP171e"
+   ]
+  },
+  "mipeps:P6_Lauressergues2015_Medicago:nomes": {
+   "respostas": [
+    "miPEP171b",
+    "miPEP165a",
+    "miPEP160b",
+    "miPEP164a",
+    "miPEP319a",
+    "miPEP169d",
+    "miPEP171e"
+   ]
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:especie": {
+   "resposta": "Medicago truncatula",
+   "trecho": "The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:pri_mirna": {
+   "resposta": "pri-miR171b",
+   "trecho": "The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:mirna_maduro": {
+   "resposta": "miR171b",
+   "trecho": "The miR171b was more abundant when co-expressed with miPEP171b than with the control (Fig. 2b)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:posicao_orf": {
+   "resposta": "the 59 part of the pri-miRNA",
+   "trecho": "whereas the sequence of the 59 part of the pri-miRNA was more conserved (3.1% of SNPs), suggesting a functional constraint for coding regions. In support of our hypothesis, we identified two putative open reading frames (ORFs) potentially encoding peptides of 20 and 5 residues in this region of the pri-miR171b"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:sequencia_aa": {
+   "resposta": "MLLHRLSKFCKIERDIVYIS",
+   "trecho": "miPEP171b: MLLHRLS KFCKIERDIVYIS"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:tamanho_aa": {
+   "resposta": "20",
+   "trecho": "we identified two putative open reading frames (ORFs) potentially encoding peptides of 20 and 5 residues in this region of the pri-miR171b"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:codon_inicio": {
+   "resposta": "ATG",
+   "trecho": "Mutation of the start codon of the miPEP171b ORF from ATG to ATT abolished this enhanced accumulation of miR171b (Fig. 2b)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:evidencia_traducao": {
+   "resposta": "we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated",
+   "trecho": "Finally, we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated (Fig. 1d and Extended Data Fig. 2d–f), demonstrating that ORF1 is translated in the plant."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:peptideo_sintetico": {
+   "resposta": "diluted in the agar growth medium",
+   "trecho": "Plants were treated with concentrations from 0.01 to 10 mM peptide diluted in the agar growth medium or in solution in water (for Fig. 4a, b)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:concentracao": {
+   "resposta": "0.1 μM",
+   "trecho": "0.1 μM\nmiPEP171b"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:superexpressao": {
+   "resposta": "we overexpressed miPEP171b in M. truncatula roots",
+   "trecho": "To test whether miPEP171b enhances accumulation of miR171b in M. truncatula, we overexpressed miPEP171b in M. truncatula roots."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:efeito_mirna_maduro": {
+   "resposta": "increased accumulation of endogenous miR171b",
+   "trecho": "This led to increased accumulation of endogenous miR171b (Fig. 2c)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:fenotipo": {
+   "resposta": "reduced lateral root density",
+   "trecho": "Also, overexpression of miPEP171b reduced lateral root density to a similar extent as did overexpression of pri-miR171b (Extended Data Fig. 3)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:funcao_biologica": {
+   "resposta": "reduction of lateral root development",
+   "trecho": "Synthetic miPEP171b and miPEP165a peptides applied to plants specifically trigger the accumulation of miR171b and miR165a, leading to reduction of lateral root development and stimulation of main root growth, respectively"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:tecido": {
+   "resposta": "lateral root initiations",
+   "trecho": "Immunofluorescence microscopy using this antibody indicated the presence of the peptide in lateral root initiations"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:especificidade": {
+   "resposta": "overexpression of miPEP171b had no effect on the expression of other miRNAs we analysed",
+   "trecho": "Finally, overexpression of miPEP171b had no effect on the expression of other miRNAs we analysed, suggesting that miPEPs are active specifically on their respective miRNAs (Extended Data Fig. 4a)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:conservacao": {
+   "resposta": "the sequence of the 59 part of the pri-miRNA was more conserved (3.1% of SNPs)",
+   "trecho": "By contrast, the promoter and 39 region of the pri-miRNA were much more divergent (8.07% and 15.06% of SNPs, respectively; Extended Data Table 1), whereas the sequence of the 59 part of the pri-miRNA was more conserved (3.1% of SNPs), suggesting a functional constraint for coding regions."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:pri_mirna": {
+   "resposta": "pri-miR165a",
+   "trecho": "The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:mirna_maduro": {
+   "resposta": "miR165a",
+   "trecho": "Treatment of A. thaliana seedlings with synthetic miPEP165a increased the accumulation of miR165a (Fig. 3b)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:posicao_orf": {
+   "resposta": "the 59 part of the pri-miR165a",
+   "trecho": "a, miPEP165a sequence: the 59 part of the pri-miR165a, as identified in ref. 7."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:sequencia_aa": {
+   "resposta": "MRVKLFQLRGMLSGSRIL",
+   "trecho": "miPEP165a: MRVKLFQLRGMLSGSRIL"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:codon_inicio": {
+   "resposta": "ATG",
+   "trecho": "The first ATG was active in endodermis cells, whereas the CTG and GTG codons were not active, indicating that the ATG is the functional start codon of this peptide"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:evidencia_traducao": {
+   "resposta": "immunoblotting with an antibody recognizing the miPEP165a showed the presence of this peptide in wild-type (Col-0) seedlings",
+   "trecho": "Indeed, immunoblotting with an antibody recognizing the miPEP165a showed the presence of this peptide in wild-type (Col-0) seedlings, and the amount of the peptide increased when overexpressing the miPEP165a (Fig. 3a)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:peptideo_sintetico": {
+   "resposta": "synthetic miPEP165a dissolved in water",
+   "trecho": "g, Main root length of seedlings treated with water (control) or with various concentrations of synthetic miPEP165a dissolved in water."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:concentracao": {
+   "resposta": "1 μM",
+   "trecho": "1 μM\nmiPEP165a"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:superexpressao": {
+   "resposta": "overexpressing the miPEP165a",
+   "trecho": "and the amount of the peptide increased when overexpressing the miPEP165a (Fig. 3a)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:efeito_pri_mirna": {
+   "resposta": "This treatment increased the amount of pri-miR165a",
+   "trecho": "This treatment increased the amount of pri-miR165a, unlike the treatments with water or with scrambled miPEP165a (Fig. 4a)"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:efeito_mirna_maduro": {
+   "resposta": "increased the accumulation of miR165a",
+   "trecho": "Treatment of A. thaliana seedlings with synthetic miPEP165a increased the accumulation of miR165a (Fig. 3b)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:genes_alvo": {
+   "resposta": "PHAVOLUTA (PHV), PHABOLUSA (PHB) and REVOLUTA (REV)",
+   "trecho": "c, Quantification of miR165a and of its target genes (PHAVOLUTA (PHV), PHABOLUSA (PHB) and REVOLUTA (REV))5 in seedlings treated with water or with synthetic miPEP165a."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:fenotipo": {
+   "resposta": "increase of root length",
+   "trecho": "the effect of miPEP165a on accumulation of miR165a, downregulation of its target genes, and increase of root length was proportional to the dose of peptide"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:funcao_biologica": {
+   "resposta": "stimulation of main root growth",
+   "trecho": "Synthetic miPEP171b and miPEP165a peptides applied to plants specifically trigger the accumulation of miR171b and miR165a, leading to reduction of lateral root development and stimulation of main root growth, respectively"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:tecido": {
+   "resposta": "endodermis cells",
+   "trecho": "The first ATG was active in endodermis cells, whereas the CTG and GTG codons were not active"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:mecanismo": {
+   "resposta": "miPEPs are transcriptional activators of their corresponding pri-miRNAs",
+   "trecho": "further supporting the hypothesis that miPEPs are transcriptional activators of their corresponding pri-miRNAs."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:conservacao": {
+   "resposta": "the miPEP165a amino acid sequence is well conserved in Brassicales",
+   "trecho": "Notably, the miPEP165a amino acid sequence is well conserved in Brassicales (Extended Data Fig. 5)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:especie": {
+   "resposta": "A. thaliana",
+   "trecho": "a–c, miPEPs from A. thaliana. a, Expression of miR160b in response to overexpression of miPEP160b."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:mirna_maduro": {
+   "resposta": "miR160b",
+   "trecho": "a, Expression of miR160b in response to overexpression of miPEP160b."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:superexpressao": {
+   "resposta": "overexpression of miPEP160b",
+   "trecho": "a, Expression of miR160b in response to overexpression of miPEP160b."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:efeito_mirna_maduro": {
+   "resposta": "increased accumulation of the corresponding miRNA",
+   "trecho": "In each case, application of the synthetic peptide or overexpression of the miPEP increased accumulation of the corresponding miRNA (Extended Data Fig. 7)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:especie": {
+   "resposta": "A. thaliana",
+   "trecho": "a–c, miPEPs from A. thaliana."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:mirna_maduro": {
+   "resposta": "miR164a",
+   "trecho": "b, Expression of miR164a in response to treatment with 0.1 mM of miPEP164a."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:sequencia_aa": {
+   "resposta": "MPSWHGMVLLPYVKHTHASTHTHTHNIYGCACELVFH",
+   "trecho": "miPEP164a: MPSWHGMVLLPYVKHTHASTHTHTHNIYGCACE LVFH"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:peptideo_sintetico": {
+   "resposta": "dissolved at 10 mM in water",
+   "trecho": "Peptides were synthesized by Smartox (http://www.smartoxbiotech.com) and dissolved at 10 mM in water (miPEP164a, miPEP65a)"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:efeito_mirna_maduro": {
+   "resposta": "increased accumulation of the corresponding miRNA",
+   "trecho": "In each case, application of the synthetic peptide or overexpression of the miPEP increased accumulation of the corresponding miRNA (Extended Data Fig. 7)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:especie": {
+   "resposta": "A. thaliana",
+   "trecho": "a–c, miPEPs from A. thaliana."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:mirna_maduro": {
+   "resposta": "miR319a",
+   "trecho": "c, Expression of miR319a in response to overexpression of miPEP319a."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:superexpressao": {
+   "resposta": "overexpression of miPEP319a",
+   "trecho": "c, Expression of miR319a in response to overexpression of miPEP319a."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:efeito_mirna_maduro": {
+   "resposta": "increased accumulation of the corresponding miRNA",
+   "trecho": "In each case, application of the synthetic peptide or overexpression of the miPEP increased accumulation of the corresponding miRNA (Extended Data Fig. 7)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:especie": {
+   "resposta": "M. truncatula",
+   "trecho": "d–e, miPEPs from M. truncatula."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:mirna_maduro": {
+   "resposta": "miR169d",
+   "trecho": "d, Expression of miR169d in response to treatment with 0.1 mM of miPEP169d."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:sequencia_aa": {
+   "resposta": "MVKESFMERLKVR",
+   "trecho": "miPEP169d: MVKESFMERLKVR"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:peptideo_sintetico": {
+   "resposta": "in 10% acetic acid (v/v)",
+   "trecho": "dissolved at 10 mM in water (miPEP164a, miPEP65a), in 10% acetic acid (v/v) (miPEP169d)"
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:efeito_mirna_maduro": {
+   "resposta": "increased accumulation of the corresponding miRNA",
+   "trecho": "In each case, application of the synthetic peptide or overexpression of the miPEP increased accumulation of the corresponding miRNA (Extended Data Fig. 7)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:especie": {
+   "resposta": "M. truncatula",
+   "trecho": "d–e, miPEPs from M. truncatula."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:mirna_maduro": {
+   "resposta": "miR171e",
+   "trecho": "e, Expression of miR171e in response to overexpression of miPEP171e."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:superexpressao": {
+   "resposta": "overexpression of miPEP171e",
+   "trecho": "e, Expression of miR171e in response to overexpression of miPEP171e."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:efeito_mirna_maduro": {
+   "resposta": "increased accumulation of the corresponding miRNA",
+   "trecho": "In each case, application of the synthetic peptide or overexpression of the miPEP increased accumulation of the corresponding miRNA (Extended Data Fig. 7)."
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:tecido": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP171b:associated_mirna": {
+   "resposta": "pri-miR171b",
+   "trecho": "The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively"
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP171b:original_evidence": {
+   "resposta": "we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated",
+   "trecho": "Finally, we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated (Fig. 1d and Extended Data Fig. 2d–f), demonstrating that ORF1 is translated in the plant."
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP171b:functional_information": {
+   "resposta": "reduction of lateral root development",
+   "trecho": "Synthetic miPEP171b and miPEP165a peptides applied to plants specifically trigger the accumulation of miR171b and miR165a, leading to reduction of lateral root development and stimulation of main root growth, respectively"
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP171b:tissue_or_cell": {
+   "resposta": "lateral root initiations",
+   "trecho": "Immunofluorescence microscopy using this antibody indicated the presence of the peptide in lateral root initiations"
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP165a:associated_mirna": {
+   "resposta": "pri-miR165a",
+   "trecho": "The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively"
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP165a:original_evidence": {
+   "resposta": "immunoblotting with an antibody recognizing the miPEP165a showed the presence of this peptide in wild-type (Col-0) seedlings",
+   "trecho": "Indeed, immunoblotting with an antibody recognizing the miPEP165a showed the presence of this peptide in wild-type (Col-0) seedlings, and the amount of the peptide increased when overexpressing the miPEP165a (Fig. 3a)."
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP165a:functional_information": {
+   "resposta": "stimulation of main root growth",
+   "trecho": "Synthetic miPEP171b and miPEP165a peptides applied to plants specifically trigger the accumulation of miR171b and miR165a, leading to reduction of lateral root development and stimulation of main root growth, respectively"
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP165a:tissue_or_cell": {
+   "resposta": "endodermis cells",
+   "trecho": "The first ATG was active in endodermis cells, whereas the CTG and GTG codons were not active"
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP160b:associated_mirna": {
+   "resposta": "miR160b",
+   "trecho": "a, Expression of miR160b in response to overexpression of miPEP160b."
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP160b:original_evidence": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP160b:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP160b:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP164a:associated_mirna": {
+   "resposta": "miR164a",
+   "trecho": "b, Expression of miR164a in response to treatment with 0.1 mM of miPEP164a."
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP164a:original_evidence": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP164a:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP164a:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP319a:associated_mirna": {
+   "resposta": "miR319a",
+   "trecho": "c, Expression of miR319a in response to overexpression of miPEP319a."
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP319a:original_evidence": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP319a:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP319a:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP169d:associated_mirna": {
+   "resposta": "miR169d",
+   "trecho": "d, Expression of miR169d in response to treatment with 0.1 mM of miPEP169d."
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP169d:original_evidence": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP169d:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP169d:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP171e:associated_mirna": {
+   "resposta": "miR171e",
+   "trecho": "e, Expression of miR171e in response to overexpression of miPEP171e."
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP171e:original_evidence": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP171e:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P6_Lauressergues2015_Medicago:miPEP171e:tissue_or_cell": {
+   "resposta": null,
+   "trecho": null
+  }
+ }
+}
