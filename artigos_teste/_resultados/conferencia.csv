@@ -120,28 +120,3 @@ P7_Chen2020_videira,ORF do texto,vvi-miPEP171d1 → tissue_or_cell,grape tissue 
 P7_Chen2020_videira,ORF do texto,vvi-miPEP171d3 → original_evidence,the activity of the GUS protein was almost undetectable,"while the PromiR171d-ATG3 could also initiate the transcription of the GUS gene, but the activity of the GUS protein was almost undetectable (Fig. 5, D and E)",CONFIRMA
 P7_Chen2020_videira,ORF do texto,ath-miPEP171c → associated_mirna,the Arabidopsis ortholog of vvi-MIR171d,"application of synthetic ath-miPEP171c, the small peptide encoded by the Arabidopsis ortholog of vvi-MIR171d, inhibited the growth of primary roots",CONFIRMA
 P7_Chen2020_videira,ORF do texto,ath-miPEP171c → functional_information,could modify the root development in Arabidopsis,These results suggested that athmiPEP171c was active and could modify the root development in Arabidopsis.,CONFIRMA
-P8_Araujo2022_Fabaceae,campo do artigo,paper_title,In silico identification of candidate miRNA-encoded Peptides in four Fabaceae species,"[página 1]
-Computational Biology and Chemistry 97 (2022) 107644
-Contents lists available at ScienceDirect
-Computational Biology and Chemistry
-journal homepage: www.elsevier.com/locate/cbac
-In silico identification of candidate miRNA-encoded Peptides in four
-Fabaceae species
-Paula Machado de Araújo , Clícia Grativol *
-Laboratório de Química e Função de Proteínas e Peptídeos, Centro de Biociências e Biotecnologia, Universidade Estadual do Norte Fluminense Darcy Ribeiro, Campos dos
-Goytacazes, B",CONFIRMA
-P8_Araujo2022_Fabaceae,campo do artigo,paper_citation,Computational Biology and Chemistry 97 (2022) 107644,"[página 1]
-Computational Biology and Chemistry 97 (2022) 107644
-Contents lists available at ScienceDirect
-Computational Biology and Chemistry
-journal homepage: www.elsevier.com/locate/cbac
-In silico identification of candidate miRNA-encoded Peptides in four
-Fabaceae species
-Paula Machado de Araújo , Clícia Grativol *
-Laboratório de Química e Função de Proteínas e Peptídeos, Centro de Biociências e Biotecnologia, Universidade Estadual do Norte Fluminense Darcy Ribeiro, Campos dos
-Goytacazes, B",INCERTO
-P8_Araujo2022_Fabaceae,campo do artigo,species,"the soybean, Phaseolus vulgaris (common bean), Vigna unguiculata (cowpea), and M. truncatula","we aimed to identify candidate miPEPs encoded by ORFs present in pri-miRNAs of the soybean, Phaseolus vulgaris (common bean), Vigna unguiculata (cowpea), and M. truncatula.",CONFIRMA
-P8_Araujo2022_Fabaceae,campo do artigo,original_genome_version,"G. max Wm82.a2.v1, P. vulgaris v2.1, M. truncatula Mt4.0v1, and V. unguiculata v1.1","Genome versions used were G. max Wm82.a2.v1, P. vulgaris v2.1, M. truncatula Mt4.0v1, and V. unguiculata v1.1.",CONFIRMA
-P8_Araujo2022_Fabaceae,campo do artigo,original_evidence,ORFs encoding putative miPEPs were predicted,"From the sequences of the pri-miRNAs and the genomic regions where they were located, ORFs encoding putative miPEPs were predicted.",INCERTO
-P9_Li2024_miPEPPred,campo do artigo,paper_title,miPEPPred-FRL: A Novel Method for Predicting Plant MiRNA-Encoded Peptides Using Adaptive Feature Representation Learning,miPEPPred-FRL: A Novel Method for Predicting Plant MiRNA-Encoded Peptides Using Adaptive Feature Representation Learning,CONFIRMA
-P9_Li2024_miPEPPred,campo do artigo,paper_citation,"J. Chem. Inf. Model. 2024, 64, 2889−2900","Cite This: J. Chem. Inf. Model. 2024, 64, 2889−2900",CONFIRMA

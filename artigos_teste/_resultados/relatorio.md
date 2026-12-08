@@ -1,6 +1,6 @@
 # Relatório da extração
 
-Última execução: `claude-code / respostas.json`, 730 perguntas/chamadas (tokens de entrada: 0, saída: 0)
+Última execução: `claude-code / respostas.json`, 714 perguntas/chamadas (tokens de entrada: 0, saída: 0)
 
 | artigo | ORFs | ok | aviso | erro |
 |---|---|---|---|---|
@@ -77,21 +77,5 @@ Conferente: 10 decisões da IA revisadas; concordância 90% (9 confirmadas, 1 di
 **Flags mais comuns nas ORFs:** sem_identificacao (2)
 **Avisos da extração:**
 - Nomes de miPEP citados no texto e fora da lista (confira se são deste trabalho): miPEP165a, miPEP171b, miPEP171c, miPEP171d, miPEP172c
-
-
-## P8_Araujo2022_Fabaceae
-
-ORFs: 0 | ok: 0 | aviso: 0 | erro: 0 | tabelas com ORFs: 0/0 | captação: claude-code / respostas.json
-
-Conferente: 5 decisões da IA revisadas; concordância 60% (3 confirmadas, 0 discordâncias, 2 incertas). Detalhes em conferencia.csv.
-
-
-## P9_Li2024_miPEPPred
-
-ORFs: 0 | ok: 0 | aviso: 0 | erro: 0 | tabelas com ORFs: 0/0 | captação: claude-code / respostas.json
-
-Conferente: 2 decisões da IA revisadas; concordância 100% (2 confirmadas, 0 discordâncias, 0 incertas). Detalhes em conferencia.csv.
-**Alertas do artigo:**
-- [aviso] sem_versao_genoma: Versão do genoma não encontrada; coordenadas ficam ambíguas
 
 
