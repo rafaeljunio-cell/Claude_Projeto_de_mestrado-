@@ -102,7 +102,7 @@ def read_tables(path: Path) -> list[Table]:
     return tables
 
 
-SKIP_NAMES = {"meta.yaml", "meta.yml", "readme.md", ".gitkeep"}
+SKIP_NAMES = {"meta.yaml", "meta.yml", "readme.md", "fontes.md", ".gitkeep"}
 
 
 def _main_document(folder: Path) -> Path | None:
@@ -174,5 +174,7 @@ def load_article(folder: Path) -> Article:
 
 def list_articles(root: Path) -> list[Path]:
     root = Path(root)
+    # Pastas ainda sem o artigo (só meta.yaml e FONTES.md) ficam de fora até o PDF chegar.
     return sorted(p for p in root.iterdir()
-                  if p.is_dir() and not p.name.startswith(("_", ".")))
+                  if p.is_dir() and not p.name.startswith(("_", "."))
+                  and _main_document(p) is not None)
