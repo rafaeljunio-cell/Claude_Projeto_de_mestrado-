@@ -749,5 +749,5 @@ def test_micro_sign_restored_only_where_pdf_used_symbol_font(monkeypatch):
     pages = ["Stock at 10 mM in water. Seedlings got 0.1\nmM peptide in 500 mL medium."]
     notes = []
     out = ingest.fix_micro(Path("x.pdf"), pages, notes)[0]
-    assert "10 mM" in out and "0.1\nμM" in out and "500 μL" in out and "3 unidade" in notes[0]
+    assert "10 mM" in out and "0.1\nμM" in out and "500 μL" in out and "2 unidade" in notes[0]
     assert _squash("0.1 μM") != _squash("0.1 mM")
