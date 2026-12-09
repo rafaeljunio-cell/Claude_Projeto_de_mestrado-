@@ -42,7 +42,7 @@ ORF_FIELD_QUESTIONS = [
 
 # Muda quando o conjunto de perguntas muda (ex.: perguntas de miPEP). Artigos já
 # respondidos ganham só as perguntas novas; as respostas antigas são mantidas.
-QUESTIONS_VERSION = 2
+QUESTIONS_VERSION = 3  # 3: figuras extraídas e respostas lidas de figura
 
 INSTRUCTIONS = (
     "Responda cada pergunta separadamente, na ordem. Não gere texto: "
@@ -51,7 +51,12 @@ INSTRUCTIONS = (
     "opções exatamente como listada; para 'lista', copie os nomes exatamente. Depois de responder "
     "a pergunta de nomes de ORFs, responda os 'modelos_orf' para cada nome encontrado. Depois da "
     "pergunta de nomes de miPEPs (mipeps:...:nomes), responda TODOS os 'modelos_mipep' para cada "
-    "miPEP listado. Se respostas.json já existir, responda só os ids que ainda não estão nele."
+    "miPEP listado. Se respostas.json já existir, responda só os ids que ainda não estão nele. "
+    "Procure cada informação no texto, nas legendas, no material suplementar (texto.md), nas planilhas e, "
+    "se só existir numa figura (sequência em alinhamento, tabela em imagem, valor em gráfico com rótulo), "
+    "abra a figura listada em 'figuras' (pasta figuras/) e responda {\"resposta\": valor lido, "
+    "\"figura\": arquivo, \"trecho\": legenda copiada do texto}. Copie o que está na figura, sem "
+    "interpretar nem completar; se a leitura não for nítida, use null."
 )
 
 
@@ -118,6 +123,9 @@ def preparar(articles_dir: Path, work_dir: Path, only: set[str] | None = None, f
                     continue
             except json.JSONDecodeError:
                 pass
+        from . import figuras
+        figs = figuras.extract_figures(art, dest / "figuras")
+        art.figures = figuras.load(work_dir, art.artigo)
         rec = RecordingLLM()
         extract_article(art, rec)
         data = {
@@ -130,6 +138,9 @@ def preparar(articles_dir: Path, work_dir: Path, only: set[str] | None = None, f
                 "escolha": {"escolha": "uma das opcoes"},
                 "lista": {"respostas": ["nome copiado", "..."]},
             },
+            "notas_leitura": art.notes,
+            "figuras": [{k: (v[:800] if k == "ocr" and isinstance(v, str) else v) for k, v in f.items()}
+                        for f in figs],
             "perguntas": rec.questions,
             "modelos_orf": [{"id": f"orf:{art.artigo}:<NOME>:{campo}", "tipo": "literal",
                              "pergunta": q.replace("{nome}", "<NOME>")} for campo, q in ORF_FIELD_QUESTIONS],
@@ -144,7 +155,12 @@ def preparar(articles_dir: Path, work_dir: Path, only: set[str] | None = None, f
         if answered and same_files and not force:
             # só o conjunto de perguntas mudou: mantém as respostas e conta as que faltam
             done = json.loads((dest / "respostas.json").read_text(encoding="utf-8")).get("respostas", {})
-            novas = [q["id"] for q in rec.questions if q["id"] not in done]
+            def _irrelevante(qid: str) -> bool:
+                # coluna de uma planilha já respondida como "não tem ORFs": nunca é perguntada
+                if ":coluna:" not in qid:
+                    return False
+                return (done.get(qid.split(":coluna:")[0] + ":tem_orfs") or {}).get("escolha") == "NAO"
+            novas = [q["id"] for q in rec.questions if q["id"] not in done and not _irrelevante(q["id"])]
             summary.append({"artigo": art.artigo, "estado": "pendente" if novas else "respondido",
                             "perguntas": len(novas)})
             continue
@@ -221,6 +237,10 @@ class ReplayLLM(LLM):
         return pd.DataFrame(rows, columns=["id", "tipo", "pergunta", "resposta", "trecho",
                                            "resposta_no_pdf", "veredito_conferente"])
 
+    def figures_for(self, artigo: str) -> dict:
+        from . import figuras
+        return figuras.load(self.work_dir, artigo)
+
     def reviewer_for(self, artigo: str):
         f = self.work_dir / artigo / "conferencia.json"
         return ReplayReviewer(f) if f.exists() else None
@@ -239,7 +259,8 @@ class ReplayLLM(LLM):
 
 
 class ReplayReviewer(LLM):
-    """Vereditos do subagente conferente (conferencia.json)."""
+    """Vereditos do subagente conferente (conferencia.json) e as leituras independentes que
+    ele fez das figuras (transcricoes), comparadas com as respostas lidas de figura."""
 
     provider = "claude-code-conferente"
 
@@ -247,6 +268,7 @@ class ReplayReviewer(LLM):
         super().__init__(model="conferencia.json")
         data = json.loads(Path(path).read_text(encoding="utf-8"))
         self.verdicts = data.get("vereditos", data)
+        self.transcricoes = data.get("transcricoes", {}) if "vereditos" in data else {}
 
     @staticmethod
     def answer_id(task: str) -> str:
@@ -265,3 +287,29 @@ class ReplayReviewer(LLM):
     def structured(self, task, system, user, model_cls, schema=None):
         v = str(self.verdicts.get(self.answer_id(task), "INCERTO")).upper()
         return Choice(escolha=v if v in ("CONFIRMA", "DISCORDA", "INCERTO") else "INCERTO")
+
+
+def figure_tasks(work_dir: Path, artigo: str) -> list[dict]:
+    """Respostas lidas de figura, SEM o valor, para o conferente ler a figura às cegas.
+    Grava trabalho/<artigo>/figuras_conferir.json e devolve a lista."""
+    d = Path(work_dir) / artigo
+    f = d / "respostas.json"
+    if not f.exists():
+        return []
+    ans = json.loads(f.read_text(encoding="utf-8")).get("respostas", {})
+    perguntas = {}
+    q = d / "perguntas.json"
+    if q.exists():
+        perguntas = {x["id"]: x.get("pergunta", "") for x in json.loads(q.read_text(encoding="utf-8"))["perguntas"]}
+    tasks = []
+    for qid, a in ans.items():
+        if not isinstance(a, dict) or not a.get("figura") or not a.get("resposta"):
+            continue
+        pergunta = perguntas.get(qid, "")
+        if not pergunta and qid.startswith("mipep:") and qid.count(":") >= 3:
+            _, _, nome, campo = qid.split(":", 3)
+            if campo in mipep.MIPEP_FIELDS:
+                pergunta = mipep.question(campo, nome)
+        tasks.append({"id": qid, "pergunta": pergunta, "figura": a["figura"]})
+    (d / "figuras_conferir.json").write_text(json.dumps(tasks, ensure_ascii=False, indent=1), encoding="utf-8")
+    return tasks

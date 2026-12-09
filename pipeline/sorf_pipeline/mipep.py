@@ -97,6 +97,10 @@ def is_mipep_article(art: Article) -> bool:
 def _page_of(art: Article, text: str | None) -> str:
     if not text:
         return NA
+    from .figuras import parse_tag
+    fig, where, _ = parse_tag(text)
+    if fig:
+        return f"figura {fig} ({where})"
     t = _squash(text)
     if len(t) < 3:
         return NA
@@ -175,18 +179,22 @@ def extract_mipeps(art: Article, llm: LLM, paper: dict | None = None,
         pages: set[str] = set()
         for campo in MIPEP_FIELDS:
             val, trecho, why = ask_literal(llm, task_id(art.artigo, nome, campo), question(campo, nome),
-                                           ctx, corpus_sq)
+                                           ctx, corpus_sq, art.figures)
             if why:
                 alerts.append(f"{campo}: resposta descartada")
                 res.warnings.append(f"{nome}/{campo}: resposta descartada ({why})")
             row[campo] = val or NA
             page = _page_of(art, trecho or val) if val else NA
-            if page != NA:
+            from_fig = page.startswith("figura ")
+            if from_fig:
+                pages.add(page)
+            elif page != NA:
                 pages.update(page.split(","))
             res.evidence.append({
                 "artigo": art.artigo, "mipep": nome, "campo": campo, "rotulo": MIPEP_FIELDS[campo][0],
                 "pergunta": question(campo, nome), "valor": val or NA, "trecho": trecho or NA,
-                "pagina": page, "resposta_no_pdf": "sim" if val else ("descartada" if why else "não informado"),
+                "pagina": page,
+                "resposta_no_pdf": ("figura" if from_fig else "sim") if val else ("descartada" if why else "não informado"),
                 "veredito_conferente": NA,
             })
 
@@ -292,6 +300,18 @@ def finish(res: MipepResult, reviewer=None) -> MipepResult:
             if ev["mipep"] != row["mipep"] or ev["resposta_no_pdf"] == "planilha":
                 continue
             vazio = ev["valor"] == NA
+            if ev["resposta_no_pdf"] == "figura":
+                # dupla transcrição: o conferente lê a mesma figura sem ver a resposta
+                segunda = (getattr(reviewer, "transcricoes", {}) or {}).get(
+                    task_id(row["artigo"], row["mipep"], ev["campo"])) if reviewer is not None else None
+                if not segunda:
+                    alerts.append(f"{ev['campo']}: lido da figura, sem segunda leitura independente")
+                elif _squash(str(segunda)) == _squash(ev["valor"]):
+                    alerts.append(f"{ev['campo']}: lido da figura; segunda leitura independente confere")
+                else:
+                    alerts.append(f"{ev['campo']}: lido da figura e a segunda leitura difere "
+                                  f"({str(segunda)[:60]}); confira na figura")
+                    status = "erro"
             v = _verdict(reviewer, row["artigo"], row["mipep"], ev["campo"], "" if vazio else ev["valor"],
                          None if ev["trecho"] == NA else ev["trecho"])
             if v:

@@ -119,8 +119,15 @@ class QuoteChecker:
 
 
 def check_quotes(evidence: list[dict], checker: QuoteChecker) -> list[dict]:
+    from .figuras import parse_tag
+
     f = []
     for ev in evidence:
+        fig, where, _ = parse_tag(ev.get("quote"))
+        if fig:
+            f.append(flag("aviso", "lido_de_figura",
+                          f"'{ev.get('field')}' foi lido da figura {fig} ({where}); confira na figura"))
+            continue
         if not checker.found(ev.get("quote", "")):
             f.append(flag("aviso", "trecho_nao_encontrado",
                           f"Trecho citado para '{ev.get('field')}' não foi achado no artigo: "

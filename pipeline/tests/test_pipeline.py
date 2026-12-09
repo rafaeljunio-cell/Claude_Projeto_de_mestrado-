@@ -666,3 +666,75 @@ def test_mipep_from_table_rows():
     r = res.rows[0]
     assert r["origem"] == "planilha: TableS1.xlsx::cat" and r["posicao_orf"] == "SL3.0ch01(+)"
     assert r["traducao_confere"] == "sim" and r["status"] == "ok" and r["tamanho_aa_contado"] == "11"
+
+
+def _fig_article(tmp_path):
+    """Artigo cuja sequência só está numa figura (como o alinhamento do Ormancey 2021)."""
+    from PIL import Image, ImageDraw
+    a = tmp_path / "articles" / "P9"
+    a.mkdir(parents=True)
+    (a / "paper.txt").write_text(MIPEP_TEXT.replace("(MKTLLRVAS)", "").replace("P8", "P9")
+                                 + "\nFigure 1. Sequence alignment of miPEP165a.\n")
+    (a / "meta.yaml").write_text("artigo: P9\nspecies: Arabidopsis thaliana\n")
+    im = Image.new("RGB", (600, 200), "white")
+    ImageDraw.Draw(im).text((20, 80), "miPEP165a MKTLLRVAS", fill="black")
+    im.save(a / "Figure1.png")
+    return a
+
+
+def test_figure_answer_needs_existing_figure_and_second_reading(tmp_path):
+    import json
+    from sorf_pipeline.claude_code import ReplayLLM, figure_tasks, preparar
+    from sorf_pipeline.respostas import F, L, save
+    a = _fig_article(tmp_path)
+    work = tmp_path / "trabalho"
+    preparar(a.parent, work)
+    figs = json.loads((work / "P9" / "figuras.json").read_text())
+    assert [f["arquivo"] for f in figs] == ["Figure1.png"]          # imagem solta vira figura
+    q = json.loads((work / "P9" / "perguntas.json").read_text())
+    assert q["figuras"][0]["arquivo"] == "Figure1.png"
+    m = "mipep:P9:miPEP165a:"
+    save("P9", {"mipeps:P9:nomes": ["miPEP165a"], "orfs:P9:nomes": [],
+                m + "sequencia_aa": F("MKTLLRVAS", "Figure1.png", "Sequence alignment of miPEP165a."),
+                m + "tamanho_aa": F("12 aa", "Figura_que_nao_existe.png"),     # descartada no montar
+                m + "pri_mirna": L("pri-miR165a")}, work=work)
+    tasks = figure_tasks(work, "P9")
+    assert {t["id"] for t in tasks} == {m + "sequencia_aa", m + "tamanho_aa"}
+    assert all("resposta" not in t for t in tasks)                   # leitura às cegas
+
+    args = Namespace(max_chars=100000, online=False, max_aa=100, max_genome_checks=0, out=str(tmp_path / "out"))
+
+    def run(transcricoes):
+        (work / "P9" / "conferencia.json").write_text(json.dumps(
+            {"vereditos": {m + "sequencia_aa": "CONFIRMA"}, "transcricoes": transcricoes}))
+        return process_article(a, ReplayLLM(work), None, Vocab.load(), args, set())["mipeps"].iloc[0]
+
+    row = run({m + "sequencia_aa": "MKTLLRVAS"})
+    assert row["sequencia_aa"] == "MKTLLRVAS" and row["tamanho_aa_contado"] == "9"
+    assert row["tamanho_aa"] == "NA"                                   # figura inexistente
+    assert "segunda leitura independente confere" in row["alertas"] and row["status"] == "aviso"
+    assert "figura Figure1.png" in row["paginas"]
+
+    row = run({m + "sequencia_aa": "MKTLLRVAT"})                       # leituras diferentes
+    assert row["status"] == "erro" and "segunda leitura difere" in row["alertas"]
+
+    row = run({})
+    assert "sem segunda leitura independente" in row["alertas"]
+
+
+def test_image_only_article_and_scanned_pdf_use_ocr(tmp_path, monkeypatch):
+    from sorf_pipeline import figuras, ingest
+    a = tmp_path / "P10"
+    a.mkdir()
+    from PIL import Image
+    Image.new("RGB", (400, 400), "white").save(a / "pagina1.jpg")
+    monkeypatch.setattr(figuras, "has_ocr", lambda: True)
+    monkeypatch.setattr(figuras, "ocr_image", lambda p, timeout=120: "miPEP171b was synthesized and applied.")
+    art = ingest.load_article(a)
+    assert art.main_file == "pagina1.jpg" and "miPEP171b" in art.pages[0]
+    assert any("OCR" in n for n in art.notes)
+
+    monkeypatch.setattr(figuras, "ocr_pdf_page", lambda pdf, page, dpi=300: "texto da página escaneada " * 3)
+    notes = []
+    pages = ingest.fill_scanned_pages(Path("x.pdf"), ["texto normal " * 10, ""], notes)
+    assert pages[1].startswith("texto da página escaneada") and "lidas por OCR" in notes[0]

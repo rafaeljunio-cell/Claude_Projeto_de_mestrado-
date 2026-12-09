@@ -40,6 +40,7 @@ Regras:
 class Literal_(BaseModel):
     resposta: Optional[str] = None
     trecho: Optional[str] = None
+    figura: Optional[str] = None   # arquivo de trabalho/<artigo>/figuras/ quando o valor só está numa figura
 
 
 class LiteralList(BaseModel):
@@ -126,13 +127,25 @@ ACCESSION_RE = re.compile(
     r"MSV\d{9}|E-MTAB-\d+|CRA\d{6}|CNP\d{7})\b")
 
 
-def check_literal(ans: Literal_, corpus_sq: str) -> tuple[Optional[str], Optional[str], Optional[str]]:
-    """Devolve (resposta, trecho, motivo_da_rejeição)."""
+def check_literal(ans: Literal_, corpus_sq: str,
+                  figures: Optional[dict] = None) -> tuple[Optional[str], Optional[str], Optional[str]]:
+    """Devolve (resposta, trecho, motivo_da_rejeição).
+
+    Resposta de texto: precisa estar no texto do artigo. Resposta lida de figura: precisa
+    apontar uma figura extraída (o trecho volta marcado com a figura; a segunda leitura,
+    feita pelo conferente, é comparada no `montar`)."""
     if not ans.resposta:
         return None, None, None
     r_sq, t_sq = _squash(ans.resposta), _squash(ans.trecho or "")
-    if len(r_sq) < 2:
+    if len(r_sq) < 2 and not ans.figura:
         return None, None, "resposta vazia"
+    if ans.figura and r_sq not in corpus_sq:
+        from .figuras import tag
+        fig = ans.figura.strip()
+        if not figures or fig not in figures:
+            return None, None, f"figura inexistente: {fig!r}"
+        legenda = (ans.trecho or "").strip() if t_sq and t_sq in corpus_sq else None
+        return ans.resposta.strip(), tag(fig, figures[fig], legenda), None
     if r_sq not in corpus_sq:
         return None, None, f"resposta não está no texto: {ans.resposta[:80]!r}"
     if t_sq and t_sq not in corpus_sq:
@@ -142,10 +155,11 @@ def check_literal(ans: Literal_, corpus_sq: str) -> tuple[Optional[str], Optiona
     return ans.resposta.strip(), (ans.trecho or "").strip() or None, None
 
 
-def ask_literal(llm: LLM, task: str, question: str, context: str, corpus_sq: str):
+def ask_literal(llm: LLM, task: str, question: str, context: str, corpus_sq: str,
+                figures: Optional[dict] = None):
     user = f"Pergunta: {question}\n\nTexto (copie daqui):\n{context}"
     ans = llm.structured(task, SYSTEM, user, Literal_)
-    return check_literal(ans, corpus_sq)
+    return check_literal(ans, corpus_sq, figures)
 
 
 def extract_paper_fields(art: Article, llm: LLM) -> tuple[PaperExtraction, list[str]]:
@@ -160,7 +174,8 @@ def extract_paper_fields(art: Article, llm: LLM) -> tuple[PaperExtraction, list[
         if art.meta.get(fld) or (fld == "original_genome_version" and art.meta.get("genome_version")):
             continue  # o meta.yaml já diz; não pergunta
         ctx = retrieve(chunks, kw, pages=pages) or "\n".join(c.text for c in chunks[:3])
-        val, quote, why = ask_literal(llm, f"campo:{art.artigo}:{fld}", question, ctx, corpus_sq)
+        val, quote, why = ask_literal(llm, f"campo:{art.artigo}:{fld}", question, ctx, corpus_sq,
+                                       art.figures)
         values[fld] = val
         if why:
             notes.append(f"{fld}: resposta descartada ({why})")
@@ -224,7 +239,8 @@ def extract_text_orfs(art: Article, llm: LLM, max_orfs: int = 20) -> tuple[list[
             ("functional_information", f"Qual efeito ou função biológica o artigo atribui ao {name}?"),
             ("tissue_or_cell", f"Em qual tecido ou tipo de célula o {name} foi estudado?"),
         ]:
-            val, quote, why = ask_literal(llm, f"orf:{art.artigo}:{name}:{fld}", q, ctx, corpus_sq)
+            val, quote, why = ask_literal(llm, f"orf:{art.artigo}:{name}:{fld}", q, ctx, corpus_sq,
+                                           art.figures)
             if why:
                 notes.append(f"{name}/{fld}: resposta descartada ({why})")
             if val:

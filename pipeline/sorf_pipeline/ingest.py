@@ -41,6 +41,8 @@ class Article:
     tables: list[Table] = field(default_factory=list)
     main_file: str = ""
     skipped: list[str] = field(default_factory=list)  # arquivos sem texto (imagens)
+    notes: list[str] = field(default_factory=list)    # avisos da leitura (ex.: páginas lidas por OCR)
+    figures: dict[str, str] = field(default_factory=dict)  # figuras extraídas: arquivo -> onde está
 
     @property
     def full_text(self) -> str:
@@ -72,6 +74,30 @@ def pdf_pages(path: Path) -> list[str]:
 
         with pdfplumber.open(path) as pdf:
             return [(pg.extract_text() or "") for pg in pdf.pages]
+
+
+def fill_scanned_pages(path: Path, pages: list[str], notes: list[str] | None = None,
+                       min_chars: int = 40) -> list[str]:
+    """Páginas sem camada de texto (PDF escaneado, página que é só uma imagem) são lidas
+    por OCR. O texto do OCR passa a valer como texto do artigo para conferir as respostas."""
+    from .figuras import has_ocr, ocr_pdf_page
+
+    empty = [i for i, t in enumerate(pages) if len((t or "").strip()) < min_chars]
+    if not empty:
+        return pages
+    if not has_ocr():
+        if notes is not None:
+            notes.append(f"{path.name}: {len(empty)} página(s) sem texto e sem OCR instalado (tesseract)")
+        return pages
+    done = []
+    for i in empty:
+        txt = ocr_pdf_page(path, i + 1)
+        if len(txt.strip()) >= min_chars:
+            pages[i] = txt
+            done.append(str(i + 1))
+    if done and notes is not None:
+        notes.append(f"{path.name}: página(s) {', '.join(done)} sem texto, lidas por OCR (confira os valores)")
+    return pages
 
 
 def docx_text(path: Path) -> str:
@@ -125,7 +151,12 @@ def _main_document(folder: Path) -> Path | None:
         main = [p for p in pdfs if not _SUPP_NAME.search(p.stem)] or pdfs
         return max(main, key=lambda p: p.stat().st_size)
     others = [p for p in files if p.suffix.lower() in {".docx"} | TEXT_EXT]
-    return max(others, key=lambda p: p.stat().st_size) if others else None
+    if others:
+        return max(others, key=lambda p: p.stat().st_size)
+    # artigo só em imagens (fotos ou escaneado em jpg/png/tif): lido por OCR
+    from .figuras import IMG_EXT
+    imgs = sorted(p for p in files if p.suffix.lower() in IMG_EXT)
+    return imgs[0] if imgs else None
 
 
 def _read_supplementary(art: "Article", p: Path) -> None:
@@ -134,13 +165,14 @@ def _read_supplementary(art: "Article", p: Path) -> None:
         if ext in TABLE_EXT:
             art.tables.extend(read_tables(p))
         elif ext == ".pdf":
-            art.supp_text[p.name] = "\n".join(pdf_pages(p))
+            art.supp_text[p.name] = "\n".join(fill_scanned_pages(p, pdf_pages(p), art.notes))
         elif ext == ".docx":
             art.supp_text[p.name] = docx_text(p)
         elif ext in TEXT_EXT:
             art.supp_text[p.name] = p.read_text(encoding="utf-8", errors="replace")
         else:
-            art.skipped.append(p.name)  # imagens etc.: não dá para extrair texto
+            # imagens: viram figuras (trabalho/<artigo>/figuras) e o OCR fica em figuras.json
+            art.skipped.append(p.name)
     except Exception as exc:  # um arquivo ruim não derruba o artigo
         art.supp_text[f"{p.name} (ERRO)"] = f"Falha ao ler: {exc}"
 
@@ -155,14 +187,23 @@ def load_article(folder: Path) -> Article:
     main = _main_document(folder)
     if main is None:
         raise FileNotFoundError(f"Nenhum PDF/texto principal em {folder}")
+    from .figuras import IMG_EXT, has_ocr, ocr_image
+
+    notes: list[str] = []
     if main.suffix.lower() == ".pdf":
-        pages = pdf_pages(main)
+        pages = fill_scanned_pages(main, pdf_pages(main), notes)
     elif main.suffix.lower() == ".docx":
         pages = [docx_text(main)]
+    elif main.suffix.lower() in IMG_EXT:
+        # artigo só em imagens: cada imagem vira uma página, lida por OCR
+        imgs = sorted(p for p in folder.iterdir() if p.is_file() and p.suffix.lower() in IMG_EXT)
+        pages = [ocr_image(p) for p in imgs]
+        notes.append(("artigo só em imagens, lido por OCR: " + ", ".join(p.name for p in imgs))
+                     if has_ocr() else "artigo só em imagens e sem OCR instalado (tesseract)")
     else:
         pages = main.read_text(encoding="utf-8", errors="replace").split("\f")
 
-    art = Article(artigo=artigo, folder=folder, meta=meta, pages=pages, main_file=main.name)
+    art = Article(artigo=artigo, folder=folder, meta=meta, pages=pages, main_file=main.name, notes=notes)
 
     # Material suplementar: a pasta supplementary/ E qualquer outro arquivo
     # solto na pasta do artigo (planilhas, docx, PDFs menores).

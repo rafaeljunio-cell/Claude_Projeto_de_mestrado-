@@ -17,5 +17,6 @@ where claude >nul 2>nul || (
   echo Depois abra um terminal novo, rode "claude" uma vez para entrar na sua conta e use extrair.bat.
   pause & exit /b 1
 )
+where tesseract >nul 2>nul || echo Opcional: instale o Tesseract (OCR) para ler PDFs escaneados e figuras: https://github.com/UB-Mannheim/tesseract/wiki
 echo Pronto. Edite pipeline\config.yaml com a pasta do Google Drive e use extrair.bat
 pause

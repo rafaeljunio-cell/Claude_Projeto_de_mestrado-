@@ -57,6 +57,9 @@ conservação). Troque `<NOME>` pelo nome no `id` e na pergunta. Para cada campo
 
 - procure o nome do miPEP em `texto.md` com Grep e leia o parágrafo inteiro, as legendas de
   figuras e o material suplementar (seção `=====` do arquivo);
+- se o campo não estiver no texto, procure nas planilhas (perguntas de tabela) e nas **figuras**
+  (veja a seção "Figuras" abaixo). Sequências de miPEPs muitas vezes só aparecem em alinhamentos
+  ou tabelas em imagem;
 - copie a resposta e a frase completa de onde ela saiu, exatamente como estão;
 - a sequência de aminoácidos vai só com as letras, sem espaços nem números;
 - se o artigo não informa aquele campo para aquele miPEP, use `null`. Nunca preencha com o
@@ -64,6 +67,37 @@ conservação). Troque `<NOME>` pelo nome no `id` e na pergunta. Para cada campo
 
 O `montar` confere cada resposta no PDF, anota a página, compara tamanho e tradução da
 sequência e grava `mipeps.xlsx` (abas miPEPs, Evidências e Campos).
+
+### Figuras, imagens e PDFs escaneados
+
+O `preparar` extrai as figuras de todos os PDFs (principal e suplementares) e as imagens soltas
+da pasta para `trabalho/<artigo>/figuras/`, e lista cada uma em `perguntas.json` (`figuras`) e em
+`figuras.json`, com a origem, a página, a legenda copiada do texto e o OCR. Páginas sem texto
+(PDF escaneado) e artigos que são só imagens já chegam lidos por OCR em `texto.md`, e
+`notas_leitura` avisa quando isso acontece.
+
+Quando um valor **só** existe numa figura (sequência num alinhamento, tabela em imagem, rótulo
+de gráfico):
+
+1. use o OCR de `figuras.json` só para achar a figura certa;
+2. abra a figura com Read e leia o valor você mesmo (o OCR erra letras: não copie dele);
+3. responda `{"resposta": "valor lido", "figura": "arquivo.png", "trecho": "legenda copiada do texto"}`;
+4. copie só o que está escrito na figura, sem completar nem interpretar. Se a leitura não for
+   nítida, use `null`.
+
+Se o valor estiver no texto **e** na figura, use o texto (resposta literal comum). O `montar`
+só aceita resposta de figura se o arquivo existir, e exige uma segunda leitura independente
+(passo 3).
+
+Para gravar, use o ajudante do pipeline, que confere cada resposta antes de salvar:
+
+```
+python -c "import sys; sys.path.insert(0, 'pipeline'); from sorf_pipeline.respostas import save, L, F, N; ..."
+```
+
+`L(resposta, trecho)` para texto, `F(resposta, figura, legenda)` para figura, `N` para não
+informado. Ele mostra o que não confere ("FORA DO TEXTO", "FIGURA INEXISTENTE") e quantas
+perguntas faltam.
 
 Grave `trabalho/<artigo>/respostas.json` neste formato (um objeto por `id`):
 
@@ -84,6 +118,10 @@ Não pule perguntas: uma pergunta sem resposta vira NA no banco. Se `respostas.j
 só os ids que faltam.
 
 ## Passo 3: conferência independente
+
+Antes, rode `python captacao.py figuras` (com `--only` se houver). Ele grava, para cada artigo
+com respostas lidas de figura, `trabalho/<artigo>/figuras_conferir.json`: a pergunta e a figura,
+**sem** a resposta, para o conferente ler a figura às cegas.
 
 Para cada artigo respondido, chame o subagente **conferente** (ferramenta Agent, também chamada Task), passando
 só o nome da pasta `trabalho/<artigo>`. Ele trabalha com contexto limpo, revisa cada

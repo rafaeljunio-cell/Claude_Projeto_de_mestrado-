@@ -32,11 +32,16 @@ def process_article(folder: Path, llm, llm2, vocab: Vocab, args, unmapped: set) 
     art = load_article(folder)
     if hasattr(llm, "use_article"):  # respostas gravadas pelo Claude Code
         llm.use_article(art.artigo)
+        if hasattr(llm, "figures_for"):
+            art.figures = llm.figures_for(art.artigo)
         if llm2 is None and hasattr(llm, "reviewer_for"):
             llm2 = llm.reviewer_for(art.artigo)
     print(f"[{art.artigo}] {len(art.pages)} páginas, {len(art.tables)} tabelas, "
           f"{len(art.supp_text)} textos suplementares | principal: {art.main_file}"
-          + (f" | ignorados (sem texto): {', '.join(art.skipped)}" if art.skipped else ""), flush=True)
+          + (f" | imagens: {', '.join(art.skipped)}" if art.skipped else "")
+          + (f" | figuras: {len(art.figures)}" if art.figures else ""), flush=True)
+    for n in art.notes:
+        print(f"  leitura: {n}", flush=True)
     ext = extract_article(art, llm, max_chars=args.max_chars)
     paper = ext.paper.paper
 
@@ -412,6 +417,16 @@ def cmd_montar(args):
         print(f"AVISO {a}: {len(m)} perguntas sem resposta válida (ex.: {m[0]}); viraram NA/NENHUMA.")
 
 
+def cmd_figuras(args):
+    """Lista, para o conferente, as respostas lidas de figura (sem o valor): leitura às cegas."""
+    from .claude_code import figure_tasks
+    arts = args.only.split(",") if args.only else sorted(p.name for p in WORK_DIR.iterdir() if p.is_dir())
+    for a in arts:
+        t = figure_tasks(WORK_DIR, a)
+        if t:
+            print(f"{a}: {len(t)} respostas lidas de figura -> trabalho/{a}/figuras_conferir.json")
+
+
 def cmd_qc(args):
     """Valida um CSV já existente (sem IA)."""
     df = pd.read_csv(args.csv, dtype=str, keep_default_na=False)
@@ -494,6 +509,10 @@ def main(argv=None):
         m._add_action(action)
     m.set_defaults(func=cmd_montar, provider=None, model=None, num_ctx=None,
                    crosscheck_provider=None, crosscheck_model=None)
+
+    fg = sub.add_parser("figuras", help="passo 3a: lista as respostas lidas de figura para a segunda leitura")
+    fg.add_argument("--only")
+    fg.set_defaults(func=cmd_figuras)
 
     q = sub.add_parser("qc", help="valida um CSV existente sem usar IA")
     q.add_argument("--csv", required=True)

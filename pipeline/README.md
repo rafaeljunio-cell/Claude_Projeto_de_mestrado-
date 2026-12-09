@@ -68,6 +68,10 @@ padrão-ouro curado à mão.
 4. **Este repositório**: GitHub Desktop ou Code → Download ZIP.
 5. Dê dois cliques em **`instalar.bat`** (ou `./instalar.sh`): instala as bibliotecas,
    incluindo o Biopython, e confere se o Claude Code está instalado.
+6. **OCR (opcional, recomendado)**: para ler PDFs escaneados, artigos em imagem e o texto
+   das figuras, instale o Tesseract (Windows: https://github.com/UB-Mannheim/tesseract/wiki,
+   marque "Add to PATH"; Mac: `brew install tesseract`; Linux: `apt install tesseract-ocr`).
+   Sem ele, as figuras são extraídas mesmo assim e o Claude Code as lê como imagem.
 
 ## Uso
 
