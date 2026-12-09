@@ -1,0 +1,146 @@
+{
+ "respostas": {
+  "campo:P16_Ormancey2020_Arabidopsis:paper_title": {
+   "resposta": "Internalization of miPEP165a into Arabidopsis Roots Depends on both Passive Diffusion and Endocytosis-Associated Processes",
+   "trecho": "Internalization of miPEP165a into Arabidopsis Roots Depends on both Passive Diffusion and Endocytosis-Associated Processes"
+  },
+  "campo:P16_Ormancey2020_Arabidopsis:paper_citation": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P16_Ormancey2020_Arabidopsis:original_genome_version": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P16_Ormancey2020_Arabidopsis:original_evidence": {
+   "resposta": "we followed the internalization of fluorescent-labelled miPEP165a into roots and compared its uptake into endocytosis-altered mutants to that observed in wild-type plants treated or not with endocytosis inhibitors",
+   "trecho": "Here, after analyzing the effect of Arabidopsis thaliana miPEP165a on root and aerial part development, we followed the internalization of fluorescent-labelled miPEP165a into roots and compared its uptake into endocytosis-altered mutants to that observed in wild-type plants treated or not with endocytosis inhibitors."
+  },
+  "campo:P16_Ormancey2020_Arabidopsis:tissue_or_cell": {
+   "resposta": "Arabidopsis roots",
+   "trecho": "4.4. Peptide Uptake in Arabidopsis Roots"
+  },
+  "orfs:P16_Ormancey2020_Arabidopsis:nomes": {
+   "respostas": [
+    "miPEP165a"
+   ]
+  },
+  "mipeps:P16_Ormancey2020_Arabidopsis:nomes": {
+   "respostas": [
+    "miPEP165a"
+   ]
+  },
+  "orf:P16_Ormancey2020_Arabidopsis:miPEP165a:associated_mirna": {
+   "resposta": "pri-miR165a",
+   "trecho": "Similarly, water and scrambled miPEP165a had no effect on the expression of pri-miR165a compared to miPEP165a (Figure S1A)."
+  },
+  "orf:P16_Ormancey2020_Arabidopsis:miPEP165a:original_evidence": {
+   "resposta": "we followed the internalization of fluorescent-labelled miPEP165a into roots",
+   "trecho": "Here, after analyzing the effect of Arabidopsis thaliana miPEP165a on root and aerial part development, we followed the internalization of fluorescent-labelled miPEP165a into roots and compared its uptake into endocytosis-altered mutants to that observed in wild-type plants treated or not with endocytosis inhibitors."
+  },
+  "orf:P16_Ormancey2020_Arabidopsis:miPEP165a:functional_information": {
+   "resposta": "miPEP165a promotes primary root growth by increasing cell division in the root apical meristem",
+   "trecho": "since we showed that miPEP165a promotes primary root growth by increasing cell division in the root apical meristem (Figure 1)."
+  },
+  "orf:P16_Ormancey2020_Arabidopsis:miPEP165a:tissue_or_cell": {
+   "resposta": "Arabidopsis roots",
+   "trecho": "4.4. Peptide Uptake in Arabidopsis Roots"
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "Here, after analyzing the effect of Arabidopsis thaliana miPEP165a on root and aerial part development, we followed the internalization of fluorescent-labelled miPEP165a into roots and compared its uptake into endocytosis-altered mutants to that observed in wild-type plants treated or not with endocytosis inhibitors."
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:pri_mirna": {
+   "resposta": "pri-miR165a",
+   "trecho": "Similarly, water and scrambled miPEP165a had no effect on the expression of pri-miR165a compared to miPEP165a (Figure S1A)."
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:mirna_maduro": {
+   "resposta": "miR165a",
+   "trecho": "of their target genes [5]. Among miPEPs, miPEP165a induces the accumulation of mature miR165a,"
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:sequencia_aa": {
+   "resposta": "MRVKLFQLRGMLSGSRIL",
+   "trecho": "miPEP165a (MRVKLFQLRGMLSGSRIL), miPEP165a fused to fluorescein (miPEP165a-FAM),"
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:peptideo_sintetico": {
+   "resposta": "watering plants with 100 µM of peptide",
+   "trecho": "We first observed that watering plants with 100 µM of peptide was much more efficient at increasing the primary root length than treatments performed with only 10 µM of peptide, the concentration used in the previous study [5] (Figure 1A)."
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:concentracao": {
+   "resposta": "100 µM",
+   "trecho": "We first observed that watering plants with 100 µM of peptide was much more efficient at increasing the primary root length than treatments performed with only 10 µM of peptide, the concentration used in the previous study [5] (Figure 1A)."
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:efeito_pri_mirna": {
+   "resposta": "applying miPEP165a at 100 µM also induced the activation of the pri-miRNA from which it originates",
+   "trecho": "In addition, similar to the concentration of 10 µM previously used [5], applying miPEP165a at 100 µM also induced the activation of the pri-miRNA from which it originates (Figure S1A)."
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:efeito_mirna_maduro": {
+   "resposta": "miPEP165a induces the accumulation of mature miR165a",
+   "trecho": "of their target genes [5]. Among miPEPs, miPEP165a induces the accumulation of mature miR165a,"
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:fenotipo": {
+   "resposta": "miPEP165a accelerates the appearance of the inflorescence stem and the flowering time of Arabidopsis wild-type plants",
+   "trecho": "Here, we observed that miPEP165a accelerates the appearance of the inflorescence stem and the flowering time of Arabidopsis wild-type plants (Figure 2)."
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:funcao_biologica": {
+   "resposta": "miPEP165a promotes primary root growth by increasing cell division in the root apical meristem",
+   "trecho": "since we showed that miPEP165a promotes primary root growth by increasing cell division in the root apical meristem (Figure 1)."
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:tecido": {
+   "resposta": "Arabidopsis roots",
+   "trecho": "4.4. Peptide Uptake in Arabidopsis Roots"
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:condicao": {
+   "resposta": "seedlings were treated daily for 4 days",
+   "trecho": "Three days after sowing, seedlings were treated daily for 4 days either with water, 2.5% acetonitrile, 100 µM scrambled miPEP165a, 100 µM irrelevant peptides (PEP1, PEP2, PEP3), or fluorescein (control conditions) or with 100 µM miPEP165a or miPEP165a-FAM (treated conditions)."
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:mecanismo": {
+   "resposta": "entry of miPEP165a involves both a passive diffusion at the root apex and endocytosis-associated internalization in the differentiation and mature zones",
+   "trecho": "The results show that entry of miPEP165a involves both a passive diffusion at the root apex and endocytosis-associated internalization in the differentiation and mature zones."
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  }
+ }
+}

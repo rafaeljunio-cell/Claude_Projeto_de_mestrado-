@@ -1,0 +1,86 @@
+{
+  "artigo": "P25_Gautam2025_Arabidopsis",
+  "meta": {
+    "artigo": "P25_Gautam2025_Arabidopsis",
+    "species": "Arabidopsis thaliana",
+    "DOI": "10.1093/plphys/kiaf152"
+  },
+  "paper": {
+    "paper": {
+      "DOI": "10.1093/plphys/kiaf152",
+      "paper_title": "miR858a-encoded peptide, miPEP858a, interacts with miR858a promoter and requires C-terminus for the associated functions",
+      "paper_citation": null,
+      "species": null,
+      "original_genome_version": null,
+      "original_evidence": "a western blot analysis was performed using both N-terminal- and C-terminal-specific antibodies",
+      "evidence_methods": [],
+      "tissue_or_cell": "five-day-old seedlings of WT and miPEP858aCR",
+      "data_source": null,
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "miR858a-encoded peptide, miPEP858a, interacts with miR858a promoter and requires C-terminus for the associated functions",
+          "page": null
+        },
+        {
+          "field": "original_evidence",
+          "quote": "To confirm the presence of the truncated miPEP858a protein in planta, a western blot analysis was performed using both N-terminal- and C-terminal-specific antibodies (Supplementary Fig. S2).",
+          "page": null
+        },
+        {
+          "field": "tissue_or_cell",
+          "quote": "Western blot analysis of N-terminal antibody and C-terminal antibody of miPEP858a peptide in five-day-old seedlings of WT and miPEP858aCR, red star showing the band size.",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": [
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP858a",
+        "original_orf_type": null,
+        "associated_mirna": "pri-miR858a",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": "a western blot analysis was performed using both N-terminal- and C-terminal-specific antibodies",
+        "tissue_or_cell": null,
+        "functional_information": null,
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "In this study, we elucidated that the pri-miR858a-derived peptide, miPEP858a, directly interacts with the promoter of the MIR858 gene in Arabidopsis (Arabidopsis thaliana).",
+            "page": null
+          },
+          {
+            "field": "original_evidence",
+            "quote": "To confirm the presence of the truncated miPEP858a protein in planta, a western blot analysis was performed using both N-terminal- and C-terminal-specific antibodies (Supplementary Fig. S2).",
+            "page": null
+          }
+        ]
+      }
+    ]
+  },
+  "mapeamentos": {},
+  "avisos_extracao": [
+    "miPEP858a/functional_information: resposta descartada (resposta não está no texto: 'regulates flavonoid biosynthesis and development in Arabidopsis')",
+    "miPEP858a/tissue_or_cell: resposta descartada (resposta não está no texto: 'five-day-old seedlings of WT and miPEP858aCR')",
+    "Nomes de miPEP citados no texto e fora da lista (confira se são deste trabalho): MiPEP31, miPEP156a, miPEP164c, miPEP165, miPEP165a, miPEP171d, miPEP172b, miPEP172c, miPEP31, miPEP3635b, miPEP408, miPEP858, miPEP858CR"
+  ],
+  "flags_artigo": [
+    {
+      "gravidade": "aviso",
+      "codigo": "sem_versao_genoma",
+      "mensagem": "Versão do genoma não encontrada; coordenadas ficam ambíguas"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "artigo": "P26_Fan2025_videira",
+  "meta": {
+    "artigo": "P26_Fan2025_videira",
+    "species": "Vitis vinifera",
+    "DOI": "10.1093/plphys/kiaf144"
+  },
+  "paper": {
+    "paper": {
+      "DOI": "10.1093/plphys/kiaf144",
+      "paper_title": "The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine",
+      "paper_citation": null,
+      "species": null,
+      "original_genome_version": null,
+      "original_evidence": "fusing a mutated GFP (GFPmut; where the start codon ATGGTG is mutated to ATTGTT) to the C-terminal of ORF1 (no termination codon)",
+      "evidence_methods": [],
+      "tissue_or_cell": "grapevine plantlets",
+      "data_source": null,
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine",
+          "page": null
+        },
+        {
+          "field": "original_evidence",
+          "quote": "We also generated a construct by fusing a mutated GFP (GFPmut; where the start codon ATGGTG is mutated to ATTGTT) to the C-terminal of ORF1 (no termination codon) (Fig. 1B).",
+          "page": null
+        },
+        {
+          "field": "tissue_or_cell",
+          "quote": "To investigate the heat stress response profile of miRNAs, we performed small RNA transcriptome sequencing on grapevine plantlets and found that vvi-miR398 expression was significantly induced (Zhang et al. 2023).",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": [
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP398b",
+        "original_orf_type": null,
+        "associated_mirna": "pri-miR398b",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": "LC-MS/MS analysis",
+        "tissue_or_cell": "grapevine plantlets",
+        "functional_information": "regulates heat tolerance in grapevine",
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "C) miPEP398b sequence is encoded by pri-miR398b.",
+            "page": null
+          },
+          {
+            "field": "original_evidence",
+            "quote": "By LC-MS/MS analysis, we identified the miPEP398b fragment (Supplementary Fig. S2B).",
+            "page": null
+          },
+          {
+            "field": "functional_information",
+            "quote": "The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "D) The expression of pre-miR398b in grapevine plantlets treated with water (Mock) and different concentrations of synthetic miPEP398b.",
+            "page": null
+          }
+        ]
+      }
+    ]
+  },
+  "mapeamentos": {
+    "Supplementary Table S1.xlsx::primer": {
+      "contains_orfs": false,
+      "header_row": 2,
+      "column_map": {},
+      "constants": {},
+      "row_filter": null,
+      "notes": null
+    }
+  },
+  "avisos_extracao": [
+    "Nomes de miPEP citados no texto e fora da lista (confira se são deste trabalho): miPEP172b, miPEP3635b"
+  ],
+  "flags_artigo": [
+    {
+      "gravidade": "aviso",
+      "codigo": "sem_versao_genoma",
+      "mensagem": "Versão do genoma não encontrada; coordenadas ficam ambíguas"
+    }
+  ]
+}

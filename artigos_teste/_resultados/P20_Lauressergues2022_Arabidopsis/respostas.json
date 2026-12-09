@@ -1,0 +1,2478 @@
+{
+ "respostas": {
+  "campo:P20_Lauressergues2022_Arabidopsis:paper_title": {
+   "resposta": "Characterization of plant microRNA-encoded peptides (miPEPs) reveals molecular mechanisms from the translation to activity and specificity",
+   "trecho": "Characterization of plant microRNA-encoded peptides (miPEPs) reveals molecular mechanisms from the translation to activity and specificity"
+  },
+  "campo:P20_Lauressergues2022_Arabidopsis:paper_citation": {
+   "resposta": "Lauressergues et al., 2022, Cell Reports 38, 110339",
+   "trecho": "Lauressergues et al., 2022, Cell Reports 38, 110339"
+  },
+  "campo:P20_Lauressergues2022_Arabidopsis:species": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "campo:P20_Lauressergues2022_Arabidopsis:original_genome_version": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P20_Lauressergues2022_Arabidopsis:original_evidence": {
+   "resposta": "we performed an in vitro transcription/translation in wheat germ extracts of three different transcripts containing HA-tagged miPEPs putatively expressed from the first ORF",
+   "trecho": "To investigate the putative translatability of these short transcripts, we performed an in vitro transcription/translation in wheat germ extracts of three different transcripts containing HA-tagged miPEPs putatively expressed from the first ORF."
+  },
+  "campo:P20_Lauressergues2022_Arabidopsis:tissue_or_cell": {
+   "resposta": "seedlings, leaves, rosettes, flowers",
+   "trecho": "Total RNAs from different tissues (seedlings, leaves, rosettes, flowers) were extracted with Tri Reagent (Sigma, St Louis, MO) according to the manufacturer’s protocol and sequenced with PacBio (Plateforme GENTYANE INRAE Clermont-Ferrand, France)."
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::pri-miRNA sequences:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::RACE PCR primers:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P20_Lauressergues2022_Arabidopsis:mmc2.xlsx::constructs sequences:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "orfs:P20_Lauressergues2022_Arabidopsis:nomes": {
+   "respostas": [
+    "AtmiPEP156a",
+    "AtmiPEP156c4",
+    "AtmiPEP162a",
+    "AtmiPEP162b",
+    "AtmiPEP163",
+    "AtmiPEP167a",
+    "AtmiPEP167b2",
+    "AtmiPEP169l",
+    "AtmiPEP172b",
+    "AtmiPEP319a",
+    "AtmiPEP319a2",
+    "AtmiPEP395c4",
+    "AtmiPEP396a",
+    "BomiPEP156a",
+    "BomiPEP167a",
+    "BrmiPEP156a",
+    "BrmiPEP167a",
+    "MtmiPEP171b",
+    "MtmiPEP171b2",
+    "miPEP858a"
+   ]
+  },
+  "mipeps:P20_Lauressergues2022_Arabidopsis:nomes": {
+   "respostas": [
+    "AtmiPEP156a",
+    "AtmiPEP156c4",
+    "AtmiPEP162a",
+    "AtmiPEP162b",
+    "AtmiPEP163",
+    "AtmiPEP167a",
+    "AtmiPEP167b2",
+    "AtmiPEP169l",
+    "AtmiPEP172b",
+    "AtmiPEP319a",
+    "AtmiPEP319a2",
+    "AtmiPEP395c4",
+    "AtmiPEP396a",
+    "BomiPEP156a",
+    "BomiPEP167a",
+    "BrmiPEP156a",
+    "BrmiPEP167a",
+    "MtmiPEP171b",
+    "MtmiPEP171b2",
+    "miPEP858a"
+   ]
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:associated_mirna": {
+   "resposta": "pri-miR156a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:original_evidence": {
+   "resposta": "an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides",
+   "trecho": "This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:functional_information": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:original_evidence": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:functional_information": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:associated_mirna": {
+   "resposta": "pri-miR162a",
+   "trecho": "(D) Relative expression of FL and AS transcripts of pri-miR157a and pri-miR162a in WT Col-0 line compared with expression in hyl1 mutant line."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:original_evidence": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:functional_information": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:original_evidence": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:functional_information": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:original_evidence": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:functional_information": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:associated_mirna": {
+   "resposta": "pri-miR167a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:original_evidence": {
+   "resposta": "no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP",
+   "trecho": "Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:functional_information": {
+   "resposta": "no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP",
+   "trecho": "Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:original_evidence": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:functional_information": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:original_evidence": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:functional_information": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:original_evidence": {
+   "resposta": "In vitro translation of short transcripts from indicated Arabidopsis pri-miRNA, containing HA-tagged miPEP, followed by anti-HA western blot",
+   "trecho": "In vitro translation of short transcripts from indicated Arabidopsis pri-miRNA, containing HA-tagged miPEP, followed by anti-HA western blot, related to Figure 2."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:functional_information": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:associated_mirna": {
+   "resposta": "pri-miR319a",
+   "trecho": "(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:original_evidence": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:tissue_or_cell": {
+   "resposta": "N. benthamiana leaves",
+   "trecho": "(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:associated_mirna": {
+   "resposta": "pri-miR319a",
+   "trecho": "(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:original_evidence": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:functional_information": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:tissue_or_cell": {
+   "resposta": "N. benthamiana leaves",
+   "trecho": "(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:original_evidence": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:functional_information": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:original_evidence": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:functional_information": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:tissue_or_cell": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:associated_mirna": {
+   "resposta": "pri-miR156a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:original_evidence": {
+   "resposta": "an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides",
+   "trecho": "This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:functional_information": {
+   "resposta": "an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides",
+   "trecho": "This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:tissue_or_cell": {
+   "resposta": "A. thaliana, B. oleracea, and B. rapa seedlings",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:associated_mirna": {
+   "resposta": "pri-miR167a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:original_evidence": {
+   "resposta": "no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP",
+   "trecho": "Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:functional_information": {
+   "resposta": "no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP",
+   "trecho": "Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:tissue_or_cell": {
+   "resposta": "A. thaliana, B. oleracea, and B. rapa seedlings",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:associated_mirna": {
+   "resposta": "pri-miR156a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:original_evidence": {
+   "resposta": "an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides",
+   "trecho": "This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:functional_information": {
+   "resposta": "an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides",
+   "trecho": "This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:tissue_or_cell": {
+   "resposta": "A. thaliana, B. oleracea, and B. rapa seedlings",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:associated_mirna": {
+   "resposta": "pri-miR167a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:original_evidence": {
+   "resposta": "no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP",
+   "trecho": "Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:functional_information": {
+   "resposta": "no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP",
+   "trecho": "Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:tissue_or_cell": {
+   "resposta": "A. thaliana, B. oleracea, and B. rapa seedlings",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:associated_mirna": {
+   "resposta": "pri-miR171b",
+   "trecho": "In order to decipher the molecular basis of this property, we used wildtype M. truncatula pri-miR171b that we transiently expressed in Nicotiana benthamiana leaves."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:original_evidence": {
+   "resposta": "In vitro translation of short transcripts from M. truncatula pri-miR171b",
+   "trecho": "(C) In vitro translation of short transcripts from M. truncatula pri-miR171b, as described in (A)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:functional_information": {
+   "resposta": "miPEP171b was able to up-regulate the expression of pri-miR171b",
+   "trecho": "While miPEP171b was able to up-regulate the expression of pri-miR171b, the pre-miR171b sequence was insensitive to the peptide (Figure 5A), indicating that the nucleotide sequences involved in miPEP response are located in the 50 arm of the pri-miRNA."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:tissue_or_cell": {
+   "resposta": "Nicotiana benthamiana leaves",
+   "trecho": "In order to decipher the molecular basis of this property, we used wildtype M. truncatula pri-miR171b that we transiently expressed in Nicotiana benthamiana leaves."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:associated_mirna": {
+   "resposta": "pri-miR171b",
+   "trecho": "For this purpose, we co-expressed the pri-miR171b together with either a control vector, a vector overexpressing miPEP171b or the peptide coded by the second ORF (miPEP171b2)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:original_evidence": {
+   "resposta": "both constructs had the same potency to increase the level of pri-miR171b",
+   "trecho": "Quantification of pri-miR171b revealed that both constructs had the same potency to increase the level of pri-miR171b (Figure 6B)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:functional_information": {
+   "resposta": "both constructs had the same potency to increase the level of pri-miR171b",
+   "trecho": "Quantification of pri-miR171b revealed that both constructs had the same potency to increase the level of pri-miR171b (Figure 6B)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:tissue_or_cell": {
+   "resposta": "N. benthamiana leaves",
+   "trecho": "(B) Quantification by qRT-PCR of pri-miR171b expression in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP171b (red), or miPEP171b2 (orange)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:miPEP858a:associated_mirna": {
+   "resposta": "pri-miR858a",
+   "trecho": "Surprisingly, Sharma et al. (2020) showed that miPEP858a was able to transactivate the pri-miR858a ATG-GUS fusion (no miPEP ORF) in A. thaliana, suggesting a distinct mechanism by locating the miPEP858a activating sequences in the promoter region of pri-miR858a."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:miPEP858a:original_evidence": {
+   "resposta": "miPEP858a was able to activate GUS expression of the ORF-GUS fusion, but was unable to activate GUS expression of the ATG-GUS fusion",
+   "trecho": "Interestingly, we observed that miPEP858a was able to activate GUS expression of the ORF-GUS fusion, but was unable to activate GUS expression of the ATG-GUS fusion, as observed with the miR171b/miPEP171b (Figure S3)."
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:miPEP858a:functional_information": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P20_Lauressergues2022_Arabidopsis:miPEP858a:tissue_or_cell": {
+   "resposta": "N. benthamiana leaves",
+   "trecho": "We infiltrated N. benthamiana leaves with ATG-GUS and ORF-GUS fusions for miPEP858a (Sharma et al., 2020), and treated plants with synthetic miPEP858a."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:pri_mirna": {
+   "resposta": "pri-miR156a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:posicao_orf": {
+   "resposta": "the first ORF after the TSS",
+   "trecho": "Since different studies provided experimental evidence that the first ORF after the TSS is translated and produces a miPEP (Lauressergues et al., 2015; Chen et al., 2020; Sharma et al., 2020), we focused our analyses on the first ORF detected in pri-miRNAs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:sequencia_aa": {
+   "resposta": "MFCSIQCVARHLFPLHVREIKKATRAIKKGKTL",
+   "trecho": "AtmiPEP156a\n\nMFCSIQCVARHLFPLHVREIKKATRAIKKGKTL"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:tamanho_aa": {
+   "resposta": "33 amino acids",
+   "trecho": "miPEP156a (33 amino acids) showed around 90% of identity (Figure 4F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:efeito_pri_mirna": {
+   "resposta": "an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides",
+   "trecho": "This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:funcao_biologica": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:conservacao": {
+   "resposta": "miPEP156a (33 amino acids) showed around 90% of identity",
+   "trecho": "miPEP156a (33 amino acids) showed around 90% of identity (Figure 4F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:posicao_orf": {
+   "resposta": "other peptides from different ORFs (from second to fourth ORF)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:sequencia_aa": {
+   "resposta": "MREFWDKF",
+   "trecho": "AtmiPEP156c4\n\nMREFWDKF"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:efeito_pri_mirna": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:pri_mirna": {
+   "resposta": "pri-miR162a",
+   "trecho": "(D) Relative expression of FL and AS transcripts of pri-miR157a and pri-miR162a in WT Col-0 line compared with expression in hyl1 mutant line."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:posicao_orf": {
+   "resposta": "the first ORF after the TSS",
+   "trecho": "Since different studies provided experimental evidence that the first ORF after the TSS is translated and produces a miPEP (Lauressergues et al., 2015; Chen et al., 2020; Sharma et al., 2020), we focused our analyses on the first ORF detected in pri-miRNAs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:sequencia_aa": {
+   "resposta": "MSFFFLVCYSCYMLFKYDF",
+   "trecho": "AtmiPEP162a\n\nMSFFFLVCYSCYMLFKYDF"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:concentracao": {
+   "resposta": "10 mM",
+   "trecho": "(C) Quantification by qRT-PCR of expression of mature miR162a and miR396a after 3 h treatment by 10 mM of the indicated miPEP or irrelevant peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:efeito_pri_mirna": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:efeito_mirna_maduro": {
+   "resposta": "an up-regulation of the corresponding mature miRNA",
+   "trecho": "We were still able to detect an up-regulation of the corresponding mature miRNA (Figure 3C) and pri-miRNA (Figure 3D)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:especificidade": {
+   "resposta": "the expression of none of them was significantly affected by the treatment with one of the two miPEPs",
+   "trecho": "In parallel, we tested the expression of eight different pri-miRNAs and showed that the expression of none of them was significantly affected by the treatment with one of the two miPEPs (Figure 3D)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:posicao_orf": {
+   "resposta": "the first ORF after the TSS",
+   "trecho": "Since different studies provided experimental evidence that the first ORF after the TSS is translated and produces a miPEP (Lauressergues et al., 2015; Chen et al., 2020; Sharma et al., 2020), we focused our analyses on the first ORF detected in pri-miRNAs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:sequencia_aa": {
+   "resposta": "MHSLYIYEQLLVL",
+   "trecho": "AtmiPEP162b\n\nMHSLYIYEQLLVL"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:efeito_pri_mirna": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:posicao_orf": {
+   "resposta": "the first ORF after the TSS",
+   "trecho": "Since different studies provided experimental evidence that the first ORF after the TSS is translated and produces a miPEP (Lauressergues et al., 2015; Chen et al., 2020; Sharma et al., 2020), we focused our analyses on the first ORF detected in pri-miRNAs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:sequencia_aa": {
+   "resposta": "MSTTQEHRS",
+   "trecho": "AtmiPEP163\n\nMSTTQEHRS"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:efeito_pri_mirna": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:pri_mirna": {
+   "resposta": "pri-miR167a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:posicao_orf": {
+   "resposta": "the first ORF after the TSS",
+   "trecho": "Since different studies provided experimental evidence that the first ORF after the TSS is translated and produces a miPEP (Lauressergues et al., 2015; Chen et al., 2020; Sharma et al., 2020), we focused our analyses on the first ORF detected in pri-miRNAs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:sequencia_aa": {
+   "resposta": "MNRKISLSLS",
+   "trecho": "AtmiPEP167a\n\nMNRKISLSLS"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:tamanho_aa": {
+   "resposta": "10 amino acids",
+   "trecho": "Similarly, whereas miPEP167a (10 amino acids) shared no sequence similarity between these three species,"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:efeito_pri_mirna": {
+   "resposta": "no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP",
+   "trecho": "Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:conservacao": {
+   "resposta": "miPEP167a (10 amino acids) shared no sequence similarity between these three species",
+   "trecho": "Similarly, whereas miPEP167a (10 amino acids) shared no sequence similarity between these three species,"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:posicao_orf": {
+   "resposta": "other peptides from different ORFs (from second to fourth ORF)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:sequencia_aa": {
+   "resposta": "MQEETYEG",
+   "trecho": "AtmiPEP167b2\n\nMQEETYEG"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:efeito_pri_mirna": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:posicao_orf": {
+   "resposta": "the first ORF after the TSS",
+   "trecho": "Since different studies provided experimental evidence that the first ORF after the TSS is translated and produces a miPEP (Lauressergues et al., 2015; Chen et al., 2020; Sharma et al., 2020), we focused our analyses on the first ORF detected in pri-miRNAs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:sequencia_aa": {
+   "resposta": "MRHKES",
+   "trecho": "AtmiPEP169l\n\nMRHKES"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:efeito_pri_mirna": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:posicao_orf": {
+   "resposta": "the first ORF after the TSS",
+   "trecho": "Since different studies provided experimental evidence that the first ORF after the TSS is translated and produces a miPEP (Lauressergues et al., 2015; Chen et al., 2020; Sharma et al., 2020), we focused our analyses on the first ORF detected in pri-miRNAs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:sequencia_aa": {
+   "resposta": "MCTYYYLINKYF",
+   "trecho": "AtmiPEP172b\n\nMCTYYYLINKYF"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:evidencia_traducao": {
+   "resposta": "In vitro translation of short transcripts from indicated Arabidopsis pri-miRNA, containing HA-tagged miPEP, followed by anti-HA western blot",
+   "trecho": "In vitro translation of short transcripts from indicated Arabidopsis pri-miRNA, containing HA-tagged miPEP, followed by anti-HA western blot, related to Figure 2."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:efeito_pri_mirna": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:pri_mirna": {
+   "resposta": "pri-miR319a",
+   "trecho": "(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:posicao_orf": {
+   "resposta": "the first ORF after the TSS",
+   "trecho": "Since different studies provided experimental evidence that the first ORF after the TSS is translated and produces a miPEP (Lauressergues et al., 2015; Chen et al., 2020; Sharma et al., 2020), we focused our analyses on the first ORF detected in pri-miRNAs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:sequencia_aa": {
+   "resposta": "MNIHTYHHLLFPSLVFHQSSDVPNALSLHIHTYEYIIVVIDPFRITLAFR",
+   "trecho": "AtmiPEP319a\n\nMNIHTYHHLLFPSLVFHQSSDVPNALSLHIHTYEYIIVVIDPFRITLAFR"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:superexpressao": {
+   "resposta": "co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2",
+   "trecho": "(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:tecido": {
+   "resposta": "N. benthamiana leaves",
+   "trecho": "(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:especificidade": {
+   "resposta": "it rendered pri-miR171b inducible by miPEP319a or by the artificial peptide, demonstrating a tight link between the miORF and its corresponding miPEP",
+   "trecho": "Whereas the sequence switch removed the activity of miPEP171b as expected, it rendered pri-miR171b inducible by miPEP319a or by the artificial peptide, demonstrating a tight link between the miORF and its corresponding miPEP (Figure 5I)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:pri_mirna": {
+   "resposta": "pri-miR319a",
+   "trecho": "(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:posicao_orf": {
+   "resposta": "other peptides from different ORFs (from second to fourth ORF)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:sequencia_aa": {
+   "resposta": "MFQTLYLFIYIHTNILLLS",
+   "trecho": "AtmiPEP319a2\n\nMFQTLYLFIYIHTNILLLS"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:superexpressao": {
+   "resposta": "co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2",
+   "trecho": "(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:efeito_pri_mirna": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:tecido": {
+   "resposta": "N. benthamiana leaves",
+   "trecho": "(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:posicao_orf": {
+   "resposta": "other peptides from different ORFs (from second to fourth ORF)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:sequencia_aa": {
+   "resposta": "MTEQEEESQM",
+   "trecho": "AtmiPEP395c4\n\nMTEQEEESQM"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:efeito_pri_mirna": {
+   "resposta": "were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)",
+   "trecho": "We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:posicao_orf": {
+   "resposta": "the first ORF after the TSS",
+   "trecho": "Since different studies provided experimental evidence that the first ORF after the TSS is translated and produces a miPEP (Lauressergues et al., 2015; Chen et al., 2020; Sharma et al., 2020), we focused our analyses on the first ORF detected in pri-miRNAs."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:sequencia_aa": {
+   "resposta": "MTLLFPCPL",
+   "trecho": "AtmiPEP396a\n\nMTLLFPCPL"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:concentracao": {
+   "resposta": "10 mM",
+   "trecho": "(C) Quantification by qRT-PCR of expression of mature miR162a and miR396a after 3 h treatment by 10 mM of the indicated miPEP or irrelevant peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:efeito_pri_mirna": {
+   "resposta": "all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression",
+   "trecho": "Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:efeito_mirna_maduro": {
+   "resposta": "an up-regulation of the corresponding mature miRNA",
+   "trecho": "We were still able to detect an up-regulation of the corresponding mature miRNA (Figure 3C) and pri-miRNA (Figure 3D)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:tecido": {
+   "resposta": "A. thaliana seedlings or adult plants",
+   "trecho": "We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:condicao": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:especificidade": {
+   "resposta": "the expression of none of them was significantly affected by the treatment with one of the two miPEPs",
+   "trecho": "In parallel, we tested the expression of eight different pri-miRNAs and showed that the expression of none of them was significantly affected by the treatment with one of the two miPEPs (Figure 3D)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:especie": {
+   "resposta": "Brassica oleracea",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:pri_mirna": {
+   "resposta": "pri-miR156a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:sequencia_aa": {
+   "resposta": "MFCSIQCLGRHLFPLHVREIKKATKAIKKGKTL",
+   "trecho": "BomiPEP156a\n\nMFCSIQCLGRHLFPLHVREIKKATKAIKKGKTL"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:tamanho_aa": {
+   "resposta": "33 amino acids",
+   "trecho": "miPEP156a (33 amino acids) showed around 90% of identity (Figure 4F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:efeito_pri_mirna": {
+   "resposta": "an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides",
+   "trecho": "This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:tecido": {
+   "resposta": "A. thaliana, B. oleracea, and B. rapa seedlings",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:condicao": {
+   "resposta": "seedlings with miPEP156a and miPEP167a from each species",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:conservacao": {
+   "resposta": "miPEP156a (33 amino acids) showed around 90% of identity",
+   "trecho": "miPEP156a (33 amino acids) showed around 90% of identity (Figure 4F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:especie": {
+   "resposta": "Brassica oleracea",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:pri_mirna": {
+   "resposta": "pri-miR167a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:sequencia_aa": {
+   "resposta": "MRLGESA",
+   "trecho": "BomiPEP167a\n\nMRLGESA"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:efeito_pri_mirna": {
+   "resposta": "no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP",
+   "trecho": "Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:tecido": {
+   "resposta": "A. thaliana, B. oleracea, and B. rapa seedlings",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:condicao": {
+   "resposta": "seedlings with miPEP156a and miPEP167a from each species",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:conservacao": {
+   "resposta": "miPEP167a (10 amino acids) shared no sequence similarity between these three species",
+   "trecho": "Similarly, whereas miPEP167a (10 amino acids) shared no sequence similarity between these three species,"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:especie": {
+   "resposta": "Brassica rapa",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:pri_mirna": {
+   "resposta": "pri-miR156a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:sequencia_aa": {
+   "resposta": "MFCSIQCLARHLFPLHVREIKKATKAIKKDKTL",
+   "trecho": "BrmiPEP156a\n\nMFCSIQCLARHLFPLHVREIKKATKAIKKDKTL"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:tamanho_aa": {
+   "resposta": "33 amino acids",
+   "trecho": "miPEP156a (33 amino acids) showed around 90% of identity (Figure 4F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:efeito_pri_mirna": {
+   "resposta": "an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides",
+   "trecho": "This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:tecido": {
+   "resposta": "A. thaliana, B. oleracea, and B. rapa seedlings",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:condicao": {
+   "resposta": "seedlings with miPEP156a and miPEP167a from each species",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:conservacao": {
+   "resposta": "miPEP156a (33 amino acids) showed around 90% of identity",
+   "trecho": "miPEP156a (33 amino acids) showed around 90% of identity (Figure 4F)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:especie": {
+   "resposta": "Brassica rapa",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:pri_mirna": {
+   "resposta": "pri-miR167a",
+   "trecho": "Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:sequencia_aa": {
+   "resposta": "MRPNKFSLFF",
+   "trecho": "BrmiPEP167a\n\nMRPNKFSLFF"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:tamanho_aa": {
+   "resposta": "10 amino acids",
+   "trecho": "Similarly, whereas miPEP167a (10 amino acids) shared no sequence similarity between these three species,"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:peptideo_sintetico": {
+   "resposta": "treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide",
+   "trecho": "Plants were treated for 1–24 h with 500 mL of half MS liquid medium containing 1–200 mM peptide."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:efeito_pri_mirna": {
+   "resposta": "no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP",
+   "trecho": "Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:tecido": {
+   "resposta": "A. thaliana, B. oleracea, and B. rapa seedlings",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:condicao": {
+   "resposta": "seedlings with miPEP156a and miPEP167a from each species",
+   "trecho": "We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:conservacao": {
+   "resposta": "miPEP167a (10 amino acids) shared no sequence similarity between these three species",
+   "trecho": "Similarly, whereas miPEP167a (10 amino acids) shared no sequence similarity between these three species,"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:especie": {
+   "resposta": "M. truncatula",
+   "trecho": "In order to decipher the molecular basis of this property, we used wildtype M. truncatula pri-miR171b that we transiently expressed in Nicotiana benthamiana leaves."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:pri_mirna": {
+   "resposta": "pri-miR171b",
+   "trecho": "In order to decipher the molecular basis of this property, we used wildtype M. truncatula pri-miR171b that we transiently expressed in Nicotiana benthamiana leaves."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:mirna_maduro": {
+   "resposta": "mature miR171b",
+   "trecho": "By transient expression of the M. truncatula pri-miR171b in tobacco leaves, in which the correct maturation of pri-miR171b occurs to form mature miR171b (Lauressergues et al., 2015), we confirmed the presence of different TTS (Figure S2B), with long transcripts containing the pre-miRNA and a short transcript holding the miPEP sequence."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:posicao_orf": {
+   "resposta": "located in the 50 arm of the pri-miRNA",
+   "trecho": "While miPEP171b was able to up-regulate the expression of pri-miR171b, the pre-miR171b sequence was insensitive to the peptide (Figure 5A), indicating that the nucleotide sequences involved in miPEP response are located in the 50 arm of the pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:sequencia_aa": {
+   "resposta": "MLLHRLSKFCKIERDIVYIS",
+   "trecho": "MtmiPEP171b\n\nMLLHRLSKFCKIERDIVYIS"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:evidencia_traducao": {
+   "resposta": "In vitro translation of short transcripts from M. truncatula pri-miR171b",
+   "trecho": "(C) In vitro translation of short transcripts from M. truncatula pri-miR171b, as described in (A)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:concentracao": {
+   "resposta": "1–100 mM final concentration",
+   "trecho": "Peptides were used at 1–100 mM final concentration, for 1–24 h before plant harvesting."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:superexpressao": {
+   "resposta": "agro-infiltration using the 35S promoter or the native miR171b promoter when indicated",
+   "trecho": "Expressions in N. benthamiana leaves were performed by agro-infiltration using the 35S promoter or the native miR171b promoter when indicated (Combier et al., 2008)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:efeito_pri_mirna": {
+   "resposta": "miPEP171b was able to up-regulate the expression of pri-miR171b",
+   "trecho": "While miPEP171b was able to up-regulate the expression of pri-miR171b, the pre-miR171b sequence was insensitive to the peptide (Figure 5A), indicating that the nucleotide sequences involved in miPEP response are located in the 50 arm of the pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:funcao_biologica": {
+   "resposta": "miPEP171b was able to up-regulate the expression of pri-miR171b",
+   "trecho": "While miPEP171b was able to up-regulate the expression of pri-miR171b, the pre-miR171b sequence was insensitive to the peptide (Figure 5A), indicating that the nucleotide sequences involved in miPEP response are located in the 50 arm of the pri-miRNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:tecido": {
+   "resposta": "Nicotiana benthamiana leaves",
+   "trecho": "In order to decipher the molecular basis of this property, we used wildtype M. truncatula pri-miR171b that we transiently expressed in Nicotiana benthamiana leaves."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:condicao": {
+   "resposta": "transiently expressed in Nicotiana benthamiana leaves",
+   "trecho": "In order to decipher the molecular basis of this property, we used wildtype M. truncatula pri-miR171b that we transiently expressed in Nicotiana benthamiana leaves."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:mecanismo": {
+   "resposta": "the miPEP171b was in close proximity to the RNA of its miORF",
+   "trecho": "GFP lifetime measurement by FRET-FLIM, after staining of the nucleic acids with Sytox orange (Camborde et al., 2017), revealed that the miPEP171b was in close proximity to the RNA of its miORF since no FRET was detected when the miORF171b was deleted from the pri-miRNA or when RNAs was degraded by RNase treatments (Figures 7A and 7B)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:especificidade": {
+   "resposta": "the sequence switch removed the activity of miPEP171b as expected, it rendered pri-miR171b inducible by miPEP319a or by the artificial peptide",
+   "trecho": "Whereas the sequence switch removed the activity of miPEP171b as expected, it rendered pri-miR171b inducible by miPEP319a or by the artificial peptide, demonstrating a tight link between the miORF and its corresponding miPEP (Figure 5I)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:conservacao": {
+   "resposta": "functional homologs of miPEP171b in four distant species (M. truncatula, Lotus japonicus, Oryza sativa, and Solanum lycopersicum), surprisingly, these functional homologs share no sequence conservation",
+   "trecho": "Whereas Couzigou et al. (2017) identified functional homologs of miPEP171b in four distant species (M. truncatula, Lotus japonicus, Oryza sativa, and Solanum lycopersicum), surprisingly, these functional homologs share no sequence conservation."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:especie": {
+   "resposta": "M. truncatula",
+   "trecho": "In order to decipher the molecular basis of this property, we used wildtype M. truncatula pri-miR171b that we transiently expressed in Nicotiana benthamiana leaves."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:pri_mirna": {
+   "resposta": "pri-miR171b",
+   "trecho": "For this purpose, we co-expressed the pri-miR171b together with either a control vector, a vector overexpressing miPEP171b or the peptide coded by the second ORF (miPEP171b2)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:posicao_orf": {
+   "resposta": "the peptide coded by the second ORF (miPEP171b2)",
+   "trecho": "For this purpose, we co-expressed the pri-miR171b together with either a control vector, a vector overexpressing miPEP171b or the peptide coded by the second ORF (miPEP171b2)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:sequencia_aa": {
+   "resposta": "MKIEE",
+   "trecho": "MtmiPEP171b2\n\nMKIEE"
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:sequencia_nt": {
+   "resposta": "ATGAAGATTGAAGAG",
+   "trecho": "High-performance liquid chromatography purified RNA samples (RNAmiORF171b2: 15 nt corresponding with the RNA sequence of miORF171b2 (ATGAAGATTGAAGAG, see Figure 6A), Sigma Aldrich) were resuspended in the ITC buffer (10 mM sodium phosphate pH 7, 150 mM NaCl and 10 mM MgCl2)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:codon_inicio": {
+   "resposta": "ATG",
+   "trecho": "High-performance liquid chromatography purified RNA samples (RNAmiORF171b2: 15 nt corresponding with the RNA sequence of miORF171b2 (ATGAAGATTGAAGAG, see Figure 6A), Sigma Aldrich) were resuspended in the ITC buffer (10 mM sodium phosphate pH 7, 150 mM NaCl and 10 mM MgCl2)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:peptideo_sintetico": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:superexpressao": {
+   "resposta": "a vector overexpressing miPEP171b or the peptide coded by the second ORF (miPEP171b2)",
+   "trecho": "For this purpose, we co-expressed the pri-miR171b together with either a control vector, a vector overexpressing miPEP171b or the peptide coded by the second ORF (miPEP171b2)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:efeito_pri_mirna": {
+   "resposta": "both constructs had the same potency to increase the level of pri-miR171b",
+   "trecho": "Quantification of pri-miR171b revealed that both constructs had the same potency to increase the level of pri-miR171b (Figure 6B)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:funcao_biologica": {
+   "resposta": "both constructs had the same potency to increase the level of pri-miR171b",
+   "trecho": "Quantification of pri-miR171b revealed that both constructs had the same potency to increase the level of pri-miR171b (Figure 6B)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:tecido": {
+   "resposta": "N. benthamiana leaves",
+   "trecho": "(B) Quantification by qRT-PCR of pri-miR171b expression in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP171b (red), or miPEP171b2 (orange)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:condicao": {
+   "resposta": "co-infiltration with one of the following constructs: empty vector (control), miPEP171b (red), or miPEP171b2 (orange)",
+   "trecho": "(B) Quantification by qRT-PCR of pri-miR171b expression in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP171b (red), or miPEP171b2 (orange)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:mecanismo": {
+   "resposta": "the ability of the miPEP171b2 to interact specifically with its nascent RNA",
+   "trecho": "Together, these observations support the ability of the miPEP171b2 to interact specifically with its nascent RNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:especificidade": {
+   "resposta": "the ability of the miPEP171b2 to interact specifically with its nascent RNA",
+   "trecho": "Together, these observations support the ability of the miPEP171b2 to interact specifically with its nascent RNA."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:especie": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:pri_mirna": {
+   "resposta": "pri-miR858a",
+   "trecho": "Surprisingly, Sharma et al. (2020) showed that miPEP858a was able to transactivate the pri-miR858a ATG-GUS fusion (no miPEP ORF) in A. thaliana, suggesting a distinct mechanism by locating the miPEP858a activating sequences in the promoter region of pri-miR858a."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:evidencia_traducao": {
+   "resposta": "miPEP858a was able to activate GUS expression of the ORF-GUS fusion, but was unable to activate GUS expression of the ATG-GUS fusion",
+   "trecho": "Interestingly, we observed that miPEP858a was able to activate GUS expression of the ORF-GUS fusion, but was unable to activate GUS expression of the ATG-GUS fusion, as observed with the miR171b/miPEP171b (Figure S3)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:peptideo_sintetico": {
+   "resposta": "treated plants with synthetic miPEP858a",
+   "trecho": "We infiltrated N. benthamiana leaves with ATG-GUS and ORF-GUS fusions for miPEP858a (Sharma et al., 2020), and treated plants with synthetic miPEP858a."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:fenotipo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:tecido": {
+   "resposta": "N. benthamiana leaves",
+   "trecho": "We infiltrated N. benthamiana leaves with ATG-GUS and ORF-GUS fusions for miPEP858a (Sharma et al., 2020), and treated plants with synthetic miPEP858a."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:condicao": {
+   "resposta": "We infiltrated N. benthamiana leaves with ATG-GUS and ORF-GUS fusions for miPEP858a (Sharma et al., 2020), and treated plants with synthetic miPEP858a",
+   "trecho": "We infiltrated N. benthamiana leaves with ATG-GUS and ORF-GUS fusions for miPEP858a (Sharma et al., 2020), and treated plants with synthetic miPEP858a."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:mecanismo": {
+   "resposta": "miPEP858a was able to activate GUS expression of the ORF-GUS fusion, but was unable to activate GUS expression of the ATG-GUS fusion",
+   "trecho": "Interestingly, we observed that miPEP858a was able to activate GUS expression of the ORF-GUS fusion, but was unable to activate GUS expression of the ATG-GUS fusion, as observed with the miR171b/miPEP171b (Figure S3)."
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  }
+ }
+}

@@ -1,0 +1,492 @@
+{
+ "respostas": {
+  "campo:P19_Ormancey2021_agronomia:paper_title": {
+   "resposta": "Use of microRNA-encoded peptides to improve agronomic traits",
+   "trecho": "Use of microRNA-encoded peptides to improve agronomic traits"
+  },
+  "campo:P19_Ormancey2021_agronomia:paper_citation": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P19_Ormancey2021_agronomia:species": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "Here, we questioned whether it would be feasible to screen a whole set of miPEPs for a particular phenotype in Arabidopsis thaliana, and whether it was possible to transpose these data to plants of agronomic interest."
+  },
+  "campo:P19_Ormancey2021_agronomia:original_genome_version": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P19_Ormancey2021_agronomia:original_evidence": {
+   "resposta": "in vitro assay to monitor seedling root development after peptide treatments",
+   "trecho": "We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development."
+  },
+  "campo:P19_Ormancey2021_agronomia:tissue_or_cell": {
+   "resposta": "seedling root",
+   "trecho": "We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development."
+  },
+  "orfs:P19_Ormancey2021_agronomia:nomes": {
+   "respostas": [
+    "AtmiPEP164b",
+    "AtmiPEP397a",
+    "BvmiPEP164b",
+    "BomiPEP397a"
+   ]
+  },
+  "mipeps:P19_Ormancey2021_agronomia:nomes": {
+   "respostas": [
+    "AtmiPEP164b",
+    "AtmiPEP397a",
+    "BvmiPEP164b",
+    "BomiPEP397a"
+   ]
+  },
+  "orf:P19_Ormancey2021_agronomia:AtmiPEP164b:associated_mirna": {
+   "resposta": "AtmiR164b",
+   "trecho": "Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a."
+  },
+  "orf:P19_Ormancey2021_agronomia:AtmiPEP164b:original_evidence": {
+   "resposta": "in vitro assay",
+   "trecho": "We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development."
+  },
+  "orf:P19_Ormancey2021_agronomia:AtmiPEP164b:functional_information": {
+   "resposta": "AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively",
+   "trecho": "Among these, we focused our attention on the two miPEPs with the strongest effect on growth, together with the best statistical P-value: AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively (Fig. 1a)."
+  },
+  "orf:P19_Ormancey2021_agronomia:AtmiPEP164b:tissue_or_cell": {
+   "resposta": "seedling root",
+   "trecho": "We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development."
+  },
+  "orf:P19_Ormancey2021_agronomia:AtmiPEP397a:associated_mirna": {
+   "resposta": "AtmiR397a",
+   "trecho": "Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a."
+  },
+  "orf:P19_Ormancey2021_agronomia:AtmiPEP397a:original_evidence": {
+   "resposta": "in vitro assay",
+   "trecho": "We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development."
+  },
+  "orf:P19_Ormancey2021_agronomia:AtmiPEP397a:functional_information": {
+   "resposta": "AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively",
+   "trecho": "Among these, we focused our attention on the two miPEPs with the strongest effect on growth, together with the best statistical P-value: AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively (Fig. 1a)."
+  },
+  "orf:P19_Ormancey2021_agronomia:AtmiPEP397a:tissue_or_cell": {
+   "resposta": "seedling root",
+   "trecho": "We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development."
+  },
+  "orf:P19_Ormancey2021_agronomia:BvmiPEP164b:associated_mirna": {
+   "resposta": "BvmiR164b",
+   "trecho": "Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a."
+  },
+  "orf:P19_Ormancey2021_agronomia:BvmiPEP164b:original_evidence": {
+   "resposta": "cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP",
+   "trecho": "We next cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP and monitored their root development."
+  },
+  "orf:P19_Ormancey2021_agronomia:BvmiPEP164b:functional_information": {
+   "resposta": "watering B. vulgaris plants with BvmiPEP164b led to a 21% decrease in the foliar surface",
+   "trecho": "We found that watering B. vulgaris plants with BvmiPEP164b led to a 21% decrease in the foliar surface (Fig. 1g, j), while watering cabbage plants with BomiPEP397a led to a 36% increase in the foliar surface (Fig. 1i, k)."
+  },
+  "orf:P19_Ormancey2021_agronomia:BvmiPEP164b:tissue_or_cell": {
+   "resposta": "Root phenotype of B. vulgaris seedlings",
+   "trecho": "(f) Root phenotype of B. vulgaris seedlings treated with BvmiPEP164b or irrelevant peptide."
+  },
+  "orf:P19_Ormancey2021_agronomia:BomiPEP397a:associated_mirna": {
+   "resposta": "BomiR397a",
+   "trecho": "Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a."
+  },
+  "orf:P19_Ormancey2021_agronomia:BomiPEP397a:original_evidence": {
+   "resposta": "cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP",
+   "trecho": "We next cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP and monitored their root development."
+  },
+  "orf:P19_Ormancey2021_agronomia:BomiPEP397a:functional_information": {
+   "resposta": "watering cabbage plants with BomiPEP397a led to a 36% increase in the foliar surface",
+   "trecho": "We found that watering B. vulgaris plants with BvmiPEP164b led to a 21% decrease in the foliar surface (Fig. 1g, j), while watering cabbage plants with BomiPEP397a led to a 36% increase in the foliar surface (Fig. 1i, k)."
+  },
+  "orf:P19_Ormancey2021_agronomia:BomiPEP397a:tissue_or_cell": {
+   "resposta": "Root phenotype of B. oleracea seedlings",
+   "trecho": "(h) Root phenotype of B. oleracea seedlings treated with BomiPEP397a or irrelevant peptide."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:especie": {
+   "resposta": "A. thaliana",
+   "trecho": "(d) Sequence alignment of miPEP164b from A. thaliana (AtmiPEP164b) with miPEP164b from Barbarea vulgaris (BvmiPEP164b)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:mirna_maduro": {
+   "resposta": "AtmiR164b",
+   "trecho": "Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:posicao_orf": {
+   "resposta": "the first ORF of each identified pri-miRNA",
+   "trecho": "Therefore, we selected the first ORF of each identified pri-miRNA as a high confident candidate to produce functional miPEPs and synthesized the 87 miPEPs corresponding to the 87 conserved A. thaliana miRNAs, from miR156a to miR399f."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:peptideo_sintetico": {
+   "resposta": "in vitro assay to monitor seedling root development after peptide treatments",
+   "trecho": "We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:efeito_pri_mirna": {
+   "resposta": "increase the expression of their nascent pri-miRNAs",
+   "trecho": "We checked that these miPEPs were able to increase the expression of their nascent pri-miRNAs and, correlatively, decrease the expression of the respective miRNA target genes (Fig. 1b, c)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:fenotipo": {
+   "resposta": "AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively",
+   "trecho": "Among these, we focused our attention on the two miPEPs with the strongest effect on growth, together with the best statistical P-value: AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively (Fig. 1a)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:tecido": {
+   "resposta": "seedling root",
+   "trecho": "We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:conservacao": {
+   "resposta": "miPEP164b from Barbarea vulgaris (BvmiPEP164b)",
+   "trecho": "(d) Sequence alignment of miPEP164b from A. thaliana (AtmiPEP164b) with miPEP164b from Barbarea vulgaris (BvmiPEP164b)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:especie": {
+   "resposta": "A. thaliana",
+   "trecho": "(e) Sequence alignment of miPEP397a from A. thaliana (AtmiPEP397a) with miPEP397a from Brassica oleracea (BomiPEP397a)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:mirna_maduro": {
+   "resposta": "AtmiR397a",
+   "trecho": "Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:posicao_orf": {
+   "resposta": "the first ORF of each identified pri-miRNA",
+   "trecho": "Therefore, we selected the first ORF of each identified pri-miRNA as a high confident candidate to produce functional miPEPs and synthesized the 87 miPEPs corresponding to the 87 conserved A. thaliana miRNAs, from miR156a to miR399f."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:peptideo_sintetico": {
+   "resposta": "in vitro assay to monitor seedling root development after peptide treatments",
+   "trecho": "We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:efeito_pri_mirna": {
+   "resposta": "increase the expression of their nascent pri-miRNAs",
+   "trecho": "We checked that these miPEPs were able to increase the expression of their nascent pri-miRNAs and, correlatively, decrease the expression of the respective miRNA target genes (Fig. 1b, c)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:fenotipo": {
+   "resposta": "AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively",
+   "trecho": "Among these, we focused our attention on the two miPEPs with the strongest effect on growth, together with the best statistical P-value: AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively (Fig. 1a)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:tecido": {
+   "resposta": "seedling root",
+   "trecho": "We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:condicao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:conservacao": {
+   "resposta": "miPEP397a from Brassica oleracea (BomiPEP397a)",
+   "trecho": "(e) Sequence alignment of miPEP397a from A. thaliana (AtmiPEP397a) with miPEP397a from Brassica oleracea (BomiPEP397a)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:especie": {
+   "resposta": "Barbarea vulgaris",
+   "trecho": "(d) Sequence alignment of miPEP164b from A. thaliana (AtmiPEP164b) with miPEP164b from Barbarea vulgaris (BvmiPEP164b)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:mirna_maduro": {
+   "resposta": "BvmiR164b",
+   "trecho": "Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:posicao_orf": {
+   "resposta": "the first ORF",
+   "trecho": "We were able to identify only one miRNA homolog of each in the corresponding genome, and we next searched the corresponding miPEPs in these pre-miRNAs and defined miPEPs in B. oleracea and B. vulgaris by the identification of the first ORF (Fig. 1d, e)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:peptideo_sintetico": {
+   "resposta": "watering B. vulgaris plants with BvmiPEP164b led to a 21% decrease in the foliar surface",
+   "trecho": "We found that watering B. vulgaris plants with BvmiPEP164b led to a 21% decrease in the foliar surface (Fig. 1g, j), while watering cabbage plants with BomiPEP397a led to a 36% increase in the foliar surface (Fig. 1i, k)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:efeito_pri_mirna": {
+   "resposta": "increase the expression of their respective pri-miRNA",
+   "trecho": "Finally, we validated that BvmiPEP164b and BomiPEP397a were able to increase the expression of their respective pri-miRNA while decreasing the expression of the corresponding target genes (Fig. 1l, m)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:fenotipo": {
+   "resposta": "BvmiPEP164b was able to decrease root development",
+   "trecho": "Barbarea vulgaris BvmiPEP164b was able to decrease root development (Fig. 1f) while B. oleracea BomiPEP397a was able to increase cabbage root development (Fig. 1h), showing that miPEPs exhibit a remarkable functional conservation of their function between species."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:tecido": {
+   "resposta": "Root phenotype of B. vulgaris seedlings",
+   "trecho": "(f) Root phenotype of B. vulgaris seedlings treated with BvmiPEP164b or irrelevant peptide."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:condicao": {
+   "resposta": "cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP",
+   "trecho": "We next cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP and monitored their root development."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:conservacao": {
+   "resposta": "miPEP164b from A. thaliana (AtmiPEP164b)",
+   "trecho": "(d) Sequence alignment of miPEP164b from A. thaliana (AtmiPEP164b) with miPEP164b from Barbarea vulgaris (BvmiPEP164b)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:especie": {
+   "resposta": "Brassica oleracea",
+   "trecho": "(e) Sequence alignment of miPEP397a from A. thaliana (AtmiPEP397a) with miPEP397a from Brassica oleracea (BomiPEP397a)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:mirna_maduro": {
+   "resposta": "BomiR397a",
+   "trecho": "Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:posicao_orf": {
+   "resposta": "the first ORF",
+   "trecho": "We were able to identify only one miRNA homolog of each in the corresponding genome, and we next searched the corresponding miPEPs in these pre-miRNAs and defined miPEPs in B. oleracea and B. vulgaris by the identification of the first ORF (Fig. 1d, e)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:peptideo_sintetico": {
+   "resposta": "watering cabbage plants with BomiPEP397a led to a 36% increase in the foliar surface",
+   "trecho": "We found that watering B. vulgaris plants with BvmiPEP164b led to a 21% decrease in the foliar surface (Fig. 1g, j), while watering cabbage plants with BomiPEP397a led to a 36% increase in the foliar surface (Fig. 1i, k)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:efeito_pri_mirna": {
+   "resposta": "increase the expression of their respective pri-miRNA",
+   "trecho": "Finally, we validated that BvmiPEP164b and BomiPEP397a were able to increase the expression of their respective pri-miRNA while decreasing the expression of the corresponding target genes (Fig. 1l, m)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:fenotipo": {
+   "resposta": "BomiPEP397a was able to increase cabbage root development",
+   "trecho": "Barbarea vulgaris BvmiPEP164b was able to decrease root development (Fig. 1f) while B. oleracea BomiPEP397a was able to increase cabbage root development (Fig. 1h), showing that miPEPs exhibit a remarkable functional conservation of their function between species."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:funcao_biologica": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:tecido": {
+   "resposta": "Root phenotype of B. oleracea seedlings",
+   "trecho": "(h) Root phenotype of B. oleracea seedlings treated with BomiPEP397a or irrelevant peptide."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:condicao": {
+   "resposta": "cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP",
+   "trecho": "We next cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP and monitored their root development."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:conservacao": {
+   "resposta": "miPEP397a from A. thaliana (AtmiPEP397a)",
+   "trecho": "(e) Sequence alignment of miPEP397a from A. thaliana (AtmiPEP397a) with miPEP397a from Brassica oleracea (BomiPEP397a)."
+  }
+ }
+}

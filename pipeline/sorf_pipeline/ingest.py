@@ -10,6 +10,8 @@ Estrutura esperada (veja articles/README.md):
 
 from __future__ import annotations
 
+import re
+
 import shutil
 import subprocess
 from dataclasses import dataclass, field
@@ -105,6 +107,9 @@ def read_tables(path: Path) -> list[Table]:
 SKIP_NAMES = {"meta.yaml", "meta.yml", "readme.md", "fontes.md", ".gitkeep"}
 
 
+_SUPP_NAME = re.compile(r"supp|suppl|^mmc\d|[-_]s\d{3}$|^table[ _]?s\d|data[ _]?set", re.I)
+
+
 def _main_document(folder: Path) -> Path | None:
     """O artigo principal: paper.pdf se existir; senão o MAIOR PDF da pasta
     (a tabela suplementar em .docx ou um PDF pequeno de suplementar não podem
@@ -115,7 +120,10 @@ def _main_document(folder: Path) -> Path | None:
     files = [p for p in folder.iterdir() if p.is_file() and p.name.lower() not in SKIP_NAMES]
     pdfs = [p for p in files if p.suffix.lower() == ".pdf"]
     if pdfs:
-        return max(pdfs, key=lambda p: p.stat().st_size)
+        # Um PDF com nome de suplementar (supplementary, _supp, mmc1, -s001) só vira o
+        # principal se não houver outro: o suplementar pode ser maior que o artigo.
+        main = [p for p in pdfs if not _SUPP_NAME.search(p.stem)] or pdfs
+        return max(main, key=lambda p: p.stat().st_size)
     others = [p for p in files if p.suffix.lower() in {".docx"} | TEXT_EXT]
     return max(others, key=lambda p: p.stat().st_size) if others else None
 

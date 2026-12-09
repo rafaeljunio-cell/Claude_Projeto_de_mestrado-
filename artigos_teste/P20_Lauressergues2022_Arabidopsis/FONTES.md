@@ -4,6 +4,6 @@
 
 **DOI:** https://doi.org/10.1016/j.celrep.2022.110339
 
-**PDF:** a enviar pelo pesquisador (salvar como `paper.pdf`).
+**PDF:** `paper.pdf` (mmc3.pdf da Cell Reports). mmc1.pdf e mmc2.xlsx são o material suplementar.
 
 **Material suplementar:** a localizar quando o PDF chegar.

@@ -1,0 +1,492 @@
+{
+ "respostas": {
+  "campo:P23_Ormancey2024_imunidade:paper_title": {
+   "resposta": "Immune-enhancing miPEPs reduce plant diseases and offer new solutions in agriculture",
+   "trecho": "Immune-enhancing miPEPs reduce plant diseases and offer new solutions in agriculture"
+  },
+  "campo:P23_Ormancey2024_imunidade:paper_citation": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P23_Ormancey2024_imunidade:species": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "We treated Arabidopsis thaliana seedlings expressing PR1 promoter fused to the b-glucuronidase (GUS) with each of the 89 miPEPs (Lauressergues et al., 2022), in the absence of any elicitor or pathogen, and quantified GUS activity."
+  },
+  "campo:P23_Ormancey2024_imunidade:original_genome_version": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P23_Ormancey2024_imunidade:original_evidence": {
+   "resposta": "quantified GUS activity",
+   "trecho": "We treated Arabidopsis thaliana seedlings expressing PR1 promoter fused to the b-glucuronidase (GUS) with each of the 89 miPEPs (Lauressergues et al., 2022), in the absence of any elicitor or pathogen, and quantified GUS activity."
+  },
+  "campo:P23_Ormancey2024_imunidade:tissue_or_cell": {
+   "resposta": "Arabidopsis thaliana seedlings",
+   "trecho": "We treated Arabidopsis thaliana seedlings expressing PR1 promoter fused to the b-glucuronidase (GUS) with each of the 89 miPEPs (Lauressergues et al., 2022), in the absence of any elicitor or pathogen, and quantified GUS activity."
+  },
+  "orfs:P23_Ormancey2024_imunidade:nomes": {
+   "respostas": [
+    "miPEP169c",
+    "miPEP169h",
+    "miPEP396b",
+    "SlmiPEP169d"
+   ]
+  },
+  "mipeps:P23_Ormancey2024_imunidade:nomes": {
+   "respostas": [
+    "miPEP169c",
+    "miPEP169h",
+    "miPEP396b",
+    "SlmiPEP169d"
+   ]
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP169c:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP169c:original_evidence": {
+   "resposta": "PR1-GUS activity",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP169c:functional_information": {
+   "resposta": "miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression",
+   "trecho": "Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a)."
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP169c:tissue_or_cell": {
+   "resposta": "Arabidopsis thaliana seedlings",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP169h:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP169h:original_evidence": {
+   "resposta": "PR1-GUS activity",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP169h:functional_information": {
+   "resposta": "miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression",
+   "trecho": "Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a)."
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP169h:tissue_or_cell": {
+   "resposta": "Arabidopsis thaliana seedlings",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP396b:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP396b:original_evidence": {
+   "resposta": "PR1-GUS activity",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP396b:functional_information": {
+   "resposta": "miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression",
+   "trecho": "Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a)."
+  },
+  "orf:P23_Ormancey2024_imunidade:miPEP396b:tissue_or_cell": {
+   "resposta": "Arabidopsis thaliana seedlings",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "orf:P23_Ormancey2024_imunidade:SlmiPEP169d:associated_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "orf:P23_Ormancey2024_imunidade:SlmiPEP169d:original_evidence": {
+   "resposta": "We performed infection assays on tomato plants",
+   "trecho": "We performed infection assays on tomato plants, treated independently with the active miPEP."
+  },
+  "orf:P23_Ormancey2024_imunidade:SlmiPEP169d:functional_information": {
+   "resposta": "SlmiPEP169d was able to improve tomato crop yields by 35%",
+   "trecho": "Interestingly, SlmiPEP169d was able to improve tomato crop yields by 35% (Figures 1h,i), confirming the relevance of our approach to identify miPEPs active in crop protection through appropriate molecular screening."
+  },
+  "orf:P23_Ormancey2024_imunidade:SlmiPEP169d:tissue_or_cell": {
+   "resposta": "tomato plants",
+   "trecho": "We performed infection assays on tomato plants, treated independently with the active miPEP."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:peptideo_sintetico": {
+   "resposta": "Arabidopsis thaliana seedlings treated with the indicated miPEP",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:efeito_pri_mirna": {
+   "resposta": "up-regulate the expression of their pri-miRNA",
+   "trecho": "To go further, we validated that each miPEP was able to up-regulate the expression of their pri-miRNA (Figures S1c–e)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:fenotipo": {
+   "resposta": "miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression",
+   "trecho": "Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:funcao_biologica": {
+   "resposta": "the different miPEPs were able to decrease fungal colonization",
+   "trecho": "Interestingly, the different miPEPs were able to decrease fungal colonization, without any direct toxicity of the peptides on fungal spores (Figure 1b; Figures S1b and S2a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:tecido": {
+   "resposta": "Arabidopsis thaliana seedlings",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:condicao": {
+   "resposta": "inoculated A. thaliana plants with the necrotrophic fungus Botrytis cinerea and treated them in parallel with the three active miPEPs",
+   "trecho": "In order to know whether this ability to induce PR1 expression was correlated with a better resistance to pathogens, we inoculated A. thaliana plants with the necrotrophic fungus Botrytis cinerea and treated them in parallel with the three active miPEPs."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:mecanismo": {
+   "resposta": "PDF1.1 and PDF1.2 for miPEP169c",
+   "trecho": "The expression of four marker genes was significantly induced by the three miPEPs (Figure 1c; Figure S2): PDF1.1 and PDF1.2 for miPEP169c, RD20 for miPEP396b and OSM34 for miPEP169h."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:conservacao": {
+   "resposta": "SlmiPEP169d, which is potentially the closest functional homologue of AtmiPEP169c-h",
+   "trecho": "We then focussed on the most active miPEP in tomato, that is SlmiPEP169d, which is potentially the closest functional homologue of AtmiPEP169c-h."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:peptideo_sintetico": {
+   "resposta": "Arabidopsis thaliana seedlings treated with the indicated miPEP",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:efeito_pri_mirna": {
+   "resposta": "up-regulate the expression of their pri-miRNA",
+   "trecho": "To go further, we validated that each miPEP was able to up-regulate the expression of their pri-miRNA (Figures S1c–e)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:fenotipo": {
+   "resposta": "miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression",
+   "trecho": "Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:funcao_biologica": {
+   "resposta": "the different miPEPs were able to decrease fungal colonization",
+   "trecho": "Interestingly, the different miPEPs were able to decrease fungal colonization, without any direct toxicity of the peptides on fungal spores (Figure 1b; Figures S1b and S2a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:tecido": {
+   "resposta": "Arabidopsis thaliana seedlings",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:condicao": {
+   "resposta": "inoculated A. thaliana plants with the necrotrophic fungus Botrytis cinerea and treated them in parallel with the three active miPEPs",
+   "trecho": "In order to know whether this ability to induce PR1 expression was correlated with a better resistance to pathogens, we inoculated A. thaliana plants with the necrotrophic fungus Botrytis cinerea and treated them in parallel with the three active miPEPs."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:mecanismo": {
+   "resposta": "OSM34 for miPEP169h",
+   "trecho": "The expression of four marker genes was significantly induced by the three miPEPs (Figure 1c; Figure S2): PDF1.1 and PDF1.2 for miPEP169c, RD20 for miPEP396b and OSM34 for miPEP169h."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:conservacao": {
+   "resposta": "SlmiPEP169d, which is potentially the closest functional homologue of AtmiPEP169c-h",
+   "trecho": "We then focussed on the most active miPEP in tomato, that is SlmiPEP169d, which is potentially the closest functional homologue of AtmiPEP169c-h."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:peptideo_sintetico": {
+   "resposta": "Arabidopsis thaliana seedlings treated with the indicated miPEP",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:efeito_pri_mirna": {
+   "resposta": "up-regulate the expression of their pri-miRNA",
+   "trecho": "To go further, we validated that each miPEP was able to up-regulate the expression of their pri-miRNA (Figures S1c–e)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:fenotipo": {
+   "resposta": "miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression",
+   "trecho": "Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:funcao_biologica": {
+   "resposta": "the different miPEPs were able to decrease fungal colonization",
+   "trecho": "Interestingly, the different miPEPs were able to decrease fungal colonization, without any direct toxicity of the peptides on fungal spores (Figure 1b; Figures S1b and S2a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:tecido": {
+   "resposta": "Arabidopsis thaliana seedlings",
+   "trecho": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a)."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:condicao": {
+   "resposta": "inoculated A. thaliana plants with the necrotrophic fungus Botrytis cinerea and treated them in parallel with the three active miPEPs",
+   "trecho": "In order to know whether this ability to induce PR1 expression was correlated with a better resistance to pathogens, we inoculated A. thaliana plants with the necrotrophic fungus Botrytis cinerea and treated them in parallel with the three active miPEPs."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:mecanismo": {
+   "resposta": "RD20 for miPEP396b",
+   "trecho": "The expression of four marker genes was significantly induced by the three miPEPs (Figure 1c; Figure S2): PDF1.1 and PDF1.2 for miPEP169c, RD20 for miPEP396b and OSM34 for miPEP169h."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:conservacao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:especie": {
+   "resposta": "tomato",
+   "trecho": "We then focussed on the most active miPEP in tomato, that is SlmiPEP169d, which is potentially the closest functional homologue of AtmiPEP169c-h."
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:posicao_orf": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:codon_inicio": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:evidencia_traducao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:peptideo_sintetico": {
+   "resposta": "tomato plants, treated independently with the active miPEP",
+   "trecho": "We performed infection assays on tomato plants, treated independently with the active miPEP."
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:concentracao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:superexpressao": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:efeito_pri_mirna": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:efeito_mirna_maduro": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:genes_alvo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:fenotipo": {
+   "resposta": "a decrease in disease severity was observed when plants were treated with SlmiPEP169d, correlated with a decreased quantity of bacteria in leaves",
+   "trecho": "In each case, a decrease in disease severity was observed when plants were treated with SlmiPEP169d, correlated with a decreased quantity of bacteria in leaves (Figures 1e,f; Figure S6), confirming its activity at promoting the general resistance against pathogens."
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:funcao_biologica": {
+   "resposta": "promoting the general resistance against pathogens",
+   "trecho": "In each case, a decrease in disease severity was observed when plants were treated with SlmiPEP169d, correlated with a decreased quantity of bacteria in leaves (Figures 1e,f; Figure S6), confirming its activity at promoting the general resistance against pathogens."
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:tecido": {
+   "resposta": "tomato plants",
+   "trecho": "We performed infection assays on tomato plants, treated independently with the active miPEP."
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:condicao": {
+   "resposta": "Alternaria solani, a fungus responsible for early blight, and Pseudomonas syringae pv. tomato, a bacterium responsible for bacterial speck",
+   "trecho": "We tested whether this miPEP could protect tomato against other pathogens: Alternaria solani, a fungus responsible for early blight, and Pseudomonas syringae pv. tomato, a bacterium responsible for bacterial speck."
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:mecanismo": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:conservacao": {
+   "resposta": "potentially the closest functional homologue of AtmiPEP169c-h",
+   "trecho": "We then focussed on the most active miPEP in tomato, that is SlmiPEP169d, which is potentially the closest functional homologue of AtmiPEP169c-h."
+  }
+ }
+}

@@ -2,6 +2,19 @@ artigo,paper_title,paper_citation,DOI,species,genome_version,n_orfs,pmid,taxid,r
 P10_Guo2024_alamo,A genome-wide identification of miPEPs in hybrid poplar reveals regulatory functions of miPEP166i in adventitious root elongation,Industrial Crops & Products 210 (2024) 118150,10.1016/j.indcrop.2024.118150,P. alba × P. tremula var. glandulosa,CNP0000339,1,NA,NA,NA,NA
 P11_Wang2024_tomate,Regulatory Peptide Encoded by the Primary Transcript of miR396a Influences Gene Expression and Root Development in Solanum lycopersicum,"J. Agric. Food Chem. 2024, 72, 16390−16402",10.1021/acs.jafc.4c03588,Solanum lycopersicum,SL4.0,1,NA,NA,NA,NA
 P12_Zhou2025_arroz,Identification of multiple miRNA‑encoded peptide reveals OsmiPEP162a putatively stabilizes OsMIR162 in rice,Plant Cell Reports (2025) 44:9,10.1007/s00299-024-03380-y,Oryza sativa,reference genome (http://rice.uga.edu/),31,NA,NA,NA,NA
-P13_Yue2025_pLM4PEP,Protein language model-based prediction for plant miRNA encoded peptides,"Yue Y, Fan H, Zhao J, Xia J. 2025. Protein language model-based prediction for plant miRNA encoded peptides. PeerJ Comput. Sci. 11:e2733",10.7717/peerj-cs.2733,NA,NA,0,NA,NA,NA,NA
+P13_Yue2025_pLM4PEP,Protein language model-based prediction for plant miRNA encoded peptides,"Yue Y, Fan H, Zhao J, Xia J. 2025. Protein language model-based prediction for plant miRNA encoded peptides. PeerJ Comput. Sci. 11:e2733",10.7717/peerj-cs.2733,Arabidopsis thaliana,NA,0,NA,NA,NA,NA
+P14_Couzigou2016_soja,Use of microRNA-encoded peptide miPEP172c to stimulate nodulation in soybean,NA,10.1111/nph.13991,Glycine max,NA,1,NA,NA,NA,NA
+P15_Sharma2020_Arabidopsis,"Primary transcript of miR858 encodes regulatory
+peptide and controls flavonoid biosynthesis and
+development in Arabidopsis",NA,10.1038/s41477-020-00769-x,Arabidopsis thaliana,NA,1,NA,NA,NA,NA
+P16_Ormancey2020_Arabidopsis,Internalization of miPEP165a into Arabidopsis Roots Depends on both Passive Diffusion and Endocytosis-Associated Processes,NA,10.3390/ijms21072266,Arabidopsis thaliana,NA,1,NA,NA,NA,NA
+P17_Erokhina2020_Brassicaceae,"Possible functions of the conserved peptide encoded by the RNA-precursor
+of miR-156a in plants of the family Brassicaceae",NA,10.1101/2020.10.29.361550,Brassica rapa subsp. pekinensis,NA,1,NA,NA,NA,NA
+P19_Ormancey2021_agronomia,Use of microRNA-encoded peptides to improve agronomic traits,NA,10.1111/pbi.13654,Arabidopsis thaliana,NA,4,NA,NA,NA,NA
+P20_Lauressergues2022_Arabidopsis,Characterization of plant microRNA-encoded peptides (miPEPs) reveals molecular mechanisms from the translation to activity and specificity,"Lauressergues et al., 2022, Cell Reports 38, 110339",10.1016/j.celrep.2022.110339,Arabidopsis thaliana,NA,20,NA,NA,NA,NA
+P23_Ormancey2024_imunidade,Immune-enhancing miPEPs reduce plant diseases and offer new solutions in agriculture,NA,10.1111/pbi.14187,Arabidopsis thaliana,NA,4,NA,NA,NA,NA
+P24_Erokhina2025_musgo,Cabbage Peptide miPEP156a Enhances the Level of Accumulation of Its mRNA in Transgenic Moss Physcomitrium patens,NA,10.32607/actanaturae.27668,Physcomitrium patens,NA,1,NA,NA,NA,NA
+P25_Gautam2025_Arabidopsis,"miR858a-encoded peptide, miPEP858a, interacts with miR858a promoter and requires C-terminus for the associated functions",NA,10.1093/plphys/kiaf152,Arabidopsis thaliana,NA,1,NA,NA,NA,NA
+P26_Fan2025_videira,The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine,NA,10.1093/plphys/kiaf144,Vitis vinifera,NA,1,NA,NA,NA,NA
 P6_Lauressergues2015_Medicago,Primary transcripts of microRNAs encode regulatory peptides,NA,10.1038/nature14346,Medicago truncatula,NA,7,NA,NA,NA,NA
 P7_Chen2020_videira,"A miRNA-Encoded Small Peptide, vvi-miPEP171d1, Regulates Adventitious Root Formation",NA,10.1104/pp.20.00197,Vitis vinifera,NA,4,NA,NA,NA,NA

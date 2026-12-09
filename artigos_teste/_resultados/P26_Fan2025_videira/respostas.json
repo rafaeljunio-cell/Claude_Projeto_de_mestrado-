@@ -1,0 +1,200 @@
+{
+ "respostas": {
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:tem_orfs": {
+   "escolha": "NAO"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P26_Fan2025_videira:Supplementary Table S1.xlsx::primer:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "campo:P26_Fan2025_videira:paper_title": {
+   "resposta": "The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine",
+   "trecho": "The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine"
+  },
+  "campo:P26_Fan2025_videira:paper_citation": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P26_Fan2025_videira:original_genome_version": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P26_Fan2025_videira:original_evidence": {
+   "resposta": "fusing a mutated GFP (GFPmut; where the start codon ATGGTG is mutated to ATTGTT) to the C-terminal of ORF1 (no termination codon)",
+   "trecho": "We also generated a construct by fusing a mutated GFP (GFPmut; where the start codon ATGGTG is mutated to ATTGTT) to the C-terminal of ORF1 (no termination codon) (Fig. 1B)."
+  },
+  "campo:P26_Fan2025_videira:tissue_or_cell": {
+   "resposta": "grapevine plantlets",
+   "trecho": "To investigate the heat stress response profile of miRNAs, we performed small RNA transcriptome sequencing on grapevine plantlets and found that vvi-miR398 expression was significantly induced (Zhang et al. 2023)."
+  },
+  "orfs:P26_Fan2025_videira:nomes": {
+   "respostas": [
+    "miPEP398b"
+   ]
+  },
+  "mipeps:P26_Fan2025_videira:nomes": {
+   "respostas": [
+    "miPEP398b"
+   ]
+  },
+  "orf:P26_Fan2025_videira:miPEP398b:associated_mirna": {
+   "resposta": "pri-miR398b",
+   "trecho": "C) miPEP398b sequence is encoded by pri-miR398b."
+  },
+  "orf:P26_Fan2025_videira:miPEP398b:original_evidence": {
+   "resposta": "LC-MS/MS analysis",
+   "trecho": "By LC-MS/MS analysis, we identified the miPEP398b fragment (Supplementary Fig. S2B)."
+  },
+  "orf:P26_Fan2025_videira:miPEP398b:functional_information": {
+   "resposta": "regulates heat tolerance in grapevine",
+   "trecho": "The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine"
+  },
+  "orf:P26_Fan2025_videira:miPEP398b:tissue_or_cell": {
+   "resposta": "grapevine plantlets",
+   "trecho": "D) The expression of pre-miR398b in grapevine plantlets treated with water (Mock) and different concentrations of synthetic miPEP398b."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:especie": {
+   "resposta": "Vitis vinifera L.",
+   "trecho": "Grapevine (Vitis vinifera L.) is one of the most widely cultivated fruit species globally, but its growth and development are negatively impacted by heat stress."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:pri_mirna": {
+   "resposta": "pri-miR398b",
+   "trecho": "C) miPEP398b sequence is encoded by pri-miR398b."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:mirna_maduro": {
+   "resposta": "vvi-miR398b",
+   "trecho": "F, G) The expression of mature vvi-miR398b and its target genes in grapevine plantlets treated with water (Mock) and synthetic miPEP398b (0.5 μM)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:gene_mir": {
+   "resposta": "VvMIR398b",
+   "trecho": "Given that vvi-miR398b is rapidly induced under heat stress, we analyzed the promoter region of VvMIR398b and identified 2 heat shock element (HSE) motifs (Supplementary Fig. S9A)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:posicao_orf": {
+   "resposta": "within the 600 bp upstream of pre-miR398b",
+   "trecho": "To explore whether pri-miR398b can encode miPEP and participate in heat stress response, we predicted potential open reading frames (ORFs) within the 600 bp upstream of pre-miR398b (Fig. 1A, Supplementary Fig. S2A)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:sequencia_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:tamanho_aa": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:codon_inicio": {
+   "resposta": "ATG1",
+   "trecho": "GUS activity was observed only when fused with ATG1, indicating that ATG2 and ATG3 may lack transcriptional activity (Fig. 1A)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:evidencia_traducao": {
+   "resposta": "fusing a mutated GFP (GFPmut; where the start codon ATGGTG is mutated to ATTGTT) to the C-terminal of ORF1 (no termination codon)",
+   "trecho": "We also generated a construct by fusing a mutated GFP (GFPmut; where the start codon ATGGTG is mutated to ATTGTT) to the C-terminal of ORF1 (no termination codon) (Fig. 1B)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:peptideo_sintetico": {
+   "resposta": "supplemented with exogenous miPEP398b",
+   "trecho": "We firstly observed a concentration-dependent increase in pre-miR398b expression in plantlets supplemented with exogenous miPEP398b (0.25 to 1 μM) (Fig. 1D)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:concentracao": {
+   "resposta": "0.5 μM",
+   "trecho": "Subsequently, we selected the 0.5 μM concentration of miPEP398b to investigate its role in heat stress resistance."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:superexpressao": {
+   "resposta": "grapevine callus overexpressing miPEP398b",
+   "trecho": "Similar results were observed in grapevine callus overexpressing miPEP398b (Supplementary Fig. S3)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:efeito_pri_mirna": {
+   "resposta": "concentration-dependent increase in pre-miR398b expression",
+   "trecho": "We firstly observed a concentration-dependent increase in pre-miR398b expression in plantlets supplemented with exogenous miPEP398b (0.25 to 1 μM) (Fig. 1D)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:efeito_mirna_maduro": {
+   "resposta": "increased expression of mature vvi-miR398",
+   "trecho": "Supplementation with miPEP398b led to increased expression of mature vvi-miR398 and decreased expression of its target genes (Fig. 1, F and G)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:genes_alvo": {
+   "resposta": "decreased expression of its target genes",
+   "trecho": "Supplementation with miPEP398b led to increased expression of mature vvi-miR398 and decreased expression of its target genes (Fig. 1, F and G)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:fenotipo": {
+   "resposta": "mild leaf damage and higher Fv/Fm",
+   "trecho": "Under heat stress, miPEP398b-treated plantlets exhibited mild leaf damage and higher Fv/Fm compared to the control group (Mock) (Fig. 1, E and H)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:funcao_biologica": {
+   "resposta": "regulates heat tolerance in grapevine",
+   "trecho": "The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine"
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:tecido": {
+   "resposta": "grapevine plantlets",
+   "trecho": "D) The expression of pre-miR398b in grapevine plantlets treated with water (Mock) and different concentrations of synthetic miPEP398b."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:condicao": {
+   "resposta": "heat stress",
+   "trecho": "Under heat stress, miPEP398b-treated plantlets exhibited mild leaf damage and higher Fv/Fm compared to the control group (Mock) (Fig. 1, E and H)."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:localizacao_subcelular": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:mecanismo": {
+   "resposta": "by promoting the accumulation of vvi-miR398",
+   "trecho": "These findings suggest that miPEP398b may enhance heat tolerance by promoting the accumulation of vvi-miR398."
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:especificidade": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:conservacao": {
+   "resposta": null,
+   "trecho": null
+  }
+ }
+}

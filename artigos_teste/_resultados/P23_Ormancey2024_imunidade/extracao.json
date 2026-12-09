@@ -1,0 +1,199 @@
+{
+  "artigo": "P23_Ormancey2024_imunidade",
+  "meta": {
+    "artigo": "P23_Ormancey2024_imunidade",
+    "DOI": "10.1111/pbi.14187"
+  },
+  "paper": {
+    "paper": {
+      "DOI": "10.1111/pbi.14187",
+      "paper_title": "Immune-enhancing miPEPs reduce plant diseases and offer new solutions in agriculture",
+      "paper_citation": null,
+      "species": "Arabidopsis thaliana",
+      "original_genome_version": null,
+      "original_evidence": "quantified GUS activity",
+      "evidence_methods": [],
+      "tissue_or_cell": "Arabidopsis thaliana seedlings",
+      "data_source": null,
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "Immune-enhancing miPEPs reduce plant diseases and offer new solutions in agriculture",
+          "page": null
+        },
+        {
+          "field": "species",
+          "quote": "We treated Arabidopsis thaliana seedlings expressing PR1 promoter fused to the b-glucuronidase (GUS) with each of the 89 miPEPs (Lauressergues et al., 2022), in the absence of any elicitor or pathogen, and quantified GUS activity.",
+          "page": null
+        },
+        {
+          "field": "original_evidence",
+          "quote": "We treated Arabidopsis thaliana seedlings expressing PR1 promoter fused to the b-glucuronidase (GUS) with each of the 89 miPEPs (Lauressergues et al., 2022), in the absence of any elicitor or pathogen, and quantified GUS activity.",
+          "page": null
+        },
+        {
+          "field": "tissue_or_cell",
+          "quote": "We treated Arabidopsis thaliana seedlings expressing PR1 promoter fused to the b-glucuronidase (GUS) with each of the 89 miPEPs (Lauressergues et al., 2022), in the absence of any elicitor or pathogen, and quantified GUS activity.",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": [
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP169c",
+        "original_orf_type": null,
+        "associated_mirna": null,
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": "PR1-GUS activity",
+        "tissue_or_cell": "Arabidopsis thaliana seedlings",
+        "functional_information": "miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression",
+        "evidence": [
+          {
+            "field": "original_evidence",
+            "quote": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).",
+            "page": null
+          },
+          {
+            "field": "functional_information",
+            "quote": "Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).",
+            "page": null
+          }
+        ]
+      },
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP169h",
+        "original_orf_type": null,
+        "associated_mirna": null,
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": "PR1-GUS activity",
+        "tissue_or_cell": "Arabidopsis thaliana seedlings",
+        "functional_information": "miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression",
+        "evidence": [
+          {
+            "field": "original_evidence",
+            "quote": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).",
+            "page": null
+          },
+          {
+            "field": "functional_information",
+            "quote": "Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).",
+            "page": null
+          }
+        ]
+      },
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP396b",
+        "original_orf_type": null,
+        "associated_mirna": null,
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": "PR1-GUS activity",
+        "tissue_or_cell": "Arabidopsis thaliana seedlings",
+        "functional_information": "miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression",
+        "evidence": [
+          {
+            "field": "original_evidence",
+            "quote": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).",
+            "page": null
+          },
+          {
+            "field": "functional_information",
+            "quote": "Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).",
+            "page": null
+          }
+        ]
+      },
+      {
+        "original_orf_id": null,
+        "original_orf_name": "SlmiPEP169d",
+        "original_orf_type": null,
+        "associated_mirna": null,
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": "We performed infection assays on tomato plants",
+        "tissue_or_cell": "tomato plants",
+        "functional_information": "SlmiPEP169d was able to improve tomato crop yields by 35%",
+        "evidence": [
+          {
+            "field": "original_evidence",
+            "quote": "We performed infection assays on tomato plants, treated independently with the active miPEP.",
+            "page": null
+          },
+          {
+            "field": "functional_information",
+            "quote": "Interestingly, SlmiPEP169d was able to improve tomato crop yields by 35% (Figures 1h,i), confirming the relevance of our approach to identify miPEPs active in crop protection through appropriate molecular screening.",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "We performed infection assays on tomato plants, treated independently with the active miPEP.",
+            "page": null
+          }
+        ]
+      }
+    ]
+  },
+  "mapeamentos": {},
+  "avisos_extracao": [],
+  "flags_artigo": [
+    {
+      "gravidade": "aviso",
+      "codigo": "sem_versao_genoma",
+      "mensagem": "Versão do genoma não encontrada; coordenadas ficam ambíguas"
+    }
+  ]
+}

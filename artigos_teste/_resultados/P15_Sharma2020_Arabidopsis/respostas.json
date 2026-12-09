@@ -1,0 +1,146 @@
+{
+ "respostas": {
+  "campo:P15_Sharma2020_Arabidopsis:paper_title": {
+   "resposta": "Primary transcript of miR858 encodes regulatory\npeptide and controls flavonoid biosynthesis and\ndevelopment in Arabidopsis",
+   "trecho": "Primary transcript of miR858 encodes regulatory\npeptide and controls flavonoid biosynthesis and\ndevelopment in Arabidopsis"
+  },
+  "campo:P15_Sharma2020_Arabidopsis:paper_citation": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P15_Sharma2020_Arabidopsis:original_genome_version": {
+   "resposta": null,
+   "trecho": null
+  },
+  "campo:P15_Sharma2020_Arabidopsis:original_evidence": {
+   "resposta": "Histochemical\nGUS staining demonstrated that ORF1 is translated in planta and\nencodes miPEP858",
+   "trecho": "Histochemical\nGUS staining demonstrated that ORF1 is translated in planta and\nencodes miPEP858 (Fig. 1b–e)."
+  },
+  "campo:P15_Sharma2020_Arabidopsis:tissue_or_cell": {
+   "resposta": "five-day-old WT seedlings",
+   "trecho": "f, Western\nblot analysis showing the specificity of the anti-miPEP antibody and the presence of miPEP858a peptide in five-day-old WT seedlings."
+  },
+  "orfs:P15_Sharma2020_Arabidopsis:nomes": {
+   "respostas": [
+    "miPEP858a"
+   ]
+  },
+  "mipeps:P15_Sharma2020_Arabidopsis:nomes": {
+   "respostas": [
+    "miPEP858a"
+   ]
+  },
+  "orf:P15_Sharma2020_Arabidopsis:miPEP858a:associated_mirna": {
+   "resposta": "pri-miR858a",
+   "trecho": "We report that the pri-miR858a\nof Arabidopsis thaliana encodes a small peptide, miPEP858a, which regulates the expression of pri-miR858a and associated\ntarget genes."
+  },
+  "orf:P15_Sharma2020_Arabidopsis:miPEP858a:original_evidence": {
+   "resposta": "Histochemical\nGUS staining demonstrated that ORF1 is translated in planta and\nencodes miPEP858",
+   "trecho": "Histochemical\nGUS staining demonstrated that ORF1 is translated in planta and\nencodes miPEP858 (Fig. 1b–e)."
+  },
+  "orf:P15_Sharma2020_Arabidopsis:miPEP858a:functional_information": {
+   "resposta": "regulates the expression of pri-miR858a and associated\ntarget genes",
+   "trecho": "We report that the pri-miR858a\nof Arabidopsis thaliana encodes a small peptide, miPEP858a, which regulates the expression of pri-miR858a and associated\ntarget genes."
+  },
+  "orf:P15_Sharma2020_Arabidopsis:miPEP858a:tissue_or_cell": {
+   "resposta": "five-day-old WT seedlings",
+   "trecho": "f, Western\nblot analysis showing the specificity of the anti-miPEP antibody and the presence of miPEP858a peptide in five-day-old WT seedlings."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:especie": {
+   "resposta": "Arabidopsis thaliana",
+   "trecho": "We report that the pri-miR858a\nof Arabidopsis thaliana encodes a small peptide, miPEP858a, which regulates the expression of pri-miR858a and associated\ntarget genes."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:pri_mirna": {
+   "resposta": "pri-miR858a",
+   "trecho": "We report that the pri-miR858a\nof Arabidopsis thaliana encodes a small peptide, miPEP858a, which regulates the expression of pri-miR858a and associated\ntarget genes."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:mirna_maduro": {
+   "resposta": "miR858a",
+   "trecho": "These results suggest that exogenous miPEP858a\nmodulates pri-miR858a expression, leading to the enhanced\naccumulation of mature miR858a."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:gene_mir": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:posicao_orf": {
+   "resposta": "a 1,000-base-pair\n(bp) region upstream from the pre-miR858a",
+   "trecho": "To identify the miPEP encoded\nby pri-miR858a, we screened putative ORFs in a 1,000-base-pair\n(bp) region upstream from the pre-miR858a in A. thaliana (Col-0)"
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:sequencia_aa": {
+   "resposta": "MGGIESLLFTIVRDIGRYGTVCVVYNIKCVYTTRTKASTRTSHP",
+   "trecho": "miPEP858a: MGGIESLLFTIVRDIGRYGTVCVVYNIKCVYTTRTKASTRTSHP"
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:tamanho_aa": {
+   "resposta": "44 amino\nacid residues",
+   "trecho": "Together, these results indicate that\npri-miR858a encodes a small peptide (miPEP858a) of 44 amino\nacid residues."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:sequencia_nt": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:codon_inicio": {
+   "resposta": "ATG1",
+   "trecho": "A\nGUS histochemical assay of the various transgenic lines showed\nthat GUS protein was detected only when GUS was fused to\nATG1."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:evidencia_traducao": {
+   "resposta": "Histochemical\nGUS staining demonstrated that ORF1 is translated in planta and\nencodes miPEP858",
+   "trecho": "Histochemical\nGUS staining demonstrated that ORF1 is translated in planta and\nencodes miPEP858 (Fig. 1b–e)."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:peptideo_sintetico": {
+   "resposta": "diluted in the agar medium or in water",
+   "trecho": "The seedlings were treated with\nconcentrations from 0.1 to 0.25 μM peptide diluted in the agar medium or in water."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:concentracao": {
+   "resposta": "0.1 to 0.25 μM",
+   "trecho": "The seedlings were treated with\nconcentrations from 0.1 to 0.25 μM peptide diluted in the agar medium or in water."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:superexpressao": {
+   "resposta": "transgenic plants overexpressing AtmiPEP858a under the control\nof the CaMV35S promoter",
+   "trecho": "To verify the biological function of miPEP858a, we developed transgenic plants overexpressing AtmiPEP858a under the control\nof the CaMV35S promoter (Fig. 4a)."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:efeito_pri_mirna": {
+   "resposta": "increase in the root length and the expression of pri-miR858a",
+   "trecho": "In our experiments, the seedlings grown on media supplemented with exogenous\nmiPEP858a (0.1 to 0.25 μM) showed a concentration-dependent\nincrease in the root length and the expression of pri-miR858a"
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:efeito_mirna_maduro": {
+   "resposta": "leading to the enhanced\naccumulation of mature miR858a",
+   "trecho": "These results suggest that exogenous miPEP858a\nmodulates pri-miR858a expression, leading to the enhanced\naccumulation of mature miR858a."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:genes_alvo": {
+   "resposta": "a substantial decrease in transcript levels of the target and associated\ngenes",
+   "trecho": "The\nresults indicated enhanced transcript levels of miR858a and a substantial decrease in transcript levels of the target and associated\ngenes, in agreement with a positive role of miPEP858a in regulating\nmiR858a expression (Fig. 2g,i and Supplementary Fig. 4)."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:fenotipo": {
+   "resposta": "increase in the root length",
+   "trecho": "In our experiments, the seedlings grown on media supplemented with exogenous\nmiPEP858a (0.1 to 0.25 μM) showed a concentration-dependent\nincrease in the root length and the expression of pri-miR858a"
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:funcao_biologica": {
+   "resposta": "exerting control over plant development\nand the phenylpropanoid pathway",
+   "trecho": "This study suggests the importance of miPEP858a in exerting control over plant development\nand the phenylpropanoid pathway."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:tecido": {
+   "resposta": "Arabidopsis roots",
+   "trecho": "miPEP858a uptake assays in Arabidopsis roots."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:condicao": {
+   "resposta": "half-strength MS medium supplemented with water (control) or different concentrations of miPEP858a",
+   "trecho": "a, Representative image of ten-day-old WT seedlings grown on half-strength MS medium\nsupplemented with water (control) or different concentrations of miPEP858a."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:localizacao_subcelular": {
+   "resposta": "localized to vascular bundles",
+   "trecho": "Interestingly, the GUS activity in PromiR858a:ORF1::GUS lines\nremained localized to vascular bundles, suggesting the localization\nof miPEP858a in specific cells."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:mecanismo": {
+   "resposta": "miPEP858a regulates its own promoter activity\nand increases the transcription of the miR858a gene",
+   "trecho": "These\nresults suggest that miPEP858a regulates its own promoter activity\nand increases the transcription of the miR858a gene."
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:especificidade": {
+   "resposta": "no significant changes in the expression of these miRNAs in response\nto the supplementation with miPEP858a in the growth media",
+   "trecho": "This analysis revealed no significant changes in the expression of these miRNAs in response\nto the supplementation with miPEP858a in the growth media"
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:conservacao": {
+   "resposta": null,
+   "trecho": null
+  }
+ }
+}

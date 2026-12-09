@@ -93,6 +93,261 @@ P13_Yue2025_pLM4PEP,campo do artigo,paper_title,Protein language model-based pre
 How to cite this article Yue Y, Fan H, Zhao J, Xia J. 2025. Protein language model-based prediction for plant miRNA encoded peptides.
 PeerJ Comput. Sci. 11:e2733 DOI 10.7717/peerj-cs.2733",CONFIRMA
 P13_Yue2025_pLM4PEP,campo do artigo,paper_citation,"Yue Y, Fan H, Zhao J, Xia J. 2025. Protein language model-based prediction for plant miRNA encoded peptides. PeerJ Comput. Sci. 11:e2733","How to cite this article Yue Y, Fan H, Zhao J, Xia J. 2025. Protein language model-based prediction for plant miRNA encoded peptides. PeerJ Comput. Sci. 11:e2733 DOI 10.7717/peerj-cs.2733",CONFIRMA
+P13_Yue2025_pLM4PEP,campo do artigo,species,Arabidopsis thaliana,"The training dataset and independent testing dataset 1 are composed of samples from Arabidopsis thaliana plants, independent testing dataset 2 focused on soybean plants, and independent testing dataset 3 includes hybrid varieties, such as Arabidopsis and cabbage.",CONFIRMA
+P14_Couzigou2016_soja,campo do artigo,paper_title,Use of microRNA-encoded peptide miPEP172c to stimulate nodulation in soybean,Use of microRNA-encoded peptide miPEP172c to stimulate nodulation in soybean,CONFIRMA
+P14_Couzigou2016_soja,campo do artigo,original_evidence,watered plants with 0.1 lM synthetic miPEP172c or with 0.1 lM scrambled miPEP172c peptide three times a week during nodulation,We first identified the miPEP172c (see Supporting Information Methods S1) and watered plants with 0.1 lM synthetic miPEP172c or with 0.1 lM scrambled miPEP172c peptide three times a week during nodulation.,CONFIRMA
+P14_Couzigou2016_soja,campo do artigo,tissue_or_cell,miPEP172c-treated roots,"Accordingly, NNC1 expression was significantly reduced in the miPEP172c-treated roots (Fig. 1c).",CONFIRMA
+P14_Couzigou2016_soja,ORF do texto,miPEP172c → associated_mirna,miR172c,"In this study, we showed that exogenous application of synthetic miPEP172c could be used to stimulate miR172c expression.",CONFIRMA
+P14_Couzigou2016_soja,ORF do texto,miPEP172c → original_evidence,watered plants with 0.1 lM synthetic miPEP172c or with 0.1 lM scrambled miPEP172c peptide three times a week during nodulation,We first identified the miPEP172c (see Supporting Information Methods S1) and watered plants with 0.1 lM synthetic miPEP172c or with 0.1 lM scrambled miPEP172c peptide three times a week during nodulation.,CONFIRMA
+P14_Couzigou2016_soja,ORF do texto,miPEP172c → functional_information,stimulation of nodulation in soybean,"The miPEP172c treatment ultimately leads to the stimulation of nodulation in soybean, which is one of the most cultivated legumes is the world.",CONFIRMA
+P14_Couzigou2016_soja,ORF do texto,miPEP172c → tissue_or_cell,miPEP172c-treated roots,"Accordingly, NNC1 expression was significantly reduced in the miPEP172c-treated roots (Fig. 1c).",CONFIRMA
+P15_Sharma2020_Arabidopsis,campo do artigo,paper_title,"Primary transcript of miR858 encodes regulatory
+peptide and controls flavonoid biosynthesis and
+development in Arabidopsis","[página 1]
+Primary transcript of miR858 encodes regulatory
+peptide and controls flavonoid biosynthesis and
+development in Arabidopsis
+Ashish Sharma1,2, Poorwa Kamal Badola1,2, Chitra Bhatia1,2, Deepika Sharma1,2,3 and
+Prabodh Kumar Trivedi 1,2,4 ✉
+MicroRNAs (miRNAs) are processed products of primary miRNAs (pri-miRNAs) and regulate the target gene expression.
+Though the regulatory roles of the several mature plant miRNAs have been studied in detail, the functions of other regions of the
+pri-miRN",CONFIRMA
+P15_Sharma2020_Arabidopsis,campo do artigo,original_evidence,"Histochemical
+GUS staining demonstrated that ORF1 is translated in planta and
+encodes miPEP858","Histochemical
+GUS staining demonstrated that ORF1 is translated in planta and
+encodes miPEP858 (Fig. 1b–e).",CONFIRMA
+P15_Sharma2020_Arabidopsis,campo do artigo,tissue_or_cell,five-day-old WT seedlings,"f, Western
+blot analysis showing the specificity of the anti-miPEP antibody and the presence of miPEP858a peptide in five-day-old WT seedlings.",CONFIRMA
+P15_Sharma2020_Arabidopsis,ORF do texto,miPEP858a → associated_mirna,pri-miR858a,"We report that the pri-miR858a
+of Arabidopsis thaliana encodes a small peptide, miPEP858a, which regulates the expression of pri-miR858a and associated
+target genes.",CONFIRMA
+P15_Sharma2020_Arabidopsis,ORF do texto,miPEP858a → original_evidence,"Histochemical
+GUS staining demonstrated that ORF1 is translated in planta and
+encodes miPEP858","Histochemical
+GUS staining demonstrated that ORF1 is translated in planta and
+encodes miPEP858 (Fig. 1b–e).",CONFIRMA
+P15_Sharma2020_Arabidopsis,ORF do texto,miPEP858a → functional_information,"regulates the expression of pri-miR858a and associated
+target genes","We report that the pri-miR858a
+of Arabidopsis thaliana encodes a small peptide, miPEP858a, which regulates the expression of pri-miR858a and associated
+target genes.",CONFIRMA
+P15_Sharma2020_Arabidopsis,ORF do texto,miPEP858a → tissue_or_cell,five-day-old WT seedlings,"f, Western
+blot analysis showing the specificity of the anti-miPEP antibody and the presence of miPEP858a peptide in five-day-old WT seedlings.",CONFIRMA
+P16_Ormancey2020_Arabidopsis,campo do artigo,paper_title,Internalization of miPEP165a into Arabidopsis Roots Depends on both Passive Diffusion and Endocytosis-Associated Processes,Internalization of miPEP165a into Arabidopsis Roots Depends on both Passive Diffusion and Endocytosis-Associated Processes,CONFIRMA
+P16_Ormancey2020_Arabidopsis,campo do artigo,original_evidence,we followed the internalization of fluorescent-labelled miPEP165a into roots and compared its uptake into endocytosis-altered mutants to that observed in wild-type plants treated or not with endocytosis inhibitors,"Here, after analyzing the effect of Arabidopsis thaliana miPEP165a on root and aerial part development, we followed the internalization of fluorescent-labelled miPEP165a into roots and compared its uptake into endocytosis-altered mutants to that observed in wild-type plants treated or not with endocytosis inhibitors.",CONFIRMA
+P16_Ormancey2020_Arabidopsis,campo do artigo,tissue_or_cell,Arabidopsis roots,4.4. Peptide Uptake in Arabidopsis Roots,CONFIRMA
+P16_Ormancey2020_Arabidopsis,ORF do texto,miPEP165a → associated_mirna,pri-miR165a,"Similarly, water and scrambled miPEP165a had no effect on the expression of pri-miR165a compared to miPEP165a (Figure S1A).",CONFIRMA
+P16_Ormancey2020_Arabidopsis,ORF do texto,miPEP165a → original_evidence,we followed the internalization of fluorescent-labelled miPEP165a into roots,"Here, after analyzing the effect of Arabidopsis thaliana miPEP165a on root and aerial part development, we followed the internalization of fluorescent-labelled miPEP165a into roots and compared its uptake into endocytosis-altered mutants to that observed in wild-type plants treated or not with endocytosis inhibitors.",CONFIRMA
+P16_Ormancey2020_Arabidopsis,ORF do texto,miPEP165a → functional_information,miPEP165a promotes primary root growth by increasing cell division in the root apical meristem,since we showed that miPEP165a promotes primary root growth by increasing cell division in the root apical meristem (Figure 1).,CONFIRMA
+P16_Ormancey2020_Arabidopsis,ORF do texto,miPEP165a → tissue_or_cell,Arabidopsis roots,4.4. Peptide Uptake in Arabidopsis Roots,CONFIRMA
+P17_Erokhina2020_Brassicaceae,campo do artigo,paper_title,"Possible functions of the conserved peptide encoded by the RNA-precursor
+of miR-156a in plants of the family Brassicaceae","[página 1]
+bioRxiv preprint doi: https://doi.org/10.1101/2020.10.29.361550; this version posted October 30, 2020. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in
+perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license.
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+Po",CONFIRMA
+P17_Erokhina2020_Brassicaceae,campo do artigo,species,Brassica rapa subsp. pekinensis,Chinese cabbage seeds (Brassica rapa subsp. pekinensis ) were germinated on a plant culture,CONFIRMA
+P17_Erokhina2020_Brassicaceae,campo do artigo,original_evidence,the presence of miPEP156a ORF in ribosome-bound RNA fragments from the roots,revealed the presence of miPEP156a ORF in ribosome-bound RNA fragments from the roots,CONFIRMA
+P17_Erokhina2020_Brassicaceae,campo do artigo,tissue_or_cell,the leaves and roots of 3-4-day-old seedlings,"from the leaves and roots of 3-4-day-old seedlings, as well as flowering plants, and",CONFIRMA
+P17_Erokhina2020_Brassicaceae,ORF do texto,miPEP156a → associated_mirna,pri-miR156a,"miPEPs (miPEP-156a), which is encoded by pri-miR156a in several dozen species from the",CONFIRMA
+P17_Erokhina2020_Brassicaceae,ORF do texto,miPEP156a → original_evidence,the presence of miPEP156a ORF in ribosome-bound RNA fragments from the roots,revealed the presence of miPEP156a ORF in ribosome-bound RNA fragments from the roots,CONFIRMA
+P17_Erokhina2020_Brassicaceae,ORF do texto,miPEP156a → functional_information,miR156 accumulation and indirectly in the formation of primary roots in cabbage,miR156 accumulation and indirectly in the formation of primary roots in cabbage. This is,CONFIRMA
+P17_Erokhina2020_Brassicaceae,ORF do texto,miPEP156a → tissue_or_cell,the leaves and roots of 3-4-day-old seedlings,"from the leaves and roots of 3-4-day-old seedlings, as well as flowering plants, and",CONFIRMA
+P19_Ormancey2021_agronomia,campo do artigo,paper_title,Use of microRNA-encoded peptides to improve agronomic traits,Use of microRNA-encoded peptides to improve agronomic traits,CONFIRMA
+P19_Ormancey2021_agronomia,campo do artigo,species,Arabidopsis thaliana,"Here, we questioned whether it would be feasible to screen a whole set of miPEPs for a particular phenotype in Arabidopsis thaliana, and whether it was possible to transpose these data to plants of agronomic interest.",CONFIRMA
+P19_Ormancey2021_agronomia,campo do artigo,original_evidence,in vitro assay to monitor seedling root development after peptide treatments,We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development.,CONFIRMA
+P19_Ormancey2021_agronomia,campo do artigo,tissue_or_cell,seedling root,We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development.,CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,AtmiPEP164b → associated_mirna,AtmiR164b,Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a.,CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,AtmiPEP164b → original_evidence,in vitro assay,We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development.,CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,AtmiPEP164b → functional_information,"AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively","Among these, we focused our attention on the two miPEPs with the strongest effect on growth, together with the best statistical P-value: AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively (Fig. 1a).",CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,AtmiPEP164b → tissue_or_cell,seedling root,We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development.,CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,AtmiPEP397a → associated_mirna,AtmiR397a,Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a.,CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,AtmiPEP397a → original_evidence,in vitro assay,We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development.,CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,AtmiPEP397a → functional_information,"AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively","Among these, we focused our attention on the two miPEPs with the strongest effect on growth, together with the best statistical P-value: AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively (Fig. 1a).",CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,AtmiPEP397a → tissue_or_cell,seedling root,We used an in vitro assay to monitor seedling root development after peptide treatments by measuring total root development.,CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,BvmiPEP164b → associated_mirna,BvmiR164b,Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a.,CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,BvmiPEP164b → original_evidence,"cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP","We next cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP and monitored their root development.",CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,BvmiPEP164b → functional_information,watering B. vulgaris plants with BvmiPEP164b led to a 21% decrease in the foliar surface,"We found that watering B. vulgaris plants with BvmiPEP164b led to a 21% decrease in the foliar surface (Fig. 1g, j), while watering cabbage plants with BomiPEP397a led to a 36% increase in the foliar surface (Fig. 1i, k).",CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,BvmiPEP164b → tissue_or_cell,Root phenotype of B. vulgaris seedlings,(f) Root phenotype of B. vulgaris seedlings treated with BvmiPEP164b or irrelevant peptide.,CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,BomiPEP397a → associated_mirna,BomiR397a,Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a.,CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,BomiPEP397a → original_evidence,"cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP","We next cultivated B. oleracea and B. vulgaris seedlings in vitro, treated or not with the corresponding miPEP and monitored their root development.",CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,BomiPEP397a → functional_information,watering cabbage plants with BomiPEP397a led to a 36% increase in the foliar surface,"We found that watering B. vulgaris plants with BvmiPEP164b led to a 21% decrease in the foliar surface (Fig. 1g, j), while watering cabbage plants with BomiPEP397a led to a 36% increase in the foliar surface (Fig. 1i, k).",CONFIRMA
+P19_Ormancey2021_agronomia,ORF do texto,BomiPEP397a → tissue_or_cell,Root phenotype of B. oleracea seedlings,(h) Root phenotype of B. oleracea seedlings treated with BomiPEP397a or irrelevant peptide.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,campo do artigo,paper_title,Characterization of plant microRNA-encoded peptides (miPEPs) reveals molecular mechanisms from the translation to activity and specificity,Characterization of plant microRNA-encoded peptides (miPEPs) reveals molecular mechanisms from the translation to activity and specificity,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,campo do artigo,paper_citation,"Lauressergues et al., 2022, Cell Reports 38, 110339","[página 1]
+Article
+Characterization of plant microRNA-encoded
+peptides (miPEPs) reveals molecular mechanisms
+from the translation to activity and specificity
+Graphical abstract
+Authors
+Dominique Lauressergues,
+Mélanie Ormancey, Bruno Guillotin, ...,
+Virginie Gervais, Serge Plaza,
+Jean-Philippe Combier
+Correspondence
+combier@lrsv.ups-tlse.fr
+In brief
+MicroRNA-encoded peptides (miPEPs)
+increase transcription of their nascent primiRNA. Lauressergues et al. show that
+pri-miRNAs are transcribed in d",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,campo do artigo,species,Arabidopsis thaliana,"To address this point, we identify and re-annotate multiple Arabidopsis thaliana pri-miRNAs in order to identify ORF encoding miPEPs.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,campo do artigo,original_evidence,we performed an in vitro transcription/translation in wheat germ extracts of three different transcripts containing HA-tagged miPEPs putatively expressed from the first ORF,"To investigate the putative translatability of these short transcripts, we performed an in vitro transcription/translation in wheat germ extracts of three different transcripts containing HA-tagged miPEPs putatively expressed from the first ORF.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,campo do artigo,tissue_or_cell,"seedlings, leaves, rosettes, flowers","Total RNAs from different tissues (seedlings, leaves, rosettes, flowers) were extracted with Tri Reagent (Sigma, St Louis, MO) according to the manufacturer’s protocol and sequenced with PacBio (Plateforme GENTYANE INRAE Clermont-Ferrand, France).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP156a → associated_mirna,pri-miR156a,"Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP156a → original_evidence,an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides,"This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP156a → functional_information,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP156a → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP156c4 → original_evidence,were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F),"We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP156c4 → functional_information,were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F),"We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP156c4 → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP162a → associated_mirna,pri-miR162a,(D) Relative expression of FL and AS transcripts of pri-miR157a and pri-miR162a in WT Col-0 line compared with expression in hyl1 mutant line.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP162a → original_evidence,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP162a → functional_information,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP162a → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP162b → original_evidence,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP162b → functional_information,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP162b → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP163 → original_evidence,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP163 → functional_information,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP163 → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP167a → associated_mirna,pri-miR167a,"Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP167a → original_evidence,"no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP","Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G).",INCERTO
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP167a → functional_information,"no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP","Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G).",INCERTO
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP167a → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP167b2 → original_evidence,were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F),"We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP167b2 → functional_information,were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F),"We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP167b2 → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP169l → original_evidence,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP169l → functional_information,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP169l → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP172b → original_evidence,"In vitro translation of short transcripts from indicated Arabidopsis pri-miRNA, containing HA-tagged miPEP, followed by anti-HA western blot","In vitro translation of short transcripts from indicated Arabidopsis pri-miRNA, containing HA-tagged miPEP, followed by anti-HA western blot, related to Figure 2.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP172b → functional_information,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP172b → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP319a → associated_mirna,pri-miR319a,"(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP319a → tissue_or_cell,N. benthamiana leaves,"(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP319a2 → associated_mirna,pri-miR319a,"(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP319a2 → original_evidence,were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F),"We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP319a2 → functional_information,were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F),"We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP319a2 → tissue_or_cell,N. benthamiana leaves,"(C) Quantification by qRT-PCR of expression of pri-miR319a from A. thaliana in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP319a, or miPEP319a2.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP395c4 → original_evidence,were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F),"We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP395c4 → functional_information,were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F),"We validated this hypothesis by showing that other peptides from different ORFs (from second to fourth ORF) of unrelated pri-miRNAs from another plant species (A. thaliana), were also able to increase expression of their corresponding pri-miRNA (Figures 6C–6F).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP395c4 → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP396a → original_evidence,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP396a → functional_information,all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression,"Consistently, all the tested miPEPs derived from the first ORF were able to increase their pri-miRNA expression.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,AtmiPEP396a → tissue_or_cell,A. thaliana seedlings or adult plants,We treated A. thaliana seedlings or adult plants with these miPEPs independently and harvested plants 24 h later.,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BomiPEP156a → associated_mirna,pri-miR156a,"Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BomiPEP156a → original_evidence,an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides,"This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BomiPEP156a → functional_information,an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides,"This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BomiPEP156a → tissue_or_cell,"A. thaliana, B. oleracea, and B. rapa seedlings","We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BomiPEP167a → associated_mirna,pri-miR167a,"Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BomiPEP167a → original_evidence,"no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP","Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BomiPEP167a → functional_information,"no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP","Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BomiPEP167a → tissue_or_cell,"A. thaliana, B. oleracea, and B. rapa seedlings","We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BrmiPEP156a → associated_mirna,pri-miR156a,"Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BrmiPEP156a → original_evidence,an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides,"This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BrmiPEP156a → functional_information,an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides,"This allowed us to detect an up-regulation of pri-miR156a in all species treated with the different miPEP156a peptides, showing that the 10% mismatches between these peptides are not enough to suppress their activity (Figure 4G).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BrmiPEP156a → tissue_or_cell,"A. thaliana, B. oleracea, and B. rapa seedlings","We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BrmiPEP167a → associated_mirna,pri-miR167a,"Indeed, the 5ʹ arm of pri-miR156a showed 81%–97% sequence identity between A. thaliana, Brassica oleracea (cabbage) and Brassica rapa (turnip), while the identity for pri-miR167a was between 51% and 71% within the three plants.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BrmiPEP167a → original_evidence,"no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP","Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BrmiPEP167a → functional_information,"no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP","Conversely, no induction of pri-miR167a expression was detected when plants were treated with miPEPs, other than their own miPEP, showing that miPEP activity is correlated with sequence conservation (Figure 4G).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,BrmiPEP167a → tissue_or_cell,"A. thaliana, B. oleracea, and B. rapa seedlings","We next treated A. thaliana, B. oleracea, and B. rapa seedlings with miPEP156a and miPEP167a from each species and quantified the expression of the corresponding pri-miRNA.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,MtmiPEP171b → associated_mirna,pri-miR171b,"In order to decipher the molecular basis of this property, we used wildtype M. truncatula pri-miR171b that we transiently expressed in Nicotiana benthamiana leaves.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,MtmiPEP171b → original_evidence,In vitro translation of short transcripts from M. truncatula pri-miR171b,"(C) In vitro translation of short transcripts from M. truncatula pri-miR171b, as described in (A).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,MtmiPEP171b → functional_information,miPEP171b was able to up-regulate the expression of pri-miR171b,"While miPEP171b was able to up-regulate the expression of pri-miR171b, the pre-miR171b sequence was insensitive to the peptide (Figure 5A), indicating that the nucleotide sequences involved in miPEP response are located in the 50 arm of the pri-miRNA.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,MtmiPEP171b → tissue_or_cell,Nicotiana benthamiana leaves,"In order to decipher the molecular basis of this property, we used wildtype M. truncatula pri-miR171b that we transiently expressed in Nicotiana benthamiana leaves.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,MtmiPEP171b2 → associated_mirna,pri-miR171b,"For this purpose, we co-expressed the pri-miR171b together with either a control vector, a vector overexpressing miPEP171b or the peptide coded by the second ORF (miPEP171b2).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,MtmiPEP171b2 → original_evidence,both constructs had the same potency to increase the level of pri-miR171b,Quantification of pri-miR171b revealed that both constructs had the same potency to increase the level of pri-miR171b (Figure 6B).,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,MtmiPEP171b2 → functional_information,both constructs had the same potency to increase the level of pri-miR171b,Quantification of pri-miR171b revealed that both constructs had the same potency to increase the level of pri-miR171b (Figure 6B).,CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,MtmiPEP171b2 → tissue_or_cell,N. benthamiana leaves,"(B) Quantification by qRT-PCR of pri-miR171b expression in N. benthamiana leaves after co-infiltration with one of the following constructs: empty vector (control), miPEP171b (red), or miPEP171b2 (orange).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,miPEP858a → associated_mirna,pri-miR858a,"Surprisingly, Sharma et al. (2020) showed that miPEP858a was able to transactivate the pri-miR858a ATG-GUS fusion (no miPEP ORF) in A. thaliana, suggesting a distinct mechanism by locating the miPEP858a activating sequences in the promoter region of pri-miR858a.",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,miPEP858a → original_evidence,"miPEP858a was able to activate GUS expression of the ORF-GUS fusion, but was unable to activate GUS expression of the ATG-GUS fusion","Interestingly, we observed that miPEP858a was able to activate GUS expression of the ORF-GUS fusion, but was unable to activate GUS expression of the ATG-GUS fusion, as observed with the miR171b/miPEP171b (Figure S3).",CONFIRMA
+P20_Lauressergues2022_Arabidopsis,ORF do texto,miPEP858a → tissue_or_cell,N. benthamiana leaves,"We infiltrated N. benthamiana leaves with ATG-GUS and ORF-GUS fusions for miPEP858a (Sharma et al., 2020), and treated plants with synthetic miPEP858a.",CONFIRMA
+P23_Ormancey2024_imunidade,campo do artigo,paper_title,Immune-enhancing miPEPs reduce plant diseases and offer new solutions in agriculture,Immune-enhancing miPEPs reduce plant diseases and offer new solutions in agriculture,CONFIRMA
+P23_Ormancey2024_imunidade,campo do artigo,species,Arabidopsis thaliana,"We treated Arabidopsis thaliana seedlings expressing PR1 promoter fused to the b-glucuronidase (GUS) with each of the 89 miPEPs (Lauressergues et al., 2022), in the absence of any elicitor or pathogen, and quantified GUS activity.",CONFIRMA
+P23_Ormancey2024_imunidade,campo do artigo,original_evidence,quantified GUS activity,"We treated Arabidopsis thaliana seedlings expressing PR1 promoter fused to the b-glucuronidase (GUS) with each of the 89 miPEPs (Lauressergues et al., 2022), in the absence of any elicitor or pathogen, and quantified GUS activity.",CONFIRMA
+P23_Ormancey2024_imunidade,campo do artigo,tissue_or_cell,Arabidopsis thaliana seedlings,"We treated Arabidopsis thaliana seedlings expressing PR1 promoter fused to the b-glucuronidase (GUS) with each of the 89 miPEPs (Lauressergues et al., 2022), in the absence of any elicitor or pathogen, and quantified GUS activity.",CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,miPEP169c → original_evidence,PR1-GUS activity,(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).,CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,miPEP169c → functional_information,"miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression","Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a).",CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,miPEP169c → tissue_or_cell,Arabidopsis thaliana seedlings,(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).,CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,miPEP169h → original_evidence,PR1-GUS activity,(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).,CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,miPEP169h → functional_information,"miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression","Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a).",CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,miPEP169h → tissue_or_cell,Arabidopsis thaliana seedlings,(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).,CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,miPEP396b → original_evidence,PR1-GUS activity,(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).,CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,miPEP396b → functional_information,"miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression","Out of the 89 miPEPs tested, 17 miPEPs were able to significantly decrease PR1 expression, and three, miPEP169c, miPEP169h and miPEP396b, were able to increase PR1 expression (Figure 1a; Figure S1a).",CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,miPEP396b → tissue_or_cell,Arabidopsis thaliana seedlings,(a) PR1-GUS activity of Arabidopsis thaliana seedlings treated with the indicated miPEP compared with seedlings treated with a control (Figure S1a).,CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,SlmiPEP169d → original_evidence,We performed infection assays on tomato plants,"We performed infection assays on tomato plants, treated independently with the active miPEP.",CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,SlmiPEP169d → functional_information,SlmiPEP169d was able to improve tomato crop yields by 35%,"Interestingly, SlmiPEP169d was able to improve tomato crop yields by 35% (Figures 1h,i), confirming the relevance of our approach to identify miPEPs active in crop protection through appropriate molecular screening.",CONFIRMA
+P23_Ormancey2024_imunidade,ORF do texto,SlmiPEP169d → tissue_or_cell,tomato plants,"We performed infection assays on tomato plants, treated independently with the active miPEP.",CONFIRMA
+P24_Erokhina2025_musgo,campo do artigo,paper_title,Cabbage Peptide miPEP156a Enhances the Level of Accumulation of Its mRNA in Transgenic Moss Physcomitrium patens,Cabbage Peptide miPEP156a Enhances the Level of Accumulation of Its mRNA in Transgenic Moss Physcomitrium patens,CONFIRMA
+P24_Erokhina2025_musgo,campo do artigo,original_evidence,Quantitative PCR,Quantitative PCR (Fig. 3) revealed that treatment of the moss culture with chemically synthesized exogenous peptide miPEP156a in the nutrient solution enhanced the accumulation level of its own mRNA in the transgenic moss culture.,CONFIRMA
+P24_Erokhina2025_musgo,campo do artigo,tissue_or_cell,protonemata of two transgenic moss lines,"In this work, we obtained transgenic Physcomitrium patens moss plants containing Brassica oleracea miPEP156a ORF in the genome under the control of a strong 35S cauliflower mosaic virus promoter and analyzed the effect of the exogenous peptide on the transcription of this ORF in the protonemata of two transgenic moss lines.",CONFIRMA
+P24_Erokhina2025_musgo,ORF do texto,miPEP156a → associated_mirna,pri-miR156a,"Previously, we employed the bioinformatic approach to perform a comparative analysis of ORF sequences within pri-miRNA genes in plant genomes and identified a novel group of miPEPs (miPEP156a peptides) encoded by pri-miR156a across several dozen species belonging to the Brassicaceae family [9].",CONFIRMA
+P24_Erokhina2025_musgo,ORF do texto,miPEP156a → original_evidence,Quantitative PCR,Quantitative PCR (Fig. 3) revealed that treatment of the moss culture with chemically synthesized exogenous peptide miPEP156a in the nutrient solution enhanced the accumulation level of its own mRNA in the transgenic moss culture.,CONFIRMA
+P24_Erokhina2025_musgo,ORF do texto,miPEP156a → functional_information,enhanced the accumulation level of its own mRNA in the transgenic moss culture,Quantitative PCR (Fig. 3) revealed that treatment of the moss culture with chemically synthesized exogenous peptide miPEP156a in the nutrient solution enhanced the accumulation level of its own mRNA in the transgenic moss culture.,CONFIRMA
+P24_Erokhina2025_musgo,ORF do texto,miPEP156a → tissue_or_cell,protonemata of two transgenic moss lines,"In this work, we obtained transgenic Physcomitrium patens moss plants containing Brassica oleracea miPEP156a ORF in the genome under the control of a strong 35S cauliflower mosaic virus promoter and analyzed the effect of the exogenous peptide on the transcription of this ORF in the protonemata of two transgenic moss lines.",CONFIRMA
+P25_Gautam2025_Arabidopsis,campo do artigo,paper_title,"miR858a-encoded peptide, miPEP858a, interacts with miR858a promoter and requires C-terminus for the associated functions","miR858a-encoded peptide, miPEP858a, interacts with miR858a promoter and requires C-terminus for the associated functions",CONFIRMA
+P25_Gautam2025_Arabidopsis,campo do artigo,original_evidence,a western blot analysis was performed using both N-terminal- and C-terminal-specific antibodies,"To confirm the presence of the truncated miPEP858a protein in planta, a western blot analysis was performed using both N-terminal- and C-terminal-specific antibodies (Supplementary Fig. S2).",CONFIRMA
+P25_Gautam2025_Arabidopsis,campo do artigo,tissue_or_cell,five-day-old seedlings of WT and miPEP858aCR,"Western blot analysis of N-terminal antibody and C-terminal antibody of miPEP858a peptide in five-day-old seedlings of WT and miPEP858aCR, red star showing the band size.",CONFIRMA
+P25_Gautam2025_Arabidopsis,ORF do texto,miPEP858a → associated_mirna,pri-miR858a,"In this study, we elucidated that the pri-miR858a-derived peptide, miPEP858a, directly interacts with the promoter of the MIR858 gene in Arabidopsis (Arabidopsis thaliana).",CONFIRMA
+P25_Gautam2025_Arabidopsis,ORF do texto,miPEP858a → original_evidence,a western blot analysis was performed using both N-terminal- and C-terminal-specific antibodies,"To confirm the presence of the truncated miPEP858a protein in planta, a western blot analysis was performed using both N-terminal- and C-terminal-specific antibodies (Supplementary Fig. S2).",CONFIRMA
+P26_Fan2025_videira,campo do artigo,paper_title,The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine,The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine,CONFIRMA
+P26_Fan2025_videira,campo do artigo,original_evidence,fusing a mutated GFP (GFPmut; where the start codon ATGGTG is mutated to ATTGTT) to the C-terminal of ORF1 (no termination codon),We also generated a construct by fusing a mutated GFP (GFPmut; where the start codon ATGGTG is mutated to ATTGTT) to the C-terminal of ORF1 (no termination codon) (Fig. 1B).,INCERTO
+P26_Fan2025_videira,campo do artigo,tissue_or_cell,grapevine plantlets,"To investigate the heat stress response profile of miRNAs, we performed small RNA transcriptome sequencing on grapevine plantlets and found that vvi-miR398 expression was significantly induced (Zhang et al. 2023).",INCERTO
+P26_Fan2025_videira,ORF do texto,miPEP398b → associated_mirna,pri-miR398b,C) miPEP398b sequence is encoded by pri-miR398b.,CONFIRMA
+P26_Fan2025_videira,ORF do texto,miPEP398b → original_evidence,LC-MS/MS analysis,"By LC-MS/MS analysis, we identified the miPEP398b fragment (Supplementary Fig. S2B).",CONFIRMA
+P26_Fan2025_videira,ORF do texto,miPEP398b → functional_information,regulates heat tolerance in grapevine,The microRNA-encoded peptide miPEP398b regulates heat tolerance in grapevine,CONFIRMA
+P26_Fan2025_videira,ORF do texto,miPEP398b → tissue_or_cell,grapevine plantlets,D) The expression of pre-miR398b in grapevine plantlets treated with water (Mock) and different concentrations of synthetic miPEP398b.,CONFIRMA
 P6_Lauressergues2015_Medicago,campo do artigo,paper_title,Primary transcripts of microRNAs encode regulatory peptides,Primary transcripts of microRNAs encode regulatory peptides,CONFIRMA
 P6_Lauressergues2015_Medicago,campo do artigo,species,Medicago truncatula,"The primiR171b of Medicago truncatula and the pri-miR165a of Arabidopsis thaliana produce peptides, which we term miPEP171b and miPEP165a, respectively",CONFIRMA
 P6_Lauressergues2015_Medicago,campo do artigo,original_evidence,we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF,"Finally, we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated (Fig. 1d and Extended Data Fig. 2d–f), demonstrating that ORF1 is translated in the plant.",CONFIRMA

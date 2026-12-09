@@ -1,0 +1,94 @@
+{
+  "artigo": "P16_Ormancey2020_Arabidopsis",
+  "meta": {
+    "artigo": "P16_Ormancey2020_Arabidopsis",
+    "species": "Arabidopsis thaliana",
+    "DOI": "10.3390/ijms21072266"
+  },
+  "paper": {
+    "paper": {
+      "DOI": "10.3390/ijms21072266",
+      "paper_title": "Internalization of miPEP165a into Arabidopsis Roots Depends on both Passive Diffusion and Endocytosis-Associated Processes",
+      "paper_citation": null,
+      "species": null,
+      "original_genome_version": null,
+      "original_evidence": "we followed the internalization of fluorescent-labelled miPEP165a into roots and compared its uptake into endocytosis-altered mutants to that observed in wild-type plants treated or not with endocytosis inhibitors",
+      "evidence_methods": [],
+      "tissue_or_cell": "Arabidopsis roots",
+      "data_source": null,
+      "is_mipep_study": null,
+      "notes": null,
+      "evidence": [
+        {
+          "field": "paper_title",
+          "quote": "Internalization of miPEP165a into Arabidopsis Roots Depends on both Passive Diffusion and Endocytosis-Associated Processes",
+          "page": null
+        },
+        {
+          "field": "original_evidence",
+          "quote": "Here, after analyzing the effect of Arabidopsis thaliana miPEP165a on root and aerial part development, we followed the internalization of fluorescent-labelled miPEP165a into roots and compared its uptake into endocytosis-altered mutants to that observed in wild-type plants treated or not with endocytosis inhibitors.",
+          "page": null
+        },
+        {
+          "field": "tissue_or_cell",
+          "quote": "4.4. Peptide Uptake in Arabidopsis Roots",
+          "page": null
+        }
+      ]
+    },
+    "text_orfs": [
+      {
+        "original_orf_id": null,
+        "original_orf_name": "miPEP165a",
+        "original_orf_type": null,
+        "associated_mirna": "pri-miR165a",
+        "gene_id": null,
+        "transcript_id": null,
+        "Chr": null,
+        "Start": null,
+        "End": null,
+        "Strand": null,
+        "aa_orf_sequence": null,
+        "nt_orf_sequence": null,
+        "aa_orf_length": null,
+        "start_codon": null,
+        "original_evidence": "we followed the internalization of fluorescent-labelled miPEP165a into roots",
+        "tissue_or_cell": "Arabidopsis roots",
+        "functional_information": "miPEP165a promotes primary root growth by increasing cell division in the root apical meristem",
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "Similarly, water and scrambled miPEP165a had no effect on the expression of pri-miR165a compared to miPEP165a (Figure S1A).",
+            "page": null
+          },
+          {
+            "field": "original_evidence",
+            "quote": "Here, after analyzing the effect of Arabidopsis thaliana miPEP165a on root and aerial part development, we followed the internalization of fluorescent-labelled miPEP165a into roots and compared its uptake into endocytosis-altered mutants to that observed in wild-type plants treated or not with endocytosis inhibitors.",
+            "page": null
+          },
+          {
+            "field": "functional_information",
+            "quote": "since we showed that miPEP165a promotes primary root growth by increasing cell division in the root apical meristem (Figure 1).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "4.4. Peptide Uptake in Arabidopsis Roots",
+            "page": null
+          }
+        ]
+      }
+    ]
+  },
+  "mapeamentos": {},
+  "avisos_extracao": [
+    "Nomes de miPEP citados no texto e fora da lista (confira se são deste trabalho): miPEP165, miPEP172c"
+  ],
+  "flags_artigo": [
+    {
+      "gravidade": "aviso",
+      "codigo": "sem_versao_genoma",
+      "mensagem": "Versão do genoma não encontrada; coordenadas ficam ambíguas"
+    }
+  ]
+}

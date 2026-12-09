@@ -2,7 +2,7 @@
 
 **Referência:** Gautam H et al. (2025). miPEP858a, região C-terminal. Plant Physiology 198(1):kiaf152.
 
-**DOI:** provavelmente 10.1093/plphys/kiaf152 (a confirmar)
+**DOI:** https://doi.org/10.1093/plphys/kiaf152 (confirmado no PDF)
 
 **PDF:** a enviar pelo pesquisador (salvar como `paper.pdf`).
 

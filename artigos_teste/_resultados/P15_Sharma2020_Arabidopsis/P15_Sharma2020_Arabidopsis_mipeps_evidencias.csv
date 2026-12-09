@@ -1,0 +1,69 @@
+﻿artigo,mipep,campo,rotulo,pergunta,valor,trecho,pagina,resposta_no_pdf,veredito_conferente
+P15_Sharma2020_Arabidopsis,miPEP858a,especie,Espécie,Em qual espécie (nome científico) o miPEP858a foi identificado ou estudado?,Arabidopsis thaliana,"We report that the pri-miR858a
+of Arabidopsis thaliana encodes a small peptide, miPEP858a, which regulates the expression of pri-miR858a and associated
+target genes.",1,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,pri_mirna,pri-miRNA,Qual pri-miRNA (transcrito primário do miRNA) contém a ORF que codifica o miPEP858a?,pri-miR858a,"We report that the pri-miR858a
+of Arabidopsis thaliana encodes a small peptide, miPEP858a, which regulates the expression of pri-miR858a and associated
+target genes.",1,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,mirna_maduro,miRNA maduro,Qual miRNA maduro corresponde ao pri-miRNA do miPEP858a?,miR858a,"These results suggest that exogenous miPEP858a
+modulates pri-miR858a expression, leading to the enhanced
+accumulation of mature miR858a.",4,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,gene_mir,Gene MIR / locus,"Qual é o identificador do gene MIR ou do locus que codifica o miPEP858a (ex.: AT1G01183, MtrunA17Chr4g...)?",NA,NA,NA,não informado,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,posicao_orf,Posição da ORF no pri-miRNA,"Onde fica a ORF do miPEP858a dentro do pri-miRNA (ex.: a montante do pré-miRNA, na região 5')?","a 1,000-base-pair
+(bp) region upstream from the pre-miR858a","To identify the miPEP encoded
+by pri-miR858a, we screened putative ORFs in a 1,000-base-pair
+(bp) region upstream from the pre-miR858a in A. thaliana (Col-0)",2,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,sequencia_aa,Sequência de aminoácidos,Qual é a sequência de aminoácidos do miPEP858a? Copie só as letras.,MGGIESLLFTIVRDIGRYGTVCVVYNIKCVYTTRTKASTRTSHP,miPEP858a: MGGIESLLFTIVRDIGRYGTVCVVYNIKCVYTTRTKASTRTSHP,11,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,tamanho_aa,Tamanho (aa),Quantos aminoácidos tem o miPEP858a?,"44 amino
+acid residues","Together, these results indicate that
+pri-miR858a encodes a small peptide (miPEP858a) of 44 amino
+acid residues.",4,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,sequencia_nt,Sequência de nucleotídeos da ORF,Qual é a sequência de nucleotídeos da ORF do miPEP858a?,NA,NA,NA,não informado,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,codon_inicio,Códon de início,Qual é o códon de início da ORF do miPEP858a (ex.: ATG)?,ATG1,"A
+GUS histochemical assay of the various transgenic lines showed
+that GUS protein was detected only when GUS was fused to
+ATG1.",4,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,evidencia_traducao,Evidência de tradução,"Como o artigo comprovou que a ORF do miPEP858a é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?","Histochemical
+GUS staining demonstrated that ORF1 is translated in planta and
+encodes miPEP858","Histochemical
+GUS staining demonstrated that ORF1 is translated in planta and
+encodes miPEP858 (Fig. 1b–e).",4,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,peptideo_sintetico,Tratamento com peptídeo sintético,"Como o peptídeo sintético miPEP858a foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",diluted in the agar medium or in water,"The seedlings were treated with
+concentrations from 0.1 to 0.25 μM peptide diluted in the agar medium or in water.",11,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,concentracao,Concentração usada,Qual concentração do peptídeo miPEP858a foi usada?,0.1 to 0.25 μM,"The seedlings were treated with
+concentrations from 0.1 to 0.25 μM peptide diluted in the agar medium or in water.",11,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,superexpressao,Superexpressão da ORF,A ORF do miPEP858a foi superexpressa? Com qual construção ou promotor?,"transgenic plants overexpressing AtmiPEP858a under the control
+of the CaMV35S promoter","To verify the biological function of miPEP858a, we developed transgenic plants overexpressing AtmiPEP858a under the control
+of the CaMV35S promoter (Fig. 4a).",6,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,efeito_pri_mirna,Efeito no pri-miRNA,Qual efeito o miPEP858a teve no acúmulo do seu pri-miRNA?,increase in the root length and the expression of pri-miR858a,"In our experiments, the seedlings grown on media supplemented with exogenous
+miPEP858a (0.1 to 0.25 μM) showed a concentration-dependent
+increase in the root length and the expression of pri-miR858a",4,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,efeito_mirna_maduro,Efeito no miRNA maduro,Qual efeito o miPEP858a teve no acúmulo do miRNA maduro?,"leading to the enhanced
+accumulation of mature miR858a","These results suggest that exogenous miPEP858a
+modulates pri-miR858a expression, leading to the enhanced
+accumulation of mature miR858a.",4,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,genes_alvo,Genes-alvo afetados,Quais genes-alvo do miRNA foram afetados pelo miPEP858a?,"a substantial decrease in transcript levels of the target and associated
+genes","The
+results indicated enhanced transcript levels of miR858a and a substantial decrease in transcript levels of the target and associated
+genes, in agreement with a positive role of miPEP858a in regulating
+miR858a expression (Fig. 2g,i and Supplementary Fig. 4).",4,sim,DISCORDA
+P15_Sharma2020_Arabidopsis,miPEP858a,fenotipo,Fenótipo,Qual fenótipo foi observado com o miPEP858a (tratamento ou superexpressão)?,increase in the root length,"In our experiments, the seedlings grown on media supplemented with exogenous
+miPEP858a (0.1 to 0.25 μM) showed a concentration-dependent
+increase in the root length and the expression of pri-miR858a",4,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,funcao_biologica,Função biológica,Qual função biológica o artigo atribui ao miPEP858a?,"exerting control over plant development
+and the phenylpropanoid pathway","This study suggests the importance of miPEP858a in exerting control over plant development
+and the phenylpropanoid pathway.",1,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,tecido,Tecido / órgão,"Em qual tecido, órgão ou tipo de célula o miPEP858a foi estudado?",Arabidopsis roots,miPEP858a uptake assays in Arabidopsis roots.,11,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,condicao,Condição experimental,"Em qual condição experimental, estresse ou tratamento o miPEP858a foi testado?",half-strength MS medium supplemented with water (control) or different concentrations of miPEP858a,"a, Representative image of ten-day-old WT seedlings grown on half-strength MS medium
+supplemented with water (control) or different concentrations of miPEP858a.",3,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,localizacao_subcelular,Localização subcelular,Em qual compartimento celular o miPEP858a foi localizado?,localized to vascular bundles,"Interestingly, the GUS activity in PromiR858a:ORF1::GUS lines
+remained localized to vascular bundles, suggesting the localization
+of miPEP858a in specific cells.",6,sim,DISCORDA
+P15_Sharma2020_Arabidopsis,miPEP858a,mecanismo,Mecanismo de ação,Qual mecanismo de ação o artigo propõe para o miPEP858a?,"miPEP858a regulates its own promoter activity
+and increases the transcription of the miR858a gene","These
+results suggest that miPEP858a regulates its own promoter activity
+and increases the transcription of the miR858a gene.",6,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,especificidade,Especificidade,O efeito do miPEP858a é específico do seu próprio pri-miRNA? O que o artigo diz sobre outros miRNAs?,"no significant changes in the expression of these miRNAs in response
+to the supplementation with miPEP858a in the growth media","This analysis revealed no significant changes in the expression of these miRNAs in response
+to the supplementation with miPEP858a in the growth media",4,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,conservacao,Conservação,O miPEP858a ou a sua ORF é conservado em outras espécies? Quais?,NA,NA,NA,não informado,CONFIRMA

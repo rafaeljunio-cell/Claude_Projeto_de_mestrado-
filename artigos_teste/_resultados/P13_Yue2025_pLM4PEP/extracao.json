@@ -9,7 +9,7 @@
       "DOI": "10.7717/peerj-cs.2733",
       "paper_title": "Protein language model-based prediction for plant miRNA encoded peptides",
       "paper_citation": "Yue Y, Fan H, Zhao J, Xia J. 2025. Protein language model-based prediction for plant miRNA encoded peptides. PeerJ Comput. Sci. 11:e2733",
-      "species": null,
+      "species": "Arabidopsis thaliana",
       "original_genome_version": null,
       "original_evidence": null,
       "evidence_methods": [],
@@ -26,6 +26,11 @@
         {
           "field": "paper_citation",
           "quote": "How to cite this article Yue Y, Fan H, Zhao J, Xia J. 2025. Protein language model-based prediction for plant miRNA encoded peptides. PeerJ Comput. Sci. 11:e2733 DOI 10.7717/peerj-cs.2733",
+          "page": null
+        },
+        {
+          "field": "species",
+          "quote": "The training dataset and independent testing dataset 1 are composed of samples from Arabidopsis thaliana plants, independent testing dataset 2 focused on soybean plants, and independent testing dataset 3 includes hybrid varieties, such as Arabidopsis and cabbage.",
           "page": null
         }
       ]
