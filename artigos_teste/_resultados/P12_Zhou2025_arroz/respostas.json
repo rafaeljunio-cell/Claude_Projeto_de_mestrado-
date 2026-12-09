@@ -144,8 +144,9 @@
    "trecho": "Among these analyses of expressed miPEPs, the ORF encoding miPEP162a is positioned at the 3' end of the miR162a gene, with a distance of 1109 bp from the pre-miR162a stem-loop site (Fig. S1 –S5)."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP162a:sequencia_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "MSLLLRTRSVHQMKPFFCGFVDFQRLRPMLVHRQVPRFSVLLGEVKWICRLVAGNIDLNLIHINYMLGAC",
+   "figura": "paper_p4_img002.png",
+   "trecho": "Fig. 2 Phenotypic analysis of the OsmiPEP162a mutants. A Genotype of OsmiPEP162aKO; B predicted coding peptide of OsmiPEP162a-KO-1; C-D plant height of OsmiPEP162aKO and OsmiPEP162a-OE, Bar = 20 cm."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP162a:tamanho_aa": {
    "resposta": "71",
@@ -292,8 +293,8 @@
    "trecho": null
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP156j:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP156j:condicao": {
    "resposta": null,
@@ -388,8 +389,8 @@
    "trecho": null
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP168a:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP168a:condicao": {
    "resposta": null,
@@ -484,8 +485,8 @@
    "trecho": null
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP159a:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP159a:condicao": {
    "resposta": null,
@@ -580,8 +581,8 @@
    "trecho": null
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP160e:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP160e:condicao": {
    "resposta": null,
@@ -676,8 +677,8 @@
    "trecho": null
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP166c:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP166c:condicao": {
    "resposta": null,
@@ -772,8 +773,8 @@
    "trecho": null
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP169j:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP169j:condicao": {
    "resposta": null,
@@ -868,8 +869,8 @@
    "trecho": null
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP319b:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP319b:condicao": {
    "resposta": null,
@@ -964,8 +965,8 @@
    "trecho": null
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP393b:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP393b:condicao": {
    "resposta": null,
@@ -1060,8 +1061,8 @@
    "trecho": null
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP528:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "mipep:P12_Zhou2025_arroz:OsmiPEP528:condicao": {
    "resposta": null,
@@ -1112,8 +1113,8 @@
    "trecho": null
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP156j:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP168a:associated_mirna": {
    "resposta": "pri-miR168a",
@@ -1128,8 +1129,8 @@
    "trecho": null
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP168a:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP159a:associated_mirna": {
    "resposta": "pri-miR159a",
@@ -1144,8 +1145,8 @@
    "trecho": null
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP159a:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP160e:associated_mirna": {
    "resposta": "pri-miR160e",
@@ -1160,8 +1161,8 @@
    "trecho": null
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP160e:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP166c:associated_mirna": {
    "resposta": "pri-miR166c",
@@ -1176,8 +1177,8 @@
    "trecho": null
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP166c:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP169j:associated_mirna": {
    "resposta": "pri-miR169j",
@@ -1192,8 +1193,8 @@
    "trecho": null
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP169j:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP319b:associated_mirna": {
    "resposta": "pri-miR319b",
@@ -1208,8 +1209,8 @@
    "trecho": null
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP319b:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP393b:associated_mirna": {
    "resposta": "primiR393b",
@@ -1224,8 +1225,8 @@
    "trecho": null
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP393b:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP528:associated_mirna": {
    "resposta": "pri-miR528",
@@ -1240,8 +1241,365 @@
    "trecho": null
   },
   "orf:P12_Zhou2025_arroz:OsmiPEP528:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "protoplast",
+   "trecho": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E)."
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 2.xlsx::Sheet1:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 3.xlsx::Sheet1:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 4.xlsx::Sheet1:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 5.xlsx::Sheet1:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 6.xlsx::Sheet1:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 7.xlsx::Sheet1:coluna:ribo_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:original_orf_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:original_orf_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:original_orf_type": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:coord_string": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:Chr": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:Start": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:End": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:Strand": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:aa_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:nt_orf_sequence": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:aa_orf_length": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:transcript_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:gene_id": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:gene_name": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:tissue_or_cell": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:ms_support": {
+   "escolha": "NENHUMA"
+  },
+  "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:ribo_support": {
+   "escolha": "NENHUMA"
   }
  }
 }

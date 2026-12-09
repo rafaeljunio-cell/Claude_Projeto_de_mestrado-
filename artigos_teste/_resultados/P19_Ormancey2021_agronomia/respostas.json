@@ -125,8 +125,9 @@
    "trecho": "Therefore, we selected the first ORF of each identified pri-miRNA as a high confident candidate to produce functional miPEPs and synthesized the 87 miPEPs corresponding to the 87 conserved A. thaliana miRNAs, from miR156a to miR399f."
   },
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:sequencia_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "MRKHLQHTYILSFSLSLSLIPAQLCGRRE",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "(d) Sequence alignment of miPEP164b from A. thaliana (AtmiPEP164b) with miPEP164b from Barbarea vulgaris (BvmiPEP164b)."
   },
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:tamanho_aa": {
    "resposta": null,
@@ -165,8 +166,9 @@
    "trecho": null
   },
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:genes_alvo": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "AtNAC1, AtNAC4, AtNAC5, AtCUC1, AtCUC2",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a."
   },
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:fenotipo": {
    "resposta": "AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively",
@@ -221,8 +223,9 @@
    "trecho": "Therefore, we selected the first ORF of each identified pri-miRNA as a high confident candidate to produce functional miPEPs and synthesized the 87 miPEPs corresponding to the 87 conserved A. thaliana miRNAs, from miR156a to miR399f."
   },
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:sequencia_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "MSATPQV",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "(e) Sequence alignment of miPEP397a from A. thaliana (AtmiPEP397a) with miPEP397a from Brassica oleracea (BomiPEP397a)."
   },
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:tamanho_aa": {
    "resposta": null,
@@ -261,8 +264,9 @@
    "trecho": null
   },
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:genes_alvo": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "AtLAC2, AtLAC4, AtLAC17",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a."
   },
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:fenotipo": {
    "resposta": "AtmiPEP164b and AtmiPEP397a as an inhibitor and an activator of root growth, respectively",
@@ -317,8 +321,9 @@
    "trecho": "We were able to identify only one miRNA homolog of each in the corresponding genome, and we next searched the corresponding miPEPs in these pre-miRNAs and defined miPEPs in B. oleracea and B. vulgaris by the identification of the first ORF (Fig. 1d, e)."
   },
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:sequencia_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "MRKHNWHI",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "(d) Sequence alignment of miPEP164b from A. thaliana (AtmiPEP164b) with miPEP164b from Barbarea vulgaris (BvmiPEP164b)."
   },
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:tamanho_aa": {
    "resposta": null,
@@ -357,8 +362,9 @@
    "trecho": null
   },
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:genes_alvo": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "BvNAC1, BvNAC4, BvNAC5, BvCUC1, BvCUC2",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a."
   },
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:fenotipo": {
    "resposta": "BvmiPEP164b was able to decrease root development",
@@ -413,8 +419,9 @@
    "trecho": "We were able to identify only one miRNA homolog of each in the corresponding genome, and we next searched the corresponding miPEPs in these pre-miRNAs and defined miPEPs in B. oleracea and B. vulgaris by the identification of the first ORF (Fig. 1d, e)."
   },
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:sequencia_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "MSYKLHVVPW",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "(e) Sequence alignment of miPEP397a from A. thaliana (AtmiPEP397a) with miPEP397a from Brassica oleracea (BomiPEP397a)."
   },
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:tamanho_aa": {
    "resposta": null,
@@ -453,8 +460,9 @@
    "trecho": null
   },
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:genes_alvo": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "BoLAC2, BoLAC4, BoLAC17",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a."
   },
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:fenotipo": {
    "resposta": "BomiPEP397a was able to increase cabbage root development",

@@ -71,8 +71,9 @@
    "trecho": "miPEP165a (MRVKLFQLRGMLSGSRIL), miPEP165a fused to fluorescein (miPEP165a-FAM),"
   },
   "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:tamanho_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "18",
+   "figura": "ijms_21_02266_s001_p2_pagina.png",
+   "trecho": "Physiochemical properties of miPEP165a (A) and miPEP165a-FAM (B)."
   },
   "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:sequencia_nt": {
    "resposta": null,

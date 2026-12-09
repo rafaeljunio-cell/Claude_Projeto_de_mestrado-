@@ -123,8 +123,8 @@
    "trecho": "Transcriptional profiling data also indicated that genes in auxin synthesis and transport were induced by miPEP166i application, whereas genes encoding cytokininactivating enzymes were inhibited."
   },
   "mipep:P10_Guo2024_alamo:miPEP166i:especificidade": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "in a sequence-specific manner",
+   "trecho": "No significant differences were found among the samples of three control treatments, indicating that miPEP166i could promote the formation and elongation of 84 K poplar adventitious root in a sequence-specific manner."
   },
   "mipep:P10_Guo2024_alamo:miPEP166i:conservacao": {
    "resposta": null,

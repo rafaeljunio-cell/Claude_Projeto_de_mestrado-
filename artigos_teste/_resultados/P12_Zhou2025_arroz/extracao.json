@@ -104,7 +104,7 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": "significant fluorescence signals were observed",
-        "tissue_or_cell": null,
+        "tissue_or_cell": "protoplast",
         "functional_information": null,
         "evidence": [
           {
@@ -114,6 +114,11 @@
           },
           {
             "field": "original_evidence",
+            "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
             "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
             "page": null
           }
@@ -135,7 +140,7 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": "significant fluorescence signals were observed",
-        "tissue_or_cell": null,
+        "tissue_or_cell": "protoplast",
         "functional_information": null,
         "evidence": [
           {
@@ -145,6 +150,11 @@
           },
           {
             "field": "original_evidence",
+            "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
             "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
             "page": null
           }
@@ -166,7 +176,7 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": "significant fluorescence signals were observed",
-        "tissue_or_cell": null,
+        "tissue_or_cell": "protoplast",
         "functional_information": null,
         "evidence": [
           {
@@ -176,6 +186,11 @@
           },
           {
             "field": "original_evidence",
+            "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
             "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
             "page": null
           }
@@ -197,7 +212,7 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": "significant fluorescence signals were observed",
-        "tissue_or_cell": null,
+        "tissue_or_cell": "protoplast",
         "functional_information": null,
         "evidence": [
           {
@@ -207,6 +222,11 @@
           },
           {
             "field": "original_evidence",
+            "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
             "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
             "page": null
           }
@@ -228,7 +248,7 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": "significant fluorescence signals were observed",
-        "tissue_or_cell": null,
+        "tissue_or_cell": "protoplast",
         "functional_information": null,
         "evidence": [
           {
@@ -238,6 +258,11 @@
           },
           {
             "field": "original_evidence",
+            "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
             "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
             "page": null
           }
@@ -259,7 +284,7 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": "significant fluorescence signals were observed",
-        "tissue_or_cell": null,
+        "tissue_or_cell": "protoplast",
         "functional_information": null,
         "evidence": [
           {
@@ -269,6 +294,11 @@
           },
           {
             "field": "original_evidence",
+            "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
             "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
             "page": null
           }
@@ -290,7 +320,7 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": "significant fluorescence signals were observed",
-        "tissue_or_cell": null,
+        "tissue_or_cell": "protoplast",
         "functional_information": null,
         "evidence": [
           {
@@ -300,6 +330,11 @@
           },
           {
             "field": "original_evidence",
+            "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
             "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
             "page": null
           }
@@ -321,7 +356,7 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": "significant fluorescence signals were observed",
-        "tissue_or_cell": null,
+        "tissue_or_cell": "protoplast",
         "functional_information": null,
         "evidence": [
           {
@@ -331,6 +366,11 @@
           },
           {
             "field": "original_evidence",
+            "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
             "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
             "page": null
           }
@@ -352,7 +392,7 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": "significant fluorescence signals were observed",
-        "tissue_or_cell": null,
+        "tissue_or_cell": "protoplast",
         "functional_information": null,
         "evidence": [
           {
@@ -362,6 +402,11 @@
           },
           {
             "field": "original_evidence",
+            "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
             "quote": "The results of transient protoplast expression showed that significant fluorescence signals were observed in 10 pri-miRNAs, including pri-miR162a, pri-miR156j, pri-miR168a, pri-miR159a, pri-miR160e, pri-miR166c, pri-miR169j, pri-miR319b, primiR393b and pri-miR528, indicating that these pri-miRNAs can express miPEPs (Fig. 1D, E).",
             "page": null
           }

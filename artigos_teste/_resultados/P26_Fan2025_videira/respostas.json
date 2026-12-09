@@ -121,8 +121,9 @@
    "trecho": "To explore whether pri-miR398b can encode miPEP and participate in heat stress response, we predicted potential open reading frames (ORFs) within the 600 bp upstream of pre-miR398b (Fig. 1A, Supplementary Fig. S2A)."
   },
   "mipep:P26_Fan2025_videira:miPEP398b:sequencia_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "MYYLISKTQIMCFYRVRTAFENCDIYAVHLTQLYSIKLPYITPDHHL",
+   "figura": "kiaf144_compressed_p2_pagina.png",
+   "trecho": "C) miPEP398b sequence is encoded by pri-miR398b."
   },
   "mipep:P26_Fan2025_videira:miPEP398b:tamanho_aa": {
    "resposta": null,

@@ -14,10 +14,10 @@ mipep:P6_Lauressergues2015_Medicago:miPEP171b:gene_mir,literal,"Qual é o identi
 mipep:P6_Lauressergues2015_Medicago:miPEP171b:posicao_orf,literal,"Onde fica a ORF do miPEP171b dentro do pri-miRNA (ex.: a montante do pré-miRNA, na região 5')?",the 59 part of the pri-miRNA,"whereas the sequence of the 59 part of the pri-miRNA was more conserved (3.1% of SNPs), suggesting a functional constraint for coding regions. In support of our hypothesis, we identified two putative open reading frames (ORFs) potentially encoding peptides of 20 and 5 residues in this region of the pri-miR171b",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP171b:sequencia_aa,literal,Qual é a sequência de aminoácidos do miPEP171b? Copie só as letras.,MLLHRLSKFCKIERDIVYIS,miPEP171b: MLLHRLS KFCKIERDIVYIS,sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP171b:tamanho_aa,literal,Quantos aminoácidos tem o miPEP171b?,20,we identified two putative open reading frames (ORFs) potentially encoding peptides of 20 and 5 residues in this region of the pri-miR171b,sim,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP171b:sequencia_nt,literal,Qual é a sequência de nucleotídeos da ORF do miPEP171b?,,,vazio,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP171b:sequencia_nt,literal,Qual é a sequência de nucleotídeos da ORF do miPEP171b?,ATGCTTCTTCATAGGCTCTCCAAATTTTGCAAAATTGAAAGAGACATAGTATATATATCTTAG,Extended Data Figure 1 | Characterization of the M. truncatula miPEP171b.,não (descartada),CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP171b:codon_inicio,literal,Qual é o códon de início da ORF do miPEP171b (ex.: ATG)?,ATG,Mutation of the start codon of the miPEP171b ORF from ATG to ATT abolished this enhanced accumulation of miR171b (Fig. 2b).,sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP171b:evidencia_traducao,literal,"Como o artigo comprovou que a ORF do miPEP171b é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?",we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated,"Finally, we fused the promoter region and the first ORF (ORF1) to GUS and observed translation of this small ORF where lateral roots initiated (Fig. 1d and Extended Data Fig. 2d–f), demonstrating that ORF1 is translated in the plant.",sim,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP171b:peptideo_sintetico,literal,"Como o peptídeo sintético miPEP171b foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",diluted in the agar growth medium,"Plants were treated with concentrations from 0.01 to 10 mM peptide diluted in the agar growth medium or in solution in water (for Fig. 4a, b).",sim,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP171b:peptideo_sintetico,literal,"Como o peptídeo sintético miPEP171b foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",diluted in the agar growth medium,"Plants were treated with concentrations from 0.01 to 10 μM peptide diluted in the agar growth medium or in solution in water (for Fig. 4a, b).",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP171b:concentracao,literal,Qual concentração do peptídeo miPEP171b foi usada?,0.1 μM,"0.1 μM
 miPEP171b",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP171b:superexpressao,literal,A ORF do miPEP171b foi superexpressa? Com qual construção ou promotor?,we overexpressed miPEP171b in M. truncatula roots,"To test whether miPEP171b enhances accumulation of miR171b in M. truncatula, we overexpressed miPEP171b in M. truncatula roots.",sim,CONFIRMA
@@ -38,7 +38,7 @@ mipep:P6_Lauressergues2015_Medicago:miPEP165a:mirna_maduro,literal,Qual miRNA ma
 mipep:P6_Lauressergues2015_Medicago:miPEP165a:gene_mir,literal,"Qual é o identificador do gene MIR ou do locus que codifica o miPEP165a (ex.: AT1G01183, MtrunA17Chr4g...)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP165a:posicao_orf,literal,"Onde fica a ORF do miPEP165a dentro do pri-miRNA (ex.: a montante do pré-miRNA, na região 5')?",the 59 part of the pri-miR165a,"a, miPEP165a sequence: the 59 part of the pri-miR165a, as identified in ref. 7.",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP165a:sequencia_aa,literal,Qual é a sequência de aminoácidos do miPEP165a? Copie só as letras.,MRVKLFQLRGMLSGSRIL,miPEP165a: MRVKLFQLRGMLSGSRIL,sim,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP165a:tamanho_aa,literal,Quantos aminoácidos tem o miPEP165a?,,,vazio,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP165a:tamanho_aa,literal,Quantos aminoácidos tem o miPEP165a?,18,Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG),sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP165a:sequencia_nt,literal,Qual é a sequência de nucleotídeos da ORF do miPEP165a?,,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP165a:codon_inicio,literal,Qual é o códon de início da ORF do miPEP165a (ex.: ATG)?,ATG,"The first ATG was active in endodermis cells, whereas the CTG and GTG codons were not active, indicating that the ATG is the functional start codon of this peptide",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP165a:evidencia_traducao,literal,"Como o artigo comprovou que a ORF do miPEP165a é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?",immunoblotting with an antibody recognizing the miPEP165a showed the presence of this peptide in wild-type (Col-0) seedlings,"Indeed, immunoblotting with an antibody recognizing the miPEP165a showed the presence of this peptide in wild-type (Col-0) seedlings, and the amount of the peptide increased when overexpressing the miPEP165a (Fig. 3a).",sim,CONFIRMA
@@ -62,10 +62,10 @@ mipep:P6_Lauressergues2015_Medicago:miPEP160b:pri_mirna,literal,Qual pri-miRNA (
 mipep:P6_Lauressergues2015_Medicago:miPEP160b:mirna_maduro,literal,Qual miRNA maduro corresponde ao pri-miRNA do miPEP160b?,miR160b,"a, Expression of miR160b in response to overexpression of miPEP160b.",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP160b:gene_mir,literal,"Qual é o identificador do gene MIR ou do locus que codifica o miPEP160b (ex.: AT1G01183, MtrunA17Chr4g...)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP160b:posicao_orf,literal,"Onde fica a ORF do miPEP160b dentro do pri-miRNA (ex.: a montante do pré-miRNA, na região 5')?",,,vazio,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP160b:sequencia_aa,literal,Qual é a sequência de aminoácidos do miPEP160b? Copie só as letras.,,,vazio,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP160b:tamanho_aa,literal,Quantos aminoácidos tem o miPEP160b?,,,vazio,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP160b:sequencia_aa,literal,Qual é a sequência de aminoácidos do miPEP160b? Copie só as letras.,MFSPQ,Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG),não (descartada),CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP160b:tamanho_aa,literal,Quantos aminoácidos tem o miPEP160b?,5,Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG),sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP160b:sequencia_nt,literal,Qual é a sequência de nucleotídeos da ORF do miPEP160b?,,,vazio,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP160b:codon_inicio,literal,Qual é o códon de início da ORF do miPEP160b (ex.: ATG)?,,,vazio,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP160b:codon_inicio,literal,Qual é o códon de início da ORF do miPEP160b (ex.: ATG)?,ATG,Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG),sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP160b:evidencia_traducao,literal,"Como o artigo comprovou que a ORF do miPEP160b é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP160b:peptideo_sintetico,literal,"Como o peptídeo sintético miPEP160b foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP160b:concentracao,literal,Qual concentração do peptídeo miPEP160b foi usada?,,,vazio,CONFIRMA
@@ -83,16 +83,16 @@ mipep:P6_Lauressergues2015_Medicago:miPEP160b:especificidade,literal,O efeito do
 mipep:P6_Lauressergues2015_Medicago:miPEP160b:conservacao,literal,O miPEP160b ou a sua ORF é conservado em outras espécies? Quais?,,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:especie,literal,Em qual espécie (nome científico) o miPEP164a foi identificado ou estudado?,A. thaliana,"a–c, miPEPs from A. thaliana.",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:pri_mirna,literal,Qual pri-miRNA (transcrito primário do miRNA) contém a ORF que codifica o miPEP164a?,,,vazio,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP164a:mirna_maduro,literal,Qual miRNA maduro corresponde ao pri-miRNA do miPEP164a?,miR164a,"b, Expression of miR164a in response to treatment with 0.1 mM of miPEP164a.",sim,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP164a:mirna_maduro,literal,Qual miRNA maduro corresponde ao pri-miRNA do miPEP164a?,miR164a,"b, Expression of miR164a in response to treatment with 0.1 μM of miPEP164a.",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:gene_mir,literal,"Qual é o identificador do gene MIR ou do locus que codifica o miPEP164a (ex.: AT1G01183, MtrunA17Chr4g...)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:posicao_orf,literal,"Onde fica a ORF do miPEP164a dentro do pri-miRNA (ex.: a montante do pré-miRNA, na região 5')?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:sequencia_aa,literal,Qual é a sequência de aminoácidos do miPEP164a? Copie só as letras.,MPSWHGMVLLPYVKHTHASTHTHTHNIYGCACELVFH,miPEP164a: MPSWHGMVLLPYVKHTHASTHTHTHNIYGCACE LVFH,sim,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP164a:tamanho_aa,literal,Quantos aminoácidos tem o miPEP164a?,,,vazio,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP164a:tamanho_aa,literal,Quantos aminoácidos tem o miPEP164a?,37,Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG),sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:sequencia_nt,literal,Qual é a sequência de nucleotídeos da ORF do miPEP164a?,,,vazio,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP164a:codon_inicio,literal,Qual é o códon de início da ORF do miPEP164a (ex.: ATG)?,,,vazio,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP164a:codon_inicio,literal,Qual é o códon de início da ORF do miPEP164a (ex.: ATG)?,ATG,Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG),sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:evidencia_traducao,literal,"Como o artigo comprovou que a ORF do miPEP164a é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:peptideo_sintetico,literal,"Como o peptídeo sintético miPEP164a foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",dissolved at 10 mM in water,"Peptides were synthesized by Smartox (http://www.smartoxbiotech.com) and dissolved at 10 mM in water (miPEP164a, miPEP65a)",sim,INCERTO
-mipep:P6_Lauressergues2015_Medicago:miPEP164a:concentracao,literal,Qual concentração do peptídeo miPEP164a foi usada?,,,vazio,DISCORDA
+mipep:P6_Lauressergues2015_Medicago:miPEP164a:concentracao,literal,Qual concentração do peptídeo miPEP164a foi usada?,0.1 μM,"b, Expression of miR164a in response to treatment with 0.1 μM of miPEP164a.",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:superexpressao,literal,A ORF do miPEP164a foi superexpressa? Com qual construção ou promotor?,,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:efeito_pri_mirna,literal,Qual efeito o miPEP164a teve no acúmulo do seu pri-miRNA?,,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP164a:efeito_mirna_maduro,literal,Qual efeito o miPEP164a teve no acúmulo do miRNA maduro?,increased accumulation of the corresponding miRNA,"In each case, application of the synthetic peptide or overexpression of the miPEP increased accumulation of the corresponding miRNA (Extended Data Fig. 7).",sim,CONFIRMA
@@ -110,10 +110,10 @@ mipep:P6_Lauressergues2015_Medicago:miPEP319a:pri_mirna,literal,Qual pri-miRNA (
 mipep:P6_Lauressergues2015_Medicago:miPEP319a:mirna_maduro,literal,Qual miRNA maduro corresponde ao pri-miRNA do miPEP319a?,miR319a,"c, Expression of miR319a in response to overexpression of miPEP319a.",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP319a:gene_mir,literal,"Qual é o identificador do gene MIR ou do locus que codifica o miPEP319a (ex.: AT1G01183, MtrunA17Chr4g...)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP319a:posicao_orf,literal,"Onde fica a ORF do miPEP319a dentro do pri-miRNA (ex.: a montante do pré-miRNA, na região 5')?",,,vazio,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP319a:sequencia_aa,literal,Qual é a sequência de aminoácidos do miPEP319a? Copie só as letras.,,,vazio,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP319a:tamanho_aa,literal,Quantos aminoácidos tem o miPEP319a?,,,vazio,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP319a:sequencia_aa,literal,Qual é a sequência de aminoácidos do miPEP319a? Copie só as letras.,MNIHTYHHLLFPSLVFHQSSDVPNALSLHIHTYEYIIVVIDPFRITLAFR,Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG),não (descartada),CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP319a:tamanho_aa,literal,Quantos aminoácidos tem o miPEP319a?,50,Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG),sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP319a:sequencia_nt,literal,Qual é a sequência de nucleotídeos da ORF do miPEP319a?,,,vazio,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP319a:codon_inicio,literal,Qual é o códon de início da ORF do miPEP319a (ex.: ATG)?,,,vazio,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP319a:codon_inicio,literal,Qual é o códon de início da ORF do miPEP319a (ex.: ATG)?,ATG,Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG),sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP319a:evidencia_traducao,literal,"Como o artigo comprovou que a ORF do miPEP319a é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP319a:peptideo_sintetico,literal,"Como o peptídeo sintético miPEP319a foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP319a:concentracao,literal,Qual concentração do peptídeo miPEP319a foi usada?,,,vazio,CONFIRMA
@@ -131,7 +131,7 @@ mipep:P6_Lauressergues2015_Medicago:miPEP319a:especificidade,literal,O efeito do
 mipep:P6_Lauressergues2015_Medicago:miPEP319a:conservacao,literal,O miPEP319a ou a sua ORF é conservado em outras espécies? Quais?,,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:especie,literal,Em qual espécie (nome científico) o miPEP169d foi identificado ou estudado?,M. truncatula,"d–e, miPEPs from M. truncatula.",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:pri_mirna,literal,Qual pri-miRNA (transcrito primário do miRNA) contém a ORF que codifica o miPEP169d?,,,vazio,CONFIRMA
-mipep:P6_Lauressergues2015_Medicago:miPEP169d:mirna_maduro,literal,Qual miRNA maduro corresponde ao pri-miRNA do miPEP169d?,miR169d,"d, Expression of miR169d in response to treatment with 0.1 mM of miPEP169d.",sim,CONFIRMA
+mipep:P6_Lauressergues2015_Medicago:miPEP169d:mirna_maduro,literal,Qual miRNA maduro corresponde ao pri-miRNA do miPEP169d?,miR169d,"d, Expression of miR169d in response to treatment with 0.1 μM of miPEP169d.",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:gene_mir,literal,"Qual é o identificador do gene MIR ou do locus que codifica o miPEP169d (ex.: AT1G01183, MtrunA17Chr4g...)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:posicao_orf,literal,"Onde fica a ORF do miPEP169d dentro do pri-miRNA (ex.: a montante do pré-miRNA, na região 5')?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:sequencia_aa,literal,Qual é a sequência de aminoácidos do miPEP169d? Copie só as letras.,MVKESFMERLKVR,miPEP169d: MVKESFMERLKVR,sim,CONFIRMA
@@ -140,7 +140,7 @@ mipep:P6_Lauressergues2015_Medicago:miPEP169d:sequencia_nt,literal,Qual é a seq
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:codon_inicio,literal,Qual é o códon de início da ORF do miPEP169d (ex.: ATG)?,,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:evidencia_traducao,literal,"Como o artigo comprovou que a ORF do miPEP169d é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?",,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:peptideo_sintetico,literal,"Como o peptídeo sintético miPEP169d foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",in 10% acetic acid (v/v),"dissolved at 10 mM in water (miPEP164a, miPEP65a), in 10% acetic acid (v/v) (miPEP169d)",sim,INCERTO
-mipep:P6_Lauressergues2015_Medicago:miPEP169d:concentracao,literal,Qual concentração do peptídeo miPEP169d foi usada?,,,vazio,DISCORDA
+mipep:P6_Lauressergues2015_Medicago:miPEP169d:concentracao,literal,Qual concentração do peptídeo miPEP169d foi usada?,0.1 μM,"d, Expression of miR169d in response to treatment with 0.1 μM of miPEP169d.",sim,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:superexpressao,literal,A ORF do miPEP169d foi superexpressa? Com qual construção ou promotor?,,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:efeito_pri_mirna,literal,Qual efeito o miPEP169d teve no acúmulo do seu pri-miRNA?,,,vazio,CONFIRMA
 mipep:P6_Lauressergues2015_Medicago:miPEP169d:efeito_mirna_maduro,literal,Qual efeito o miPEP169d teve no acúmulo do miRNA maduro?,increased accumulation of the corresponding miRNA,"In each case, application of the synthetic peptide or overexpression of the miPEP increased accumulation of the corresponding miRNA (Extended Data Fig. 7).",sim,CONFIRMA
@@ -189,7 +189,7 @@ orf:P6_Lauressergues2015_Medicago:miPEP160b:associated_mirna,,,miR160b,"a, Expre
 orf:P6_Lauressergues2015_Medicago:miPEP160b:original_evidence,,,,,vazio,DISCORDA
 orf:P6_Lauressergues2015_Medicago:miPEP160b:functional_information,,,,,vazio,DISCORDA
 orf:P6_Lauressergues2015_Medicago:miPEP160b:tissue_or_cell,,,,,vazio,INCERTO
-orf:P6_Lauressergues2015_Medicago:miPEP164a:associated_mirna,,,miR164a,"b, Expression of miR164a in response to treatment with 0.1 mM of miPEP164a.",sim,CONFIRMA
+orf:P6_Lauressergues2015_Medicago:miPEP164a:associated_mirna,,,miR164a,"b, Expression of miR164a in response to treatment with 0.1 μM of miPEP164a.",sim,CONFIRMA
 orf:P6_Lauressergues2015_Medicago:miPEP164a:original_evidence,,,,,vazio,DISCORDA
 orf:P6_Lauressergues2015_Medicago:miPEP164a:functional_information,,,,,vazio,DISCORDA
 orf:P6_Lauressergues2015_Medicago:miPEP164a:tissue_or_cell,,,,,vazio,INCERTO
@@ -197,7 +197,7 @@ orf:P6_Lauressergues2015_Medicago:miPEP319a:associated_mirna,,,miR319a,"c, Expre
 orf:P6_Lauressergues2015_Medicago:miPEP319a:original_evidence,,,,,vazio,DISCORDA
 orf:P6_Lauressergues2015_Medicago:miPEP319a:functional_information,,,,,vazio,DISCORDA
 orf:P6_Lauressergues2015_Medicago:miPEP319a:tissue_or_cell,,,,,vazio,INCERTO
-orf:P6_Lauressergues2015_Medicago:miPEP169d:associated_mirna,,,miR169d,"d, Expression of miR169d in response to treatment with 0.1 mM of miPEP169d.",sim,CONFIRMA
+orf:P6_Lauressergues2015_Medicago:miPEP169d:associated_mirna,,,miR169d,"d, Expression of miR169d in response to treatment with 0.1 μM of miPEP169d.",sim,CONFIRMA
 orf:P6_Lauressergues2015_Medicago:miPEP169d:original_evidence,,,,,vazio,DISCORDA
 orf:P6_Lauressergues2015_Medicago:miPEP169d:functional_information,,,,,vazio,DISCORDA
 orf:P6_Lauressergues2015_Medicago:miPEP169d:tissue_or_cell,,,,,vazio,INCERTO

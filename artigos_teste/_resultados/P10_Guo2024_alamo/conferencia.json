@@ -1,4 +1,5 @@
-{"vereditos": {
+{
+ "vereditos": {
   "campo:P10_Guo2024_alamo:paper_title": "CONFIRMA",
   "campo:P10_Guo2024_alamo:paper_citation": "CONFIRMA",
   "campo:P10_Guo2024_alamo:species": "CONFIRMA",
@@ -29,10 +30,12 @@
   "mipep:P10_Guo2024_alamo:miPEP166i:condicao": "INCERTO",
   "mipep:P10_Guo2024_alamo:miPEP166i:localizacao_subcelular": "CONFIRMA",
   "mipep:P10_Guo2024_alamo:miPEP166i:mecanismo": "CONFIRMA",
-  "mipep:P10_Guo2024_alamo:miPEP166i:especificidade": "INCERTO",
+  "mipep:P10_Guo2024_alamo:miPEP166i:especificidade": "CONFIRMA",
   "mipep:P10_Guo2024_alamo:miPEP166i:conservacao": "CONFIRMA",
   "orf:P10_Guo2024_alamo:miPEP166i:associated_mirna": "CONFIRMA",
   "orf:P10_Guo2024_alamo:miPEP166i:original_evidence": "CONFIRMA",
   "orf:P10_Guo2024_alamo:miPEP166i:functional_information": "CONFIRMA",
   "orf:P10_Guo2024_alamo:miPEP166i:tissue_or_cell": "CONFIRMA"
-}}
+ },
+ "transcricoes": {}
+}

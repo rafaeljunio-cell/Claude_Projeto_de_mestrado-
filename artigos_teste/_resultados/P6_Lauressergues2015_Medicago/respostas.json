@@ -75,8 +75,9 @@
    "trecho": "we identified two putative open reading frames (ORFs) potentially encoding peptides of 20 and 5 residues in this region of the pri-miR171b"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:sequencia_nt": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "ATGCTTCTTCATAGGCTCTCCAAATTTTGCAAAATTGAAAGAGACATAGTATATATATCTTAG",
+   "figura": "paper_p6_img013.png",
+   "trecho": "Extended Data Figure 1 | Characterization of the M. truncatula miPEP171b."
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:codon_inicio": {
    "resposta": "ATG",
@@ -88,7 +89,7 @@
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:peptideo_sintetico": {
    "resposta": "diluted in the agar growth medium",
-   "trecho": "Plants were treated with concentrations from 0.01 to 10 mM peptide diluted in the agar growth medium or in solution in water (for Fig. 4a, b)."
+   "trecho": "Plants were treated with concentrations from 0.01 to 10 μM peptide diluted in the agar growth medium or in solution in water (for Fig. 4a, b)."
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:concentracao": {
    "resposta": "0.1 μM",
@@ -167,8 +168,9 @@
    "trecho": "miPEP165a: MRVKLFQLRGMLSGSRIL"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP165a:tamanho_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "18",
+   "figura": "paper_p14_img021.png",
+   "trecho": "Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP165a:sequencia_nt": {
    "resposta": null,
@@ -259,20 +261,22 @@
    "trecho": null
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:sequencia_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "MFSPQ",
+   "figura": "paper_p14_img021.png",
+   "trecho": "Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:tamanho_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "5",
+   "figura": "paper_p14_img021.png",
+   "trecho": "Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:sequencia_nt": {
    "resposta": null,
    "trecho": null
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:codon_inicio": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "ATG",
+   "trecho": "Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:evidencia_traducao": {
    "resposta": null,
@@ -344,7 +348,7 @@
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:mirna_maduro": {
    "resposta": "miR164a",
-   "trecho": "b, Expression of miR164a in response to treatment with 0.1 mM of miPEP164a."
+   "trecho": "b, Expression of miR164a in response to treatment with 0.1 μM of miPEP164a."
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:gene_mir": {
    "resposta": null,
@@ -359,16 +363,17 @@
    "trecho": "miPEP164a: MPSWHGMVLLPYVKHTHASTHTHTHNIYGCACE LVFH"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:tamanho_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "37",
+   "figura": "paper_p14_img021.png",
+   "trecho": "Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:sequencia_nt": {
    "resposta": null,
    "trecho": null
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:codon_inicio": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "ATG",
+   "trecho": "Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:evidencia_traducao": {
    "resposta": null,
@@ -379,8 +384,8 @@
    "trecho": "Peptides were synthesized by Smartox (http://www.smartoxbiotech.com) and dissolved at 10 mM in water (miPEP164a, miPEP65a)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:concentracao": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "0.1 μM",
+   "trecho": "b, Expression of miR164a in response to treatment with 0.1 μM of miPEP164a."
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:superexpressao": {
    "resposta": null,
@@ -451,20 +456,22 @@
    "trecho": null
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:sequencia_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "MNIHTYHHLLFPSLVFHQSSDVPNALSLHIHTYEYIIVVIDPFRITLAFR",
+   "figura": "paper_p14_img021.png",
+   "trecho": "Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:tamanho_aa": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "50",
+   "figura": "paper_p14_img021.png",
+   "trecho": "Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:sequencia_nt": {
    "resposta": null,
    "trecho": null
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:codon_inicio": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "ATG",
+   "trecho": "Extended Data Table 2 | List of putative miPEPs identified in A. thaliana (in which the putative start codon is ATG)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:evidencia_traducao": {
    "resposta": null,
@@ -536,7 +543,7 @@
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:mirna_maduro": {
    "resposta": "miR169d",
-   "trecho": "d, Expression of miR169d in response to treatment with 0.1 mM of miPEP169d."
+   "trecho": "d, Expression of miR169d in response to treatment with 0.1 μM of miPEP169d."
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:gene_mir": {
    "resposta": null,
@@ -571,8 +578,8 @@
    "trecho": "dissolved at 10 mM in water (miPEP164a, miPEP65a), in 10% acetic acid (v/v) (miPEP169d)"
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:concentracao": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "0.1 μM",
+   "trecho": "d, Expression of miR169d in response to treatment with 0.1 μM of miPEP169d."
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:superexpressao": {
    "resposta": null,
@@ -768,7 +775,7 @@
   },
   "orf:P6_Lauressergues2015_Medicago:miPEP164a:associated_mirna": {
    "resposta": "miR164a",
-   "trecho": "b, Expression of miR164a in response to treatment with 0.1 mM of miPEP164a."
+   "trecho": "b, Expression of miR164a in response to treatment with 0.1 μM of miPEP164a."
   },
   "orf:P6_Lauressergues2015_Medicago:miPEP164a:original_evidence": {
    "resposta": null,
@@ -800,7 +807,7 @@
   },
   "orf:P6_Lauressergues2015_Medicago:miPEP169d:associated_mirna": {
    "resposta": "miR169d",
-   "trecho": "d, Expression of miR169d in response to treatment with 0.1 mM of miPEP169d."
+   "trecho": "d, Expression of miR169d in response to treatment with 0.1 μM of miPEP169d."
   },
   "orf:P6_Lauressergues2015_Medicago:miPEP169d:original_evidence": {
    "resposta": null,

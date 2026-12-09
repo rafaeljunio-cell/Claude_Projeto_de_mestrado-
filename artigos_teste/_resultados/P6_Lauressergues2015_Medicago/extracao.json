@@ -170,7 +170,7 @@
         "evidence": [
           {
             "field": "associated_mirna",
-            "quote": "b, Expression of miR164a in response to treatment with 0.1 mM of miPEP164a.",
+            "quote": "b, Expression of miR164a in response to treatment with 0.1 μM of miPEP164a.",
             "page": null
           }
         ]
@@ -222,7 +222,7 @@
         "evidence": [
           {
             "field": "associated_mirna",
-            "quote": "d, Expression of miR169d in response to treatment with 0.1 mM of miPEP169d.",
+            "quote": "d, Expression of miR169d in response to treatment with 0.1 μM of miPEP169d.",
             "page": null
           }
         ]

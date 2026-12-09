@@ -5,7 +5,7 @@ P16_Ormancey2020_Arabidopsis,miPEP165a,mirna_maduro,miRNA maduro,Qual miRNA madu
 P16_Ormancey2020_Arabidopsis,miPEP165a,gene_mir,Gene MIR / locus,"Qual é o identificador do gene MIR ou do locus que codifica o miPEP165a (ex.: AT1G01183, MtrunA17Chr4g...)?",NA,NA,NA,não informado,CONFIRMA
 P16_Ormancey2020_Arabidopsis,miPEP165a,posicao_orf,Posição da ORF no pri-miRNA,"Onde fica a ORF do miPEP165a dentro do pri-miRNA (ex.: a montante do pré-miRNA, na região 5')?",NA,NA,NA,não informado,CONFIRMA
 P16_Ormancey2020_Arabidopsis,miPEP165a,sequencia_aa,Sequência de aminoácidos,Qual é a sequência de aminoácidos do miPEP165a? Copie só as letras.,MRVKLFQLRGMLSGSRIL,"miPEP165a (MRVKLFQLRGMLSGSRIL), miPEP165a fused to fluorescein (miPEP165a-FAM),",12,sim,CONFIRMA
-P16_Ormancey2020_Arabidopsis,miPEP165a,tamanho_aa,Tamanho (aa),Quantos aminoácidos tem o miPEP165a?,NA,NA,NA,não informado,CONFIRMA
+P16_Ormancey2020_Arabidopsis,miPEP165a,tamanho_aa,Tamanho (aa),Quantos aminoácidos tem o miPEP165a?,18,Physiochemical properties of miPEP165a (A) and miPEP165a-FAM (B).,suplementar: ijms-21-02266-s001.pdf,sim,CONFIRMA
 P16_Ormancey2020_Arabidopsis,miPEP165a,sequencia_nt,Sequência de nucleotídeos da ORF,Qual é a sequência de nucleotídeos da ORF do miPEP165a?,NA,NA,NA,não informado,CONFIRMA
 P16_Ormancey2020_Arabidopsis,miPEP165a,codon_inicio,Códon de início,Qual é o códon de início da ORF do miPEP165a (ex.: ATG)?,NA,NA,NA,não informado,CONFIRMA
 P16_Ormancey2020_Arabidopsis,miPEP165a,evidencia_traducao,Evidência de tradução,"Como o artigo comprovou que a ORF do miPEP165a é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?",NA,NA,NA,não informado,CONFIRMA

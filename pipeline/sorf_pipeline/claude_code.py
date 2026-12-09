@@ -42,7 +42,7 @@ ORF_FIELD_QUESTIONS = [
 
 # Muda quando o conjunto de perguntas muda (ex.: perguntas de miPEP). Artigos já
 # respondidos ganham só as perguntas novas; as respostas antigas são mantidas.
-QUESTIONS_VERSION = 3  # 3: figuras extraídas e respostas lidas de figura
+QUESTIONS_VERSION = 4  # 3: figuras; 4: μ corrigido no texto
 
 INSTRUCTIONS = (
     "Responda cada pergunta separadamente, na ordem. Não gere texto: "

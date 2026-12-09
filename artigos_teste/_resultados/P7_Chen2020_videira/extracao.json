@@ -82,7 +82,7 @@
         "original_orf_id": null,
         "original_orf_name": "vvi-miPEP171d2",
         "original_orf_type": null,
-        "associated_mirna": null,
+        "associated_mirna": "premiR171d",
         "gene_id": null,
         "transcript_id": null,
         "Chr": null,
@@ -94,15 +94,26 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": null,
-        "tissue_or_cell": null,
+        "tissue_or_cell": "grape tissue culture plantlets",
         "functional_information": null,
-        "evidence": []
+        "evidence": [
+          {
+            "field": "associated_mirna",
+            "quote": "Through the previous analysis, we knew that there were three reading frames upstream of premiR171d",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "The three reading frames were transiently overexpressed in grape tissue culture plantlets with the empty vector as the control",
+            "page": null
+          }
+        ]
       },
       {
         "original_orf_id": null,
         "original_orf_name": "vvi-miPEP171d3",
         "original_orf_type": null,
-        "associated_mirna": null,
+        "associated_mirna": "premiR171d",
         "gene_id": null,
         "transcript_id": null,
         "Chr": null,
@@ -114,12 +125,22 @@
         "aa_orf_length": null,
         "start_codon": null,
         "original_evidence": "the activity of the GUS protein was almost undetectable",
-        "tissue_or_cell": null,
+        "tissue_or_cell": "grape tissue culture plantlets",
         "functional_information": null,
         "evidence": [
           {
+            "field": "associated_mirna",
+            "quote": "Through the previous analysis, we knew that there were three reading frames upstream of premiR171d",
+            "page": null
+          },
+          {
             "field": "original_evidence",
             "quote": "while the PromiR171d-ATG3 could also initiate the transcription of the GUS gene, but the activity of the GUS protein was almost undetectable (Fig. 5, D and E)",
+            "page": null
+          },
+          {
+            "field": "tissue_or_cell",
+            "quote": "The three reading frames were transiently overexpressed in grape tissue culture plantlets with the empty vector as the control",
             "page": null
           }
         ]

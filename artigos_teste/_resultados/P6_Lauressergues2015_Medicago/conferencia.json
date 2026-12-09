@@ -8,7 +8,6 @@
   "campo:P6_Lauressergues2015_Medicago:tissue_or_cell": "CONFIRMA",
   "orfs:P6_Lauressergues2015_Medicago:nomes": "CONFIRMA",
   "mipeps:P6_Lauressergues2015_Medicago:nomes": "CONFIRMA",
-
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:especie": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:pri_mirna": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:mirna_maduro": "CONFIRMA",
@@ -33,7 +32,6 @@
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:mecanismo": "INCERTO",
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:especificidade": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:conservacao": "DISCORDA",
-
   "mipep:P6_Lauressergues2015_Medicago:miPEP165a:especie": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP165a:pri_mirna": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP165a:mirna_maduro": "CONFIRMA",
@@ -58,7 +56,6 @@
   "mipep:P6_Lauressergues2015_Medicago:miPEP165a:mecanismo": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP165a:especificidade": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP165a:conservacao": "CONFIRMA",
-
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:especie": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:pri_mirna": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:mirna_maduro": "CONFIRMA",
@@ -83,7 +80,6 @@
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:mecanismo": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:especificidade": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:conservacao": "CONFIRMA",
-
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:especie": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:pri_mirna": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:mirna_maduro": "CONFIRMA",
@@ -95,7 +91,7 @@
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:codon_inicio": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:evidencia_traducao": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:peptideo_sintetico": "INCERTO",
-  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:concentracao": "DISCORDA",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:concentracao": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:superexpressao": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:efeito_pri_mirna": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:efeito_mirna_maduro": "CONFIRMA",
@@ -108,7 +104,6 @@
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:mecanismo": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:especificidade": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:conservacao": "CONFIRMA",
-
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:especie": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:pri_mirna": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:mirna_maduro": "CONFIRMA",
@@ -133,7 +128,6 @@
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:mecanismo": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:especificidade": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:conservacao": "CONFIRMA",
-
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:especie": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:pri_mirna": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:mirna_maduro": "CONFIRMA",
@@ -145,7 +139,7 @@
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:codon_inicio": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:evidencia_traducao": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:peptideo_sintetico": "INCERTO",
-  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:concentracao": "DISCORDA",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:concentracao": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:superexpressao": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:efeito_pri_mirna": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:efeito_mirna_maduro": "CONFIRMA",
@@ -158,7 +152,6 @@
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:mecanismo": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:especificidade": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP169d:conservacao": "CONFIRMA",
-
   "mipep:P6_Lauressergues2015_Medicago:miPEP171e:especie": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP171e:pri_mirna": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP171e:mirna_maduro": "CONFIRMA",
@@ -183,7 +176,6 @@
   "mipep:P6_Lauressergues2015_Medicago:miPEP171e:mecanismo": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP171e:especificidade": "CONFIRMA",
   "mipep:P6_Lauressergues2015_Medicago:miPEP171e:conservacao": "CONFIRMA",
-
   "orf:P6_Lauressergues2015_Medicago:miPEP171b:associated_mirna": "CONFIRMA",
   "orf:P6_Lauressergues2015_Medicago:miPEP171b:original_evidence": "CONFIRMA",
   "orf:P6_Lauressergues2015_Medicago:miPEP171b:functional_information": "CONFIRMA",
@@ -212,5 +204,14 @@
   "orf:P6_Lauressergues2015_Medicago:miPEP171e:original_evidence": "DISCORDA",
   "orf:P6_Lauressergues2015_Medicago:miPEP171e:functional_information": "DISCORDA",
   "orf:P6_Lauressergues2015_Medicago:miPEP171e:tissue_or_cell": "INCERTO"
+ },
+ "transcricoes": {
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:sequencia_nt": "ATGCTTCTTCATAGGCTCTCCAAATTTTGCAAAATTGAAAGAGACATAGTATATATATCTTAG",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:tamanho_aa": "18",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:sequencia_aa": "MFSPQ",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:tamanho_aa": "5",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:tamanho_aa": "37",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:sequencia_aa": "MNIHTYHHLLFPSLVFHQSSDVPNALSLHIHTYEYIIVVIDPFRITLAFR",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:tamanho_aa": "50"
  }
 }

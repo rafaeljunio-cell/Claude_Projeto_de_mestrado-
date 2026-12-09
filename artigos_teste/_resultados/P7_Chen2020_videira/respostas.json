@@ -78,7 +78,7 @@
   },
   "mipep:P7_Chen2020_videira:vvi-miPEP171d1:peptideo_sintetico": {
    "resposta": "subcultured on solid MS medium",
-   "trecho": "about 5-cm tips were cut and subcultured on solid MS medium containing 0.2 mM vvi-miPEP171d1 or 0.2 mM ath-miPEP171c"
+   "trecho": "about 5-cm tips were cut and subcultured on solid MS medium containing 0.2 μM vvi-miPEP171d1 or 0.2 μM ath-miPEP171c"
   },
   "mipep:P7_Chen2020_videira:vvi-miPEP171d1:concentracao": {
    "resposta": "0.2 μM",
@@ -205,8 +205,8 @@
    "trecho": null
   },
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "grape tissue culture plantlets",
+   "trecho": "The three reading frames were transiently overexpressed in grape tissue culture plantlets with the empty vector as the control"
   },
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:condicao": {
    "resposta": null,
@@ -301,8 +301,8 @@
    "trecho": null
   },
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:tecido": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "grape tissue culture plantlets",
+   "trecho": "The three reading frames were transiently overexpressed in grape tissue culture plantlets with the empty vector as the control"
   },
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:condicao": {
    "resposta": null,
@@ -366,7 +366,7 @@
   },
   "mipep:P7_Chen2020_videira:ath-miPEP171c:peptideo_sintetico": {
    "resposta": "Murashige and Skoog (MS) medium",
-   "trecho": "We cultured Arabidopsis on Murashige and Skoog (MS) medium containing 0.2 mM ath-miPEP171c"
+   "trecho": "We cultured Arabidopsis on Murashige and Skoog (MS) medium containing 0.2 μM ath-miPEP171c"
   },
   "mipep:P7_Chen2020_videira:ath-miPEP171c:concentracao": {
    "resposta": "0.2 μM",
@@ -437,8 +437,8 @@
    "trecho": "Exogenous application of vvimiPEP171d1 to grape tissue culture plantlets promoted adventitious root development by activating the expression of vvi-MIR171d."
   },
   "orf:P7_Chen2020_videira:vvi-miPEP171d2:associated_mirna": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "premiR171d",
+   "trecho": "Through the previous analysis, we knew that there were three reading frames upstream of premiR171d"
   },
   "orf:P7_Chen2020_videira:vvi-miPEP171d2:original_evidence": {
    "resposta": null,
@@ -449,12 +449,12 @@
    "trecho": null
   },
   "orf:P7_Chen2020_videira:vvi-miPEP171d2:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "grape tissue culture plantlets",
+   "trecho": "The three reading frames were transiently overexpressed in grape tissue culture plantlets with the empty vector as the control"
   },
   "orf:P7_Chen2020_videira:vvi-miPEP171d3:associated_mirna": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "premiR171d",
+   "trecho": "Through the previous analysis, we knew that there were three reading frames upstream of premiR171d"
   },
   "orf:P7_Chen2020_videira:vvi-miPEP171d3:original_evidence": {
    "resposta": "the activity of the GUS protein was almost undetectable",
@@ -465,8 +465,8 @@
    "trecho": null
   },
   "orf:P7_Chen2020_videira:vvi-miPEP171d3:tissue_or_cell": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "grape tissue culture plantlets",
+   "trecho": "The three reading frames were transiently overexpressed in grape tissue culture plantlets with the empty vector as the control"
   },
   "orf:P7_Chen2020_videira:ath-miPEP171c:associated_mirna": {
    "resposta": "the Arabidopsis ortholog of vvi-MIR171d",

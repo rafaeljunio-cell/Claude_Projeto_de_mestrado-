@@ -16,7 +16,7 @@ mipep:P7_Chen2020_videira:vvi-miPEP171d1:tamanho_aa,literal,Quantos aminoácidos
 mipep:P7_Chen2020_videira:vvi-miPEP171d1:sequencia_nt,literal,Qual é a sequência de nucleotídeos da ORF do vvi-miPEP171d1?,,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d1:codon_inicio,literal,Qual é o códon de início da ORF do vvi-miPEP171d1 (ex.: ATG)?,ATG,the region from the vvi-MIR171d promoter to the ATG start site of either sORF1 (PromiR171d-ATG1) or sORF3 (PromiR171dATG3) was fused with the GUS gene,sim,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d1:evidencia_traducao,literal,"Como o artigo comprovou que a ORF do vvi-miPEP171d1 é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?","PromiR171d-ATG1 could initiate transcription of the GUS gene in grape tissue culture plantlets and N. benthamiana leaves, and the activity of the GUS protein could be detected","The results showed that PromiR171d-ATG1 could initiate transcription of the GUS gene in grape tissue culture plantlets and N. benthamiana leaves, and the activity of the GUS protein could be detected",sim,CONFIRMA
-mipep:P7_Chen2020_videira:vvi-miPEP171d1:peptideo_sintetico,literal,"Como o peptídeo sintético vvi-miPEP171d1 foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",subcultured on solid MS medium,about 5-cm tips were cut and subcultured on solid MS medium containing 0.2 mM vvi-miPEP171d1 or 0.2 mM ath-miPEP171c,sim,CONFIRMA
+mipep:P7_Chen2020_videira:vvi-miPEP171d1:peptideo_sintetico,literal,"Como o peptídeo sintético vvi-miPEP171d1 foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",subcultured on solid MS medium,about 5-cm tips were cut and subcultured on solid MS medium containing 0.2 μM vvi-miPEP171d1 or 0.2 μM ath-miPEP171c,sim,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d1:concentracao,literal,Qual concentração do peptídeo vvi-miPEP171d1 foi usada?,0.2 μM,0.2 μM,sim,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d1:superexpressao,literal,A ORF do vvi-miPEP171d1 foi superexpressa? Com qual construção ou promotor?,separate overexpression vectors for each of these three reading frames were constructed with the Cauliflower mosaic virus (CaMV) 35S promoter,separate overexpression vectors for each of these three reading frames were constructed with the Cauliflower mosaic virus (CaMV) 35S promoter,sim,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d1:efeito_pri_mirna,literal,Qual efeito o vvi-miPEP171d1 teve no acúmulo do seu pri-miRNA?,the abundance of pri-miR171d and pre-miR171d increased with the treatment duration,"Under vvi-miPEP171d1 treatment, the abundance of pri-miR171d and pre-miR171d increased with the treatment duration, and the abundance of premiR171d was always higher than that of pri-miR171d (Supplemental Fig. S10D).",sim,CONFIRMA
@@ -48,7 +48,7 @@ mipep:P7_Chen2020_videira:vvi-miPEP171d2:efeito_mirna_maduro,literal,Qual efeito
 mipep:P7_Chen2020_videira:vvi-miPEP171d2:genes_alvo,literal,Quais genes-alvo do miRNA foram afetados pelo vvi-miPEP171d2?,,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d2:fenotipo,literal,Qual fenótipo foi observado com o vvi-miPEP171d2 (tratamento ou superexpressão)?,,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d2:funcao_biologica,literal,Qual função biológica o artigo atribui ao vvi-miPEP171d2?,,,vazio,CONFIRMA
-mipep:P7_Chen2020_videira:vvi-miPEP171d2:tecido,literal,"Em qual tecido, órgão ou tipo de célula o vvi-miPEP171d2 foi estudado?",,,vazio,DISCORDA
+mipep:P7_Chen2020_videira:vvi-miPEP171d2:tecido,literal,"Em qual tecido, órgão ou tipo de célula o vvi-miPEP171d2 foi estudado?",grape tissue culture plantlets,The three reading frames were transiently overexpressed in grape tissue culture plantlets with the empty vector as the control,sim,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d2:condicao,literal,"Em qual condição experimental, estresse ou tratamento o vvi-miPEP171d2 foi testado?",,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d2:localizacao_subcelular,literal,Em qual compartimento celular o vvi-miPEP171d2 foi localizado?,,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d2:mecanismo,literal,Qual mecanismo de ação o artigo propõe para o vvi-miPEP171d2?,,,vazio,CONFIRMA
@@ -72,7 +72,7 @@ mipep:P7_Chen2020_videira:vvi-miPEP171d3:efeito_mirna_maduro,literal,Qual efeito
 mipep:P7_Chen2020_videira:vvi-miPEP171d3:genes_alvo,literal,Quais genes-alvo do miRNA foram afetados pelo vvi-miPEP171d3?,,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d3:fenotipo,literal,Qual fenótipo foi observado com o vvi-miPEP171d3 (tratamento ou superexpressão)?,,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d3:funcao_biologica,literal,Qual função biológica o artigo atribui ao vvi-miPEP171d3?,,,vazio,CONFIRMA
-mipep:P7_Chen2020_videira:vvi-miPEP171d3:tecido,literal,"Em qual tecido, órgão ou tipo de célula o vvi-miPEP171d3 foi estudado?",,,vazio,DISCORDA
+mipep:P7_Chen2020_videira:vvi-miPEP171d3:tecido,literal,"Em qual tecido, órgão ou tipo de célula o vvi-miPEP171d3 foi estudado?",grape tissue culture plantlets,The three reading frames were transiently overexpressed in grape tissue culture plantlets with the empty vector as the control,sim,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d3:condicao,literal,"Em qual condição experimental, estresse ou tratamento o vvi-miPEP171d3 foi testado?",,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d3:localizacao_subcelular,literal,Em qual compartimento celular o vvi-miPEP171d3 foi localizado?,,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:vvi-miPEP171d3:mecanismo,literal,Qual mecanismo de ação o artigo propõe para o vvi-miPEP171d3?,,,vazio,CONFIRMA
@@ -88,7 +88,7 @@ mipep:P7_Chen2020_videira:ath-miPEP171c:tamanho_aa,literal,Quantos aminoácidos 
 mipep:P7_Chen2020_videira:ath-miPEP171c:sequencia_nt,literal,Qual é a sequência de nucleotídeos da ORF do ath-miPEP171c?,,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:ath-miPEP171c:codon_inicio,literal,Qual é o códon de início da ORF do ath-miPEP171c (ex.: ATG)?,,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:ath-miPEP171c:evidencia_traducao,literal,"Como o artigo comprovou que a ORF do ath-miPEP171c é traduzida (ex.: fusão GUS/GFP, anticorpo, espectrometria de massas)?",,,vazio,CONFIRMA
-mipep:P7_Chen2020_videira:ath-miPEP171c:peptideo_sintetico,literal,"Como o peptídeo sintético ath-miPEP171c foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",Murashige and Skoog (MS) medium,We cultured Arabidopsis on Murashige and Skoog (MS) medium containing 0.2 mM ath-miPEP171c,sim,CONFIRMA
+mipep:P7_Chen2020_videira:ath-miPEP171c:peptideo_sintetico,literal,"Como o peptídeo sintético ath-miPEP171c foi aplicado (ex.: rega, meio de cultura, pulverização, infiltração)?",Murashige and Skoog (MS) medium,We cultured Arabidopsis on Murashige and Skoog (MS) medium containing 0.2 μM ath-miPEP171c,sim,CONFIRMA
 mipep:P7_Chen2020_videira:ath-miPEP171c:concentracao,literal,Qual concentração do peptídeo ath-miPEP171c foi usada?,0.2 μM,0.2 μM,sim,CONFIRMA
 mipep:P7_Chen2020_videira:ath-miPEP171c:superexpressao,literal,A ORF do ath-miPEP171c foi superexpressa? Com qual construção ou promotor?,,,vazio,CONFIRMA
 mipep:P7_Chen2020_videira:ath-miPEP171c:efeito_pri_mirna,literal,Qual efeito o ath-miPEP171c teve no acúmulo do seu pri-miRNA?,,,vazio,CONFIRMA
@@ -106,14 +106,14 @@ orf:P7_Chen2020_videira:vvi-miPEP171d1:associated_mirna,,,primary-miR171d,"chara
 orf:P7_Chen2020_videira:vvi-miPEP171d1:original_evidence,,,"PromiR171d-ATG1 could initiate transcription of the GUS gene in grape tissue culture plantlets and N. benthamiana leaves, and the activity of the GUS protein could be detected","The results showed that PromiR171d-ATG1 could initiate transcription of the GUS gene in grape tissue culture plantlets and N. benthamiana leaves, and the activity of the GUS protein could be detected",sim,CONFIRMA
 orf:P7_Chen2020_videira:vvi-miPEP171d1:functional_information,,,regulates root development by promoting vvi-MIR171d expression in a species-specific manner,Our findings reveal that miPEP171d1 regulates root development by promoting vvi-MIR171d expression in a species-specific manner,sim,CONFIRMA
 orf:P7_Chen2020_videira:vvi-miPEP171d1:tissue_or_cell,,,grape tissue culture plantlets,Exogenous application of vvimiPEP171d1 to grape tissue culture plantlets promoted adventitious root development by activating the expression of vvi-MIR171d.,sim,CONFIRMA
-orf:P7_Chen2020_videira:vvi-miPEP171d2:associated_mirna,,,,,vazio,DISCORDA
+orf:P7_Chen2020_videira:vvi-miPEP171d2:associated_mirna,,,premiR171d,"Through the previous analysis, we knew that there were three reading frames upstream of premiR171d",sim,CONFIRMA
 orf:P7_Chen2020_videira:vvi-miPEP171d2:original_evidence,,,,,vazio,CONFIRMA
 orf:P7_Chen2020_videira:vvi-miPEP171d2:functional_information,,,,,vazio,CONFIRMA
-orf:P7_Chen2020_videira:vvi-miPEP171d2:tissue_or_cell,,,,,vazio,DISCORDA
-orf:P7_Chen2020_videira:vvi-miPEP171d3:associated_mirna,,,,,vazio,DISCORDA
+orf:P7_Chen2020_videira:vvi-miPEP171d2:tissue_or_cell,,,grape tissue culture plantlets,The three reading frames were transiently overexpressed in grape tissue culture plantlets with the empty vector as the control,sim,CONFIRMA
+orf:P7_Chen2020_videira:vvi-miPEP171d3:associated_mirna,,,premiR171d,"Through the previous analysis, we knew that there were three reading frames upstream of premiR171d",sim,CONFIRMA
 orf:P7_Chen2020_videira:vvi-miPEP171d3:original_evidence,,,the activity of the GUS protein was almost undetectable,"while the PromiR171d-ATG3 could also initiate the transcription of the GUS gene, but the activity of the GUS protein was almost undetectable (Fig. 5, D and E)",sim,CONFIRMA
 orf:P7_Chen2020_videira:vvi-miPEP171d3:functional_information,,,,,vazio,CONFIRMA
-orf:P7_Chen2020_videira:vvi-miPEP171d3:tissue_or_cell,,,,,vazio,DISCORDA
+orf:P7_Chen2020_videira:vvi-miPEP171d3:tissue_or_cell,,,grape tissue culture plantlets,The three reading frames were transiently overexpressed in grape tissue culture plantlets with the empty vector as the control,sim,CONFIRMA
 orf:P7_Chen2020_videira:ath-miPEP171c:associated_mirna,,,the Arabidopsis ortholog of vvi-MIR171d,"application of synthetic ath-miPEP171c, the small peptide encoded by the Arabidopsis ortholog of vvi-MIR171d, inhibited the growth of primary roots",sim,CONFIRMA
 orf:P7_Chen2020_videira:ath-miPEP171c:original_evidence,,,,,vazio,DISCORDA
 orf:P7_Chen2020_videira:ath-miPEP171c:functional_information,,,could modify the root development in Arabidopsis,These results suggested that athmiPEP171c was active and could modify the root development in Arabidopsis.,sim,CONFIRMA

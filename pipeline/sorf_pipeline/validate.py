@@ -100,7 +100,8 @@ def _squash(s: str) -> str:
     s = unicodedata.normalize("NFKD", s)
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = s.replace("-\n", "")
-    return re.sub(r"[^a-z0-9]", "", s.lower())
+    # μ conta como "u": "0,1 μM" e "0,1 mM" não podem parecer iguais
+    return re.sub(r"[^a-z0-9]", "", s.lower().replace("\u03bc", "u"))
 
 
 class QuoteChecker:

@@ -75,8 +75,9 @@
    "trecho": "Schematic representation of parent peptide encoded by pri-miR858a (miPEP858a: 44 amino acids residues) and its truncated sequences: 1st Half (1H) and 2nd Half (2H) 1st Fragment (1F), 2nd Fragment (2F) and 3rd Fragment (3F)."
   },
   "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:sequencia_nt": {
-   "resposta": null,
-   "trecho": null
+   "resposta": "ATGGGAGGTATCGAATCTTTACTTTTTACAATAGTGAGAGACATTGGTAGGTACGGTACAGTGTGTGTTGTGTATAATATAAAGTGTGTATATACCACACGCACGAAGGCAAGCACACGTACGAGTCACCCGTGA",
+   "figura": "kiaf152_supplementary_data_p7_img005.png",
+   "trecho": "The yellow highlight sequence shows the nucleotide sequence encoding functional miPEP858a."
   },
   "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:codon_inicio": {
    "resposta": "ATG",

@@ -738,3 +738,16 @@ def test_image_only_article_and_scanned_pdf_use_ocr(tmp_path, monkeypatch):
     notes = []
     pages = ingest.fill_scanned_pages(Path("x.pdf"), ["texto normal " * 10, ""], notes)
     assert pages[1].startswith("texto da página escaneada") and "lidas por OCR" in notes[0]
+
+
+def test_micro_sign_restored_only_where_pdf_used_symbol_font(monkeypatch):
+    from sorf_pipeline import ingest
+    from sorf_pipeline.validate import _squash
+    # a leitura por fonte diz: o 1º "0.1 mM" era μM, o "10 mM" do estoque é mM mesmo
+    monkeypatch.setattr(ingest, "_micro_sequences",
+                        lambda p: {0: [("10M", False), ("0.1M", True), ("500L", True)]})
+    pages = ["Stock at 10 mM in water. Seedlings got 0.1\nmM peptide in 500 mL medium."]
+    notes = []
+    out = ingest.fix_micro(Path("x.pdf"), pages, notes)[0]
+    assert "10 mM" in out and "0.1\nμM" in out and "500 μL" in out and "3 unidade" in notes[0]
+    assert _squash("0.1 μM") != _squash("0.1 mM")

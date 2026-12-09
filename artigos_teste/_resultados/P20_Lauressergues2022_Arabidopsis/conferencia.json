@@ -622,5 +622,26 @@
   "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:mecanismo": "CONFIRMA",
   "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:especificidade": "CONFIRMA",
   "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:conservacao": "CONFIRMA"
+ },
+ "transcricoes": {
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:associated_mirna": "AtmiR156c",
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:associated_mirna": "miR162b",
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:associated_mirna": "miR163",
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:associated_mirna": "AtmiR167b",
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:associated_mirna": "miR169l",
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:associated_mirna": "miR172b",
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:associated_mirna": "AtmiR395c",
+  "orf:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:associated_mirna": "miR396a",
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:pri_mirna": "pri-miR156c",
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:pri_mirna": "miR162b",
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:pri_mirna": "miR163",
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:pri_mirna": "pri-miR167b",
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:pri_mirna": "miR169l",
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:pri_mirna": "miR172b",
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:pri_mirna": "pri-miR395c",
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:pri_mirna": "miR396a",
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:sequencia_nt": "ATGCTTCTTCATAGGCTCTCCAAATTTTGCAAAATTGAAAGAGACATAGTATATATATCTTAG",
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:codon_inicio": "ATG",
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:mirna_maduro": "miR171b"
  }
 }

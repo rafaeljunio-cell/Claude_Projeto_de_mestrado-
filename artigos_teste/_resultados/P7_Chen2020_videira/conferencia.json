@@ -1,4 +1,5 @@
-{"vereditos": {
+{
+ "vereditos": {
   "campo:P7_Chen2020_videira:paper_title": "CONFIRMA",
   "campo:P7_Chen2020_videira:paper_citation": "CONFIRMA",
   "campo:P7_Chen2020_videira:original_genome_version": "CONFIRMA",
@@ -6,7 +7,6 @@
   "campo:P7_Chen2020_videira:tissue_or_cell": "DISCORDA",
   "orfs:P7_Chen2020_videira:nomes": "CONFIRMA",
   "mipeps:P7_Chen2020_videira:nomes": "CONFIRMA",
-
   "mipep:P7_Chen2020_videira:vvi-miPEP171d1:especie": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d1:pri_mirna": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d1:mirna_maduro": "CONFIRMA",
@@ -31,7 +31,6 @@
   "mipep:P7_Chen2020_videira:vvi-miPEP171d1:mecanismo": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d1:especificidade": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d1:conservacao": "CONFIRMA",
-
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:especie": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:pri_mirna": "DISCORDA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:mirna_maduro": "DISCORDA",
@@ -50,13 +49,12 @@
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:genes_alvo": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:fenotipo": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:funcao_biologica": "CONFIRMA",
-  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:tecido": "DISCORDA",
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:tecido": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:condicao": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:localizacao_subcelular": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:mecanismo": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:especificidade": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d2:conservacao": "CONFIRMA",
-
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:especie": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:pri_mirna": "DISCORDA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:mirna_maduro": "DISCORDA",
@@ -75,13 +73,12 @@
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:genes_alvo": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:fenotipo": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:funcao_biologica": "CONFIRMA",
-  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:tecido": "DISCORDA",
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:tecido": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:condicao": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:localizacao_subcelular": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:mecanismo": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:especificidade": "CONFIRMA",
   "mipep:P7_Chen2020_videira:vvi-miPEP171d3:conservacao": "CONFIRMA",
-
   "mipep:P7_Chen2020_videira:ath-miPEP171c:especie": "CONFIRMA",
   "mipep:P7_Chen2020_videira:ath-miPEP171c:pri_mirna": "INCERTO",
   "mipep:P7_Chen2020_videira:ath-miPEP171c:mirna_maduro": "INCERTO",
@@ -106,21 +103,22 @@
   "mipep:P7_Chen2020_videira:ath-miPEP171c:mecanismo": "CONFIRMA",
   "mipep:P7_Chen2020_videira:ath-miPEP171c:especificidade": "CONFIRMA",
   "mipep:P7_Chen2020_videira:ath-miPEP171c:conservacao": "CONFIRMA",
-
   "orf:P7_Chen2020_videira:vvi-miPEP171d1:associated_mirna": "CONFIRMA",
   "orf:P7_Chen2020_videira:vvi-miPEP171d1:original_evidence": "CONFIRMA",
   "orf:P7_Chen2020_videira:vvi-miPEP171d1:functional_information": "CONFIRMA",
   "orf:P7_Chen2020_videira:vvi-miPEP171d1:tissue_or_cell": "CONFIRMA",
-  "orf:P7_Chen2020_videira:vvi-miPEP171d2:associated_mirna": "DISCORDA",
+  "orf:P7_Chen2020_videira:vvi-miPEP171d2:associated_mirna": "CONFIRMA",
   "orf:P7_Chen2020_videira:vvi-miPEP171d2:original_evidence": "CONFIRMA",
   "orf:P7_Chen2020_videira:vvi-miPEP171d2:functional_information": "CONFIRMA",
-  "orf:P7_Chen2020_videira:vvi-miPEP171d2:tissue_or_cell": "DISCORDA",
-  "orf:P7_Chen2020_videira:vvi-miPEP171d3:associated_mirna": "DISCORDA",
+  "orf:P7_Chen2020_videira:vvi-miPEP171d2:tissue_or_cell": "CONFIRMA",
+  "orf:P7_Chen2020_videira:vvi-miPEP171d3:associated_mirna": "CONFIRMA",
   "orf:P7_Chen2020_videira:vvi-miPEP171d3:original_evidence": "CONFIRMA",
   "orf:P7_Chen2020_videira:vvi-miPEP171d3:functional_information": "CONFIRMA",
-  "orf:P7_Chen2020_videira:vvi-miPEP171d3:tissue_or_cell": "DISCORDA",
+  "orf:P7_Chen2020_videira:vvi-miPEP171d3:tissue_or_cell": "CONFIRMA",
   "orf:P7_Chen2020_videira:ath-miPEP171c:associated_mirna": "CONFIRMA",
   "orf:P7_Chen2020_videira:ath-miPEP171c:original_evidence": "DISCORDA",
   "orf:P7_Chen2020_videira:ath-miPEP171c:functional_information": "CONFIRMA",
   "orf:P7_Chen2020_videira:ath-miPEP171c:tissue_or_cell": "DISCORDA"
-}}
+ },
+ "transcricoes": {}
+}

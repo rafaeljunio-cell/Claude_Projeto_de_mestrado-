@@ -76,6 +76,80 @@ def pdf_pages(path: Path) -> list[str]:
             return [(pg.extract_text() or "") for pg in pdf.pages]
 
 
+UNIT_RE = r"(\d[\d.,]*)(\s*)m(M|L|g|l|mol|m)\b"
+
+
+def _micro_sequences(path: Path) -> dict[int, list[tuple[str, bool]]]:
+    """Por página, a sequência de (número+unidade, é_micro) lida com a fonte de cada trecho.
+
+    Muitas revistas escrevem o μ com uma fonte de símbolos que os extratores de texto
+    entregam como "m": "0,1 μM" vira "0,1 mM" (mil vezes mais). O sinal é um "m" sozinho,
+    numa fonte diferente da do número logo antes. Essa leitura (pypdf) serve só para
+    decidir quais "m" do texto do pdftotext são, na verdade, μ."""
+    try:
+        import pypdf
+    except Exception:
+        return {}
+    out: dict[int, list[tuple[str, bool]]] = {}
+    try:
+        reader = pypdf.PdfReader(str(path))
+    except Exception:
+        return {}
+    for i, page in enumerate(reader.pages):
+        segs: list[tuple[str, str]] = []
+
+        def visit(text, cm, tm, font, size, segs=segs):
+            segs.append((text, str((font or {}).get("/BaseFont", ""))))
+
+        try:
+            page.extract_text(visitor_text=visit)
+        except Exception:
+            continue
+        buf = []
+        for j, (t, fn) in enumerate(segs):
+            st = t.strip()
+            k = j - 1
+            while k >= 0 and not segs[k][0].strip():   # quebra de linha entre o número e o μ
+                k -= 1
+            if st == "m" and k >= 0 and fn != segs[k][1] and re.search(r"\d\s*$", segs[k][0]):
+                buf.append(t.replace("m", "\u03bc"))
+            else:
+                buf.append(t)
+        txt = "".join(buf)
+        seq = [(m.group(1) + m.group(3), "\u03bc" in m.group(0))
+               for m in re.finditer(r"(\d[\d.,]*)\s*([m\u03bc])(M|L|g|l|mol|m)\b", txt)]
+        if any(x[1] for x in seq):
+            out[i] = seq
+    return out
+
+
+def fix_micro(path: Path, pages: list[str], notes: list[str] | None = None) -> list[str]:
+    """Troca "m" por "μ" nas unidades (mM, mL, mg...) que o PDF escreveu com μ."""
+    seqs = _micro_sequences(path)
+    fixed = 0
+    for i, seq in seqs.items():
+        if i >= len(pages):
+            continue
+        # a ordem das colunas muda entre os extratores: alinha por número+unidade,
+        # na ordem em que cada um aparece
+        queues: dict[str, list[bool]] = {}
+        for key, micro in seq:
+            queues.setdefault(key, []).append(micro)
+
+        def repl(m, queues=queues):
+            nonlocal fixed
+            q = queues.get(m.group(1) + m.group(3))
+            if q and q.pop(0):
+                fixed += 1
+                return f"{m.group(1)}{m.group(2)}\u03bc{m.group(3)}"
+            return m.group(0)
+
+        pages[i] = re.sub(UNIT_RE, repl, pages[i])
+    if fixed and notes is not None:
+        notes.append(f"{path.name}: {fixed} unidade(s) com μ que a conversão do PDF tinha trocado por m (ex.: μM)")
+    return pages
+
+
 def fill_scanned_pages(path: Path, pages: list[str], notes: list[str] | None = None,
                        min_chars: int = 40) -> list[str]:
     """Páginas sem camada de texto (PDF escaneado, página que é só uma imagem) são lidas
@@ -165,7 +239,7 @@ def _read_supplementary(art: "Article", p: Path) -> None:
         if ext in TABLE_EXT:
             art.tables.extend(read_tables(p))
         elif ext == ".pdf":
-            art.supp_text[p.name] = "\n".join(fill_scanned_pages(p, pdf_pages(p), art.notes))
+            art.supp_text[p.name] = "\n".join(fill_scanned_pages(p, fix_micro(p, pdf_pages(p), art.notes), art.notes))
         elif ext == ".docx":
             art.supp_text[p.name] = docx_text(p)
         elif ext in TEXT_EXT:
@@ -191,7 +265,7 @@ def load_article(folder: Path) -> Article:
 
     notes: list[str] = []
     if main.suffix.lower() == ".pdf":
-        pages = fill_scanned_pages(main, pdf_pages(main), notes)
+        pages = fill_scanned_pages(main, fix_micro(main, pdf_pages(main), notes), notes)
     elif main.suffix.lower() == ".docx":
         pages = [docx_text(main)]
     elif main.suffix.lower() in IMG_EXT:
