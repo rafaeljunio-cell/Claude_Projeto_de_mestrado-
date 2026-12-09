@@ -111,6 +111,8 @@ def process_article(folder: Path, llm, llm2, vocab: Vocab, args, unmapped: set) 
             r["aa_orf_sequence"] = aa
             r["aa_orf_length"] = str(len(aa)) if aa else None
             r["nt_orf_sequence"] = nt
+            # a sequência original também vem da extração por nome, não da busca perto do nome
+            r["original_sequence"] = aa or nt
 
     qc_rows = []
     for r in recs:
