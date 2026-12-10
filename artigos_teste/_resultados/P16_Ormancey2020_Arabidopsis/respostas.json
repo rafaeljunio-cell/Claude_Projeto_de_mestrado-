@@ -142,6 +142,10 @@
   "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:conservacao": {
    "resposta": null,
    "trecho": null
+  },
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
   }
  }
 }

@@ -17,6 +17,8 @@ Uso, a partir da raiz do projeto:
 - F(resposta, figura, legenda): valor lido de uma figura de trabalho/<artigo>/figuras/
   (figuras.json lista todas). A figura precisa existir; a legenda, se houver, é conferida.
 - N: o artigo não informa.
+- Lista de itens espalhados pelo texto (ex.: genes citados em frases diferentes): use
+  L("gene1; gene2; gene3", "uma das frases"); cada item separado por ";" é conferido no texto.
 """
 
 from __future__ import annotations
@@ -81,6 +83,13 @@ def save(art: str, answers: dict, mipep_answers: dict | None = None, work: Path 
                 print(f"FIGURA INEXISTENTE: {k}: {v['figura']}"); bad += 1
             if v.get("trecho") and sq(v["trecho"]) not in corpus:
                 print(f"LEGENDA FORA DO TEXTO: {k}: {v['trecho'][:120]}"); bad += 1
+        elif isinstance(v, dict) and v.get("resposta") and ";" in v["resposta"] and sq(v["resposta"]) not in corpus:
+            # lista de itens espalhados pelo texto: cada item é conferido separadamente
+            for item in (i.strip() for i in v["resposta"].split(";")):
+                if item and sq(item) not in corpus:
+                    print(f"ITEM FORA DO TEXTO: {k}: {item}"); bad += 1
+            if v.get("trecho") and sq(v["trecho"]) not in corpus:
+                print(f"TRECHO FORA DO TEXTO: {k}: {v['trecho'][:120]}"); bad += 1
         elif isinstance(v, dict) and v.get("resposta"):
             for part in ("resposta", "trecho"):
                 if sq(v[part]) not in corpus:

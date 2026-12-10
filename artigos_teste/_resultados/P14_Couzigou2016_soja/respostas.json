@@ -107,7 +107,7 @@
    "trecho": "In parallel, we observed that miR172c transcripts were approximately three times more abundant in the"
   },
   "mipep:P14_Couzigou2016_soja:miPEP172c:genes_alvo": {
-   "resposta": "NNC1 expression was significantly reduced",
+   "resposta": "NNC1",
    "trecho": "Accordingly, NNC1 expression was significantly reduced in the miPEP172c-treated roots (Fig. 1c)."
   },
   "mipep:P14_Couzigou2016_soja:miPEP172c:fenotipo": {
@@ -141,6 +141,10 @@
   "mipep:P14_Couzigou2016_soja:miPEP172c:conservacao": {
    "resposta": null,
    "trecho": null
+  },
+  "mipep:P14_Couzigou2016_soja:miPEP172c:genes_alvo_testados": {
+   "resposta": "NNC1",
+   "trecho": "Accordingly, NNC1 expression was significantly reduced in the miPEP172c-treated roots (Fig. 1c)."
   }
  }
 }

@@ -61,7 +61,13 @@ MIPEP_FIELDS: dict[str, tuple[str, str]] = {
     "superexpressao": ("Superexpressão da ORF", "A ORF do {nome} foi superexpressa? Com qual construção ou promotor?"),
     "efeito_pri_mirna": ("Efeito no pri-miRNA", "Qual efeito o {nome} teve no acúmulo do seu pri-miRNA?"),
     "efeito_mirna_maduro": ("Efeito no miRNA maduro", "Qual efeito o {nome} teve no acúmulo do miRNA maduro?"),
-    "genes_alvo": ("Genes-alvo afetados", "Quais genes-alvo do miRNA foram afetados pelo {nome}?"),
+    "genes_alvo": ("Genes-alvo afetados", "Quais genes-alvo do miRNA o {nome} afetou de forma significativa? "
+                   "Só os genes com diferença significativa segundo o próprio artigo (asterisco ou P-valor "
+                   "definidos na legenda, ou frase do texto dizendo que mudaram). Genes medidos sem "
+                   "diferença não entram aqui."),
+    "genes_alvo_testados": ("Genes-alvo testados", "Quais genes-alvo do miRNA tiveram a expressão medida no "
+                            "teste do {nome}, com ou sem diferença? Todos os genes medidos, inclusive os que "
+                            "não mudaram."),
     "fenotipo": ("Fenótipo", "Qual fenótipo foi observado com o {nome} (tratamento ou superexpressão)?"),
     "funcao_biologica": ("Função biológica", "Qual função biológica o artigo atribui ao {nome}?"),
     "tecido": ("Tecido / órgão", "Em qual tecido, órgão ou tipo de célula o {nome} foi estudado?"),

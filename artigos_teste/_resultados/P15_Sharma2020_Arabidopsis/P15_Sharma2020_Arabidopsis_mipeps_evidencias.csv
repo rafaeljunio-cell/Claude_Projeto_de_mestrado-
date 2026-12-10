@@ -42,11 +42,8 @@ P15_Sharma2020_Arabidopsis,miPEP858a,efeito_mirna_maduro,Efeito no miRNA maduro,
 accumulation of mature miR858a","These results suggest that exogenous miPEP858a
 modulates pri-miR858a expression, leading to the enhanced
 accumulation of mature miR858a.",4,sim,CONFIRMA
-P15_Sharma2020_Arabidopsis,miPEP858a,genes_alvo,Genes-alvo afetados,Quais genes-alvo do miRNA foram afetados pelo miPEP858a?,"a substantial decrease in transcript levels of the target and associated
-genes","The
-results indicated enhanced transcript levels of miR858a and a substantial decrease in transcript levels of the target and associated
-genes, in agreement with a positive role of miPEP858a in regulating
-miR858a expression (Fig. 2g,i and Supplementary Fig. 4).",4,sim,DISCORDA
+P15_Sharma2020_Arabidopsis,miPEP858a,genes_alvo,Genes-alvo afetados,"Quais genes-alvo do miRNA o miPEP858a afetou de forma significativa? Só os genes com diferença significativa segundo o próprio artigo (asterisco ou P-valor definidos na legenda, ou frase do texto dizendo que mudaram). Genes medidos sem diferença não entram aqui.",AtMYB12,"Also, the expression of miR858a increased significantly, leading to decreased expression of the regulatory target gene (AtMYB12) and associated structural genes (AtCHS and AtFLS1) in seedlings (PromiR858a:ATG1::GUS and PromiR858a:ORF1::GUS) grown on miPEP858a-supplemented media compared with seedlings grown in control media and seedlings grown on NSP (Fig. 3c,d).",6,sim,CONFIRMA
+P15_Sharma2020_Arabidopsis,miPEP858a,genes_alvo_testados,Genes-alvo testados,"Quais genes-alvo do miRNA tiveram a expressão medida no teste do miPEP858a, com ou sem diferença? Todos os genes medidos, inclusive os que não mudaram.",AtMYB12,"c,d, Relative expression of pre-miR858a, AtMYB12, AtCHS and AtFLS1 in five-day-old transgenic seedlings of Pro:GUS::ATG1 (c) and Pro:GUS::ORF1 (d) grown on half-strength MS medium supplemented with water (control), 0.25 µM miPEP858a and 0.25 µM NSP.",4,sim,CONFIRMA
 P15_Sharma2020_Arabidopsis,miPEP858a,fenotipo,Fenótipo,Qual fenótipo foi observado com o miPEP858a (tratamento ou superexpressão)?,increase in the root length,"In our experiments, the seedlings grown on media supplemented with exogenous
 miPEP858a (0.1 to 0.25 μM) showed a concentration-dependent
 increase in the root length and the expression of pri-miR858a",4,sim,CONFIRMA

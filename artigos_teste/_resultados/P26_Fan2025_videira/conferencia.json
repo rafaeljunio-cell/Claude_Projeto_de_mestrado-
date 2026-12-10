@@ -44,7 +44,7 @@
   "mipep:P26_Fan2025_videira:miPEP398b:superexpressao": "CONFIRMA",
   "mipep:P26_Fan2025_videira:miPEP398b:efeito_pri_mirna": "CONFIRMA",
   "mipep:P26_Fan2025_videira:miPEP398b:efeito_mirna_maduro": "CONFIRMA",
-  "mipep:P26_Fan2025_videira:miPEP398b:genes_alvo": "INCERTO",
+  "mipep:P26_Fan2025_videira:miPEP398b:genes_alvo": "CONFIRMA",
   "mipep:P26_Fan2025_videira:miPEP398b:fenotipo": "CONFIRMA",
   "mipep:P26_Fan2025_videira:miPEP398b:funcao_biologica": "CONFIRMA",
   "mipep:P26_Fan2025_videira:miPEP398b:tecido": "CONFIRMA",
@@ -52,9 +52,12 @@
   "mipep:P26_Fan2025_videira:miPEP398b:localizacao_subcelular": "CONFIRMA",
   "mipep:P26_Fan2025_videira:miPEP398b:mecanismo": "CONFIRMA",
   "mipep:P26_Fan2025_videira:miPEP398b:especificidade": "CONFIRMA",
-  "mipep:P26_Fan2025_videira:miPEP398b:conservacao": "CONFIRMA"
+  "mipep:P26_Fan2025_videira:miPEP398b:conservacao": "CONFIRMA",
+  "mipep:P26_Fan2025_videira:miPEP398b:genes_alvo_testados": "CONFIRMA"
  },
  "transcricoes": {
-  "mipep:P26_Fan2025_videira:miPEP398b:sequencia_aa": "MYYLISKTQIMCFYRVRTAFENCDIYAVHLTQLYSIKLPYITPDHHL"
+  "mipep:P26_Fan2025_videira:miPEP398b:sequencia_aa": "MYYLISKTQIMCFYRVRTAFENCDIYAVHLTQLYSIKLPYITPDHHL",
+  "mipep:P26_Fan2025_videira:miPEP398b:genes_alvo": "VvCSD1, VvCSD2, VvCOX5b",
+  "mipep:P26_Fan2025_videira:miPEP398b:genes_alvo_testados": "VvCSD1, VvCSD2, VvCCS, VvCOX5b"
  }
 }

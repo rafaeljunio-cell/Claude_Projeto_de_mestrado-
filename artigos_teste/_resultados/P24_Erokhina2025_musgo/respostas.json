@@ -141,6 +141,10 @@
   "mipep:P24_Erokhina2025_musgo:miPEP156a:conservacao": {
    "resposta": "across several dozen species belonging to the Brassicaceae family",
    "trecho": "Previously, we employed the bioinformatic approach to perform a comparative analysis of ORF sequences within pri-miRNA genes in plant genomes and identified a novel group of miPEPs (miPEP156a peptides) encoded by pri-miR156a across several dozen species belonging to the Brassicaceae family [9]."
+  },
+  "mipep:P24_Erokhina2025_musgo:miPEP156a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
   }
  }
 }

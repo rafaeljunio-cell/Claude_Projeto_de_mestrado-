@@ -166,7 +166,7 @@
    "trecho": null
   },
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:genes_alvo": {
-   "resposta": "AtNAC1, AtNAC4, AtNAC5, AtCUC1, AtCUC2",
+   "resposta": "AtNAC1, AtNAC4, AtNAC5, AtCUC1",
    "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
    "trecho": "Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a."
   },
@@ -362,7 +362,7 @@
    "trecho": null
   },
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:genes_alvo": {
-   "resposta": "BvNAC1, BvNAC4, BvNAC5, BvCUC1, BvCUC2",
+   "resposta": "BvNAC1, BvNAC4, BvNAC5, BvCUC2",
    "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
    "trecho": "Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a."
   },
@@ -460,7 +460,7 @@
    "trecho": null
   },
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:genes_alvo": {
-   "resposta": "BoLAC2, BoLAC4, BoLAC17",
+   "resposta": "BoLAC2, BoLAC4",
    "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
    "trecho": "Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a."
   },
@@ -495,6 +495,26 @@
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:conservacao": {
    "resposta": "miPEP397a from A. thaliana (AtmiPEP397a)",
    "trecho": "(e) Sequence alignment of miPEP397a from A. thaliana (AtmiPEP397a) with miPEP397a from Brassica oleracea (BomiPEP397a)."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:genes_alvo_testados": {
+   "resposta": "AtNAC1, AtNAC4, AtNAC5, AtCUC1, AtCUC2",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a."
+  },
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:genes_alvo_testados": {
+   "resposta": "AtLAC2, AtLAC4, AtLAC17",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "Expression of AtmiR164b (b) or AtmiR397a (c) and their target genes after treatment with irrelevant peptide or AtmiPEP164b or AtmiPEP397a."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:genes_alvo_testados": {
+   "resposta": "BvNAC1, BvNAC4, BvNAC5, BvCUC1, BvCUC2",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a."
+  },
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:genes_alvo_testados": {
+   "resposta": "BoLAC2, BoLAC4, BoLAC17",
+   "figura": "Plant_Biotechnology_Journal_2021_Ormance_p2_img003.png",
+   "trecho": "Expression of BvmiR164b (l) or BomiR397a (m) and their target genes after treatment with irrelevant peptide or BvmiPEP164b or BomiPEP397a."
   }
  }
 }

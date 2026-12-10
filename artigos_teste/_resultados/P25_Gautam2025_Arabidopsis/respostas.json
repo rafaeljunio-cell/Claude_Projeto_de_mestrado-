@@ -109,7 +109,8 @@
   },
   "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:genes_alvo": {
    "resposta": "MYB12, CHS",
-   "trecho": "The expression analysis suggests the increase in expression of miR858 and decrease in expression of its target and associated genes (MYB12, CHS) in miPEP858CR seedlings when supplemented with the 2H and 3F truncated peptides (Fig. 6A)."
+   "figura": "paper_p7_img003.png",
+   "trecho": "Figure 4. Truncated peptides modulate the expression, accumulation of secondary metabolites and follow clathrin-mediated endocytosis. A) Quantification of mature miR858a using TaqMan probe assay in 5-d-old WT seedlings grown on half-strength MS medium supplemented with water (control) and 0.25 µM of 1H, 2H, 1F, 2F, 3F, and miPEP858a. B) Quantification of miR858a and its target genes in 5-d-old WT seedlings grown on half-strength MS medium supplemented with water (control) and 0.25 µM of 1H, 2H, 1F, 2F, 3F, and miPEP858a."
   },
   "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:fenotipo": {
    "resposta": "increase in root length and overall development",
@@ -142,6 +143,11 @@
   "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:conservacao": {
    "resposta": null,
    "trecho": null
+  },
+  "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:genes_alvo_testados": {
+   "resposta": "MYB12, CHS",
+   "figura": "paper_p7_img003.png",
+   "trecho": "Figure 4. Truncated peptides modulate the expression, accumulation of secondary metabolites and follow clathrin-mediated endocytosis. A) Quantification of mature miR858a using TaqMan probe assay in 5-d-old WT seedlings grown on half-strength MS medium supplemented with water (control) and 0.25 µM of 1H, 2H, 1F, 2F, 3F, and miPEP858a. B) Quantification of miR858a and its target genes in 5-d-old WT seedlings grown on half-strength MS medium supplemented with water (control) and 0.25 µM of 1H, 2H, 1F, 2F, 3F, and miPEP858a."
   }
  }
 }

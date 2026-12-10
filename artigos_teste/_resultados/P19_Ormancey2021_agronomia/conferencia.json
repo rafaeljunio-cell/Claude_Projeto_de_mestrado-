@@ -39,7 +39,7 @@
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:superexpressao": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:efeito_pri_mirna": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:efeito_mirna_maduro": "CONFIRMA",
-  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:genes_alvo": "DISCORDA",
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:genes_alvo": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:fenotipo": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:funcao_biologica": "DISCORDA",
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:tecido": "CONFIRMA",
@@ -87,7 +87,7 @@
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:superexpressao": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:efeito_pri_mirna": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:efeito_mirna_maduro": "CONFIRMA",
-  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:genes_alvo": "DISCORDA",
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:genes_alvo": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:fenotipo": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:funcao_biologica": "INCERTO",
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:tecido": "CONFIRMA",
@@ -111,7 +111,7 @@
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:superexpressao": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:efeito_pri_mirna": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:efeito_mirna_maduro": "CONFIRMA",
-  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:genes_alvo": "DISCORDA",
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:genes_alvo": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:fenotipo": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:funcao_biologica": "INCERTO",
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:tecido": "CONFIRMA",
@@ -119,7 +119,11 @@
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:localizacao_subcelular": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:mecanismo": "CONFIRMA",
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:especificidade": "CONFIRMA",
-  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:conservacao": "CONFIRMA"
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:conservacao": "CONFIRMA",
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:genes_alvo_testados": "CONFIRMA",
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:genes_alvo_testados": "CONFIRMA",
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:genes_alvo_testados": "CONFIRMA",
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:genes_alvo_testados": "CONFIRMA"
  },
  "transcricoes": {
   "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:sequencia_aa": "MRKHLQHTYILSFSLSLSLIPAQLCGRRE",
@@ -129,6 +133,10 @@
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:sequencia_aa": "MRKHNWHI",
   "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:genes_alvo": "BvNAC1, BvNAC4, BvNAC5, BvCUC2",
   "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:sequencia_aa": "MSYKLHVVPW",
-  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:genes_alvo": "BoLAC2, BoLAC4"
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:genes_alvo": "BoLAC2, BoLAC4",
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP164b:genes_alvo_testados": "AtNAC1, AtNAC4, AtNAC5, AtCUC1, AtCUC2",
+  "mipep:P19_Ormancey2021_agronomia:AtmiPEP397a:genes_alvo_testados": "AtLAC2, AtLAC4, AtLAC17",
+  "mipep:P19_Ormancey2021_agronomia:BvmiPEP164b:genes_alvo_testados": "BvNAC1, BvNAC4, BvNAC5, BvCUC1, BvCUC2",
+  "mipep:P19_Ormancey2021_agronomia:BomiPEP397a:genes_alvo_testados": "BoLAC2, BoLAC4, BoLAC17"
  }
 }

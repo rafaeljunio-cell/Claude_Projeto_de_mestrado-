@@ -49,10 +49,10 @@ de pri-miRNAs) que **este** trabalho identificou, caracterizou ou testou. miPEPs
 outros trabalhos na introdução ou na discussão não entram. Na dúvida, procure o nome em
 `texto.md` com Grep e veja se aparece em Resultados, figuras ou Métodos.
 
-Para **cada** miPEP listado, responda **todos** os `modelos_mipep` (cerca de 24 campos: pri-miRNA,
+Para **cada** miPEP listado, responda **todos** os `modelos_mipep` (25 campos: pri-miRNA,
 miRNA maduro, gene MIR, posição da ORF, sequências, tamanho, códon de início, evidência de
 tradução, peptídeo sintético, concentração, superexpressão, efeitos no pri-miRNA e no miRNA,
-genes-alvo, fenótipo, função, tecido, condição, localização, mecanismo, especificidade e
+genes-alvo afetados (só os com diferença significativa segundo o artigo) e genes-alvo testados (todos os medidos), fenótipo, função, tecido, condição, localização, mecanismo, especificidade e
 conservação). Troque `<NOME>` pelo nome no `id` e na pergunta. Para cada campo:
 
 - procure o nome do miPEP em `texto.md` com Grep e leia o parágrafo inteiro, as legendas de
@@ -60,7 +60,9 @@ conservação). Troque `<NOME>` pelo nome no `id` e na pergunta. Para cada campo
 - se o campo não estiver no texto, procure nas planilhas (perguntas de tabela) e nas **figuras**
   (veja a seção "Figuras" abaixo). Sequências de miPEPs muitas vezes só aparecem em alinhamentos
   ou tabelas em imagem;
-- copie a resposta e a frase completa de onde ela saiu, exatamente como estão;
+- copie a resposta e a frase completa de onde ela saiu, exatamente como estão. Se os itens de uma
+  lista (genes, tecidos) estão em frases diferentes, responda "item1; item2; item3", cada item
+  copiado como está no texto;
 - a sequência de aminoácidos vai só com as letras, sem espaços nem números;
 - se o artigo não informa aquele campo para aquele miPEP, use `null`. Nunca preencha com o
   que vale para outro miPEP do mesmo artigo nem com conhecimento próprio.

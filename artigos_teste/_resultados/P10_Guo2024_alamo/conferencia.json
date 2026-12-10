@@ -35,7 +35,8 @@
   "orf:P10_Guo2024_alamo:miPEP166i:associated_mirna": "CONFIRMA",
   "orf:P10_Guo2024_alamo:miPEP166i:original_evidence": "CONFIRMA",
   "orf:P10_Guo2024_alamo:miPEP166i:functional_information": "CONFIRMA",
-  "orf:P10_Guo2024_alamo:miPEP166i:tissue_or_cell": "CONFIRMA"
+  "orf:P10_Guo2024_alamo:miPEP166i:tissue_or_cell": "CONFIRMA",
+  "mipep:P10_Guo2024_alamo:miPEP166i:genes_alvo_testados": "CONFIRMA"
  },
  "transcricoes": {}
 }

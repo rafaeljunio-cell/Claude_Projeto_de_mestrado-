@@ -34,7 +34,11 @@
   "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:localizacao_subcelular": "DISCORDA",
   "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:mecanismo": "CONFIRMA",
   "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:especificidade": "CONFIRMA",
-  "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:conservacao": "CONFIRMA"
+  "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:conservacao": "CONFIRMA",
+  "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:genes_alvo_testados": "CONFIRMA"
  },
- "transcricoes": {}
+ "transcricoes": {
+  "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:genes_alvo": "MYB12, CHS",
+  "mipep:P25_Gautam2025_Arabidopsis:miPEP858a:genes_alvo_testados": "MYB12, CHS"
+ }
 }

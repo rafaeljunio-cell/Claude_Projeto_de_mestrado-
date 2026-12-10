@@ -311,7 +311,17 @@
   "orf:P12_Zhou2025_arroz:OsmiPEP528:associated_mirna": "CONFIRMA",
   "orf:P12_Zhou2025_arroz:OsmiPEP528:original_evidence": "CONFIRMA",
   "orf:P12_Zhou2025_arroz:OsmiPEP528:functional_information": "CONFIRMA",
-  "orf:P12_Zhou2025_arroz:OsmiPEP528:tissue_or_cell": "CONFIRMA"
+  "orf:P12_Zhou2025_arroz:OsmiPEP528:tissue_or_cell": "CONFIRMA",
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:genes_alvo_testados": "CONFIRMA",
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:genes_alvo_testados": "CONFIRMA",
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:genes_alvo_testados": "CONFIRMA",
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:genes_alvo_testados": "CONFIRMA",
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:genes_alvo_testados": "CONFIRMA",
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:genes_alvo_testados": "CONFIRMA",
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:genes_alvo_testados": "CONFIRMA",
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:genes_alvo_testados": "CONFIRMA",
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:genes_alvo_testados": "CONFIRMA",
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:genes_alvo_testados": "CONFIRMA"
  },
  "transcricoes": {
   "mipep:P12_Zhou2025_arroz:OsmiPEP162a:sequencia_aa": "MSLLLRTRSVHQMKPFFCGFVDFQRLRPMLVHRQVPRFSVLLGEVKWICRLVAGNIDLNLIHINYMLGAC"

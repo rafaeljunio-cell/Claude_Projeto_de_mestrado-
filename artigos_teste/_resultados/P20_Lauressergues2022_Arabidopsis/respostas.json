@@ -2492,6 +2492,86 @@
   "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:conservacao": {
    "resposta": null,
    "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP156c4:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP162b:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP163:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP167b2:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP169l:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP172b:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP319a2:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP395c4:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:AtmiPEP396a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP156a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BomiPEP167a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP156a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:BrmiPEP167a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:MtmiPEP171b2:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P20_Lauressergues2022_Arabidopsis:miPEP858a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
   }
  }
 }

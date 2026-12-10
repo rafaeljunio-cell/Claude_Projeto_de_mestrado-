@@ -1600,6 +1600,46 @@
   },
   "tabela:P12_Zhou2025_arroz:Supplementary Table 8.xlsx::Sheet1:coluna:ribo_support": {
    "escolha": "NENHUMA"
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP156j:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP168a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP159a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP160e:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP166c:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP169j:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP319b:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP393b:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP528:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P12_Zhou2025_arroz:OsmiPEP162a:genes_alvo_testados": {
+   "resposta": "LOC_Os05g03000; LOC_Os09g26540; LOC_Os03g15230; LOC_Os03g43890",
+   "trecho": "Further analysis of the expression levels of predicted target genes of OsMIR162 demonstrated that LOC_Os05g03000 and LOC_Os09g26540 were significantly upregulated in OsmiPEP162a-KO-1 compared to WT"
   }
  }
 }

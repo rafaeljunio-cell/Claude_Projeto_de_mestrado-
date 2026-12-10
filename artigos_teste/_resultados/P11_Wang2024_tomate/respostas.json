@@ -92,7 +92,7 @@
   },
   "mipep:P11_Wang2024_tomate:miPEP396a:genes_alvo": {
    "resposta": "Sl-GRF1, SlNBSRR, Sl-TGA1, and Sl-PR1",
-   "trecho": "Additionally, we examined the expression levels of miR396a downstream target genes, Sl-GRF1, SlNBSRR, Sl-TGA1, and Sl-PR1."
+   "trecho": "Additionally, we examined the expression levels of miR396a downstream target genes, Sl-GRF1, SlNBSRR, Sl-TGA1, and Sl-PR1. At a concentration of 0.5 μM, the expression levels of Sl-NBSRR and Sl-PR1 showed no significant difference compared to the control group. However, at a concentration of 1.0 μM, all four target genes were significantly downregulated."
   },
   "mipep:P11_Wang2024_tomate:miPEP396a:fenotipo": {
    "resposta": "significantly inhibited the elongation of tomato primary roots",
@@ -141,6 +141,10 @@
   "orf:P11_Wang2024_tomate:miPEP396a:tissue_or_cell": {
    "resposta": "7-week-old WT seedlings",
    "trecho": "(A) Quantification of pri-miR396a, miR396a-5p and miR396a3p in 7-week-old WT seedlings after treat with different concentrations of miPEP396a."
+  },
+  "mipep:P11_Wang2024_tomate:miPEP396a:genes_alvo_testados": {
+   "resposta": "Sl-GRF1, SlNBSRR, Sl-TGA1, and Sl-PR1",
+   "trecho": "Additionally, we examined the expression levels of miR396a downstream target genes, Sl-GRF1, SlNBSRR, Sl-TGA1, and Sl-PR1."
   }
  }
 }

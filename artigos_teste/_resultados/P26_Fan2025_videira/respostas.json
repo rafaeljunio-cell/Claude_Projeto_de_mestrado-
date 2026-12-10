@@ -162,8 +162,9 @@
    "trecho": "Supplementation with miPEP398b led to increased expression of mature vvi-miR398 and decreased expression of its target genes (Fig. 1, F and G)."
   },
   "mipep:P26_Fan2025_videira:miPEP398b:genes_alvo": {
-   "resposta": "decreased expression of its target genes",
-   "trecho": "Supplementation with miPEP398b led to increased expression of mature vvi-miR398 and decreased expression of its target genes (Fig. 1, F and G)."
+   "resposta": "VvCSD1, VvCSD2, VvCOX5b",
+   "figura": "kiaf144_compressed_p2_pagina.png",
+   "trecho": "F, G) The expression of mature vvi-miR398b and its target genes in grapevine plantlets treated with water (Mock) and synthetic miPEP398b (0.5 μM). In D, F, and G) data are shown as mean ± standard deviation (SD) of 3 independent replicates. The asterisks indicate significant differences (*P < 0.05; **P < 0.01, ***P < 0.001 by Student’s t-test)."
   },
   "mipep:P26_Fan2025_videira:miPEP398b:fenotipo": {
    "resposta": "mild leaf damage and higher Fv/Fm",
@@ -196,6 +197,11 @@
   "mipep:P26_Fan2025_videira:miPEP398b:conservacao": {
    "resposta": null,
    "trecho": null
+  },
+  "mipep:P26_Fan2025_videira:miPEP398b:genes_alvo_testados": {
+   "resposta": "VvCSD1, VvCSD2, VvCCS, VvCOX5b",
+   "figura": "kiaf144_compressed_p2_pagina.png",
+   "trecho": "F, G) The expression of mature vvi-miR398b and its target genes in grapevine plantlets treated with water (Mock) and synthetic miPEP398b (0.5 μM). In D, F, and G) data are shown as mean ± standard deviation (SD) of 3 independent replicates. The asterisks indicate significant differences (*P < 0.05; **P < 0.01, ***P < 0.001 by Student’s t-test)."
   }
  }
 }

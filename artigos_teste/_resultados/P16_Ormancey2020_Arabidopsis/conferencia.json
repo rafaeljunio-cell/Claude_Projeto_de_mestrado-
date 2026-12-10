@@ -34,7 +34,8 @@
   "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:localizacao_subcelular": "CONFIRMA",
   "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:mecanismo": "INCERTO",
   "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:especificidade": "CONFIRMA",
-  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:conservacao": "CONFIRMA"
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:conservacao": "CONFIRMA",
+  "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:genes_alvo_testados": "CONFIRMA"
  },
  "transcricoes": {
   "mipep:P16_Ormancey2020_Arabidopsis:miPEP165a:tamanho_aa": "18"

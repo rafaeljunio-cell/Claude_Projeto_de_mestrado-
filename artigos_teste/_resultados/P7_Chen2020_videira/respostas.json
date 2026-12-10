@@ -97,8 +97,9 @@
    "trecho": "The abundance of vvi-miR171 decreased at the beginning of the vvi-miPEP171d1 treatment and then increased with the treatment duration (Fig. 7B)."
   },
   "mipep:P7_Chen2020_videira:vvi-miPEP171d1:genes_alvo": {
-   "resposta": "VvSCL15 and VvSCL27",
-   "trecho": "Then, we scored the abundance of vvi-miR171 and the expression levels of the target genes VvSCL15 and VvSCL27."
+   "resposta": "VvSCL15, VvSCL27",
+   "figura": "paper_p10_img007.png",
+   "trecho": "Figure 7. Effects of vvi-miPEP171d1 on the expression of some vvi-MIRNA genes, vvi-miR171, and VvSCL15 and VvSCL27. A, Accumulation of vviMIR171a, vvi-MIR171d, vvi-MIR171e, vvi-MIR171i, vvi-MIR408, vviMIR159b, vvi-MIR160c, vvi-MIR393a, and vvi-MIR535 mRNAs in grape tissue culture plantlet roots treated with 0.2 μM vvi-miPEP171d1. B, Abundance of vvi-miR171 in grape tissue culture plantlet roots treated with 0.2 μM vvimiPEP171d1. C, Expression of VvSCL15 and VvSCL27 in grape tissue culture plantlet roots treated with 0.2 μM vvimiPEP171d1. Data are plotted as means 6 SD, and error bars represent SD among three biological replicates (n 5 3). Asterisk indicate significance at *P , 0.05 and **P , 0.01, respectively, according to the two-tailed Student’s t test."
   },
   "mipep:P7_Chen2020_videira:vvi-miPEP171d1:fenotipo": {
    "resposta": "the adventitious root number increased under vvimiPEP171d1 treatment, and the length of the adventitious roots became significantly shorter",
@@ -483,6 +484,22 @@
   "orf:P7_Chen2020_videira:ath-miPEP171c:tissue_or_cell": {
    "resposta": null,
    "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:genes_alvo_testados": {
+   "resposta": "VvSCL15 and VvSCL27",
+   "trecho": "Then, we scored the abundance of vvi-miR171 and the expression levels of the target genes VvSCL15 and VvSCL27."
   }
  }
 }

@@ -107,8 +107,8 @@
    "trecho": "These results suggest that exogenous miPEP858a\nmodulates pri-miR858a expression, leading to the enhanced\naccumulation of mature miR858a."
   },
   "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:genes_alvo": {
-   "resposta": "a substantial decrease in transcript levels of the target and associated\ngenes",
-   "trecho": "The\nresults indicated enhanced transcript levels of miR858a and a substantial decrease in transcript levels of the target and associated\ngenes, in agreement with a positive role of miPEP858a in regulating\nmiR858a expression (Fig. 2g,i and Supplementary Fig. 4)."
+   "resposta": "AtMYB12",
+   "trecho": "Also, the expression of miR858a increased significantly, leading to decreased expression of the regulatory target gene (AtMYB12) and associated structural genes (AtCHS and AtFLS1) in seedlings (PromiR858a:ATG1::GUS and PromiR858a:ORF1::GUS) grown on miPEP858a-supplemented media compared with seedlings grown in control media and seedlings grown on NSP (Fig. 3c,d)."
   },
   "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:fenotipo": {
    "resposta": "increase in the root length",
@@ -141,6 +141,10 @@
   "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:conservacao": {
    "resposta": null,
    "trecho": null
+  },
+  "mipep:P15_Sharma2020_Arabidopsis:miPEP858a:genes_alvo_testados": {
+   "resposta": "AtMYB12",
+   "trecho": "c,d, Relative expression of pre-miR858a, AtMYB12, AtCHS and AtFLS1 in five-day-old transgenic seedlings of Pro:GUS::ATG1 (c) and Pro:GUS::ORF1 (d) grown on half-strength MS medium supplemented with water (control), 0.25 µM miPEP858a and 0.25 µM NSP."
   }
  }
 }

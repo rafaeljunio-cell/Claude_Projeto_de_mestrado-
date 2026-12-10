@@ -96,7 +96,7 @@
   },
   "mipep:P10_Guo2024_alamo:miPEP166i:genes_alvo": {
    "resposta": "PagHB8 and PagREV",
-   "trecho": "Among them, the expression of two target genes (PagHB8 and PagREV, P < 0.05) decreased significantly in the T1 stage of miPEP166 treatment (Fig. 5c)"
+   "trecho": "Among them, the expression of two target genes (PagHB8 and PagREV, P < 0.05) decreased significantly in the T1 stage of miPEP166 treatment (Fig. 5c), and a region of their START domain was nearly perfect complementary to the miR166i sequence (Fig. 5d)."
   },
   "mipep:P10_Guo2024_alamo:miPEP166i:fenotipo": {
    "resposta": "a significant increase in the length and number of adventitious roots",
@@ -145,6 +145,10 @@
   "orf:P10_Guo2024_alamo:miPEP166i:tissue_or_cell": {
    "resposta": "84 K poplar stem explants",
    "trecho": "After culturing 84 K poplar stem explants on treated MS for 24 h, the bottom 1 cm stem segments were collected for detecting the expression of primiR166i and miRNA166i."
+  },
+  "mipep:P10_Guo2024_alamo:miPEP166i:genes_alvo_testados": {
+   "resposta": "16 HD-ZIP III genes",
+   "trecho": "As a result, we found that the expression of 16 HD-ZIP III genes showed a downward trend during adventitious root development (Fig. S4)."
   }
  }
 }

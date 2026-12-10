@@ -2,7 +2,7 @@
 
 ORFs: 4 | ok: 4 | aviso: 0 | erro: 0 | tabelas com ORFs: 0/0 | captação: claude-code / respostas.json
 
-miPEPs: 4 (AtmiPEP164b, AtmiPEP397a, BvmiPEP164b, BomiPEP397a) | ok: 0 | aviso: 1 | erro: 3. Detalhes em P19_Ormancey2021_agronomia_mipeps.xlsx.
+miPEPs: 4 (AtmiPEP164b, AtmiPEP397a, BvmiPEP164b, BomiPEP397a) | ok: 0 | aviso: 4 | erro: 0. Detalhes em P19_Ormancey2021_agronomia_mipeps.xlsx.
 Conferente: 20 decisões da IA revisadas; concordância 100% (20 confirmadas, 0 discordâncias, 0 incertas). Detalhes em conferencia.csv.
 **Alertas do artigo:**
 - [aviso] sem_versao_genoma: Versão do genoma não encontrada; coordenadas ficam ambíguas

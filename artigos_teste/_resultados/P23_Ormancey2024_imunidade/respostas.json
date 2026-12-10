@@ -487,6 +487,22 @@
   "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:conservacao": {
    "resposta": "potentially the closest functional homologue of AtmiPEP169c-h",
    "trecho": "We then focussed on the most active miPEP in tomato, that is SlmiPEP169d, which is potentially the closest functional homologue of AtmiPEP169c-h."
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169c:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP169h:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:miPEP396b:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P23_Ormancey2024_imunidade:SlmiPEP169d:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
   }
  }
 }

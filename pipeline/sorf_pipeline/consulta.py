@@ -147,6 +147,11 @@ def check_literal(ans: Literal_, corpus_sq: str,
         legenda = (ans.trecho or "").strip() if t_sq and t_sq in corpus_sq else None
         return ans.resposta.strip(), tag(fig, figures[fig], legenda), None
     if r_sq not in corpus_sq:
+        # lista de itens espalhados pelo texto ("gene1; gene2; gene3"): cada item precisa
+        # estar no texto, copiado como está
+        itens = [i.strip() for i in ans.resposta.split(";") if i.strip()]
+        if len(itens) >= 2 and all(len(_squash(i)) >= 2 and _squash(i) in corpus_sq for i in itens):
+            return "; ".join(itens), (ans.trecho or "").strip() or None, None
         return None, None, f"resposta não está no texto: {ans.resposta[:80]!r}"
     if t_sq and t_sq not in corpus_sq:
         k = min(40, len(t_sq) // 2)

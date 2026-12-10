@@ -751,3 +751,13 @@ def test_micro_sign_restored_only_where_pdf_used_symbol_font(monkeypatch):
     out = ingest.fix_micro(Path("x.pdf"), pages, notes)[0]
     assert "10 mM" in out and "0.1\nμM" in out and "500 μL" in out and "2 unidade" in notes[0]
     assert _squash("0.1 μM") != _squash("0.1 mM")
+
+
+def test_list_answer_items_checked_one_by_one():
+    from sorf_pipeline.consulta import Literal_, check_literal
+    from sorf_pipeline.validate import _squash
+    corpus = _squash("GeneA and GeneB were upregulated. In addition, GeneC was slightly elevated.")
+    val, _, why = check_literal(Literal_(resposta="GeneA; GeneB; GeneC", trecho="GeneA and GeneB were upregulated."), corpus)
+    assert val == "GeneA; GeneB; GeneC" and why is None
+    val, _, why = check_literal(Literal_(resposta="GeneA; GeneX"), corpus)
+    assert val is None and "não está no texto" in why

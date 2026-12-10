@@ -203,7 +203,14 @@
   "orf:P6_Lauressergues2015_Medicago:miPEP171e:associated_mirna": "CONFIRMA",
   "orf:P6_Lauressergues2015_Medicago:miPEP171e:original_evidence": "DISCORDA",
   "orf:P6_Lauressergues2015_Medicago:miPEP171e:functional_information": "DISCORDA",
-  "orf:P6_Lauressergues2015_Medicago:miPEP171e:tissue_or_cell": "INCERTO"
+  "orf:P6_Lauressergues2015_Medicago:miPEP171e:tissue_or_cell": "INCERTO",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:genes_alvo_testados": "CONFIRMA",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:genes_alvo_testados": "CONFIRMA",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:genes_alvo_testados": "CONFIRMA",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:genes_alvo_testados": "CONFIRMA",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:genes_alvo_testados": "CONFIRMA",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:genes_alvo_testados": "CONFIRMA",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:genes_alvo_testados": "CONFIRMA"
  },
  "transcricoes": {
   "mipep:P6_Lauressergues2015_Medicago:miPEP171b:sequencia_nt": "ATGCTTCTTCATAGGCTCTCCAAATTTTGCAAAATTGAAAGAGACATAGTATATATATCTTAG",
@@ -212,6 +219,7 @@
   "mipep:P6_Lauressergues2015_Medicago:miPEP160b:tamanho_aa": "5",
   "mipep:P6_Lauressergues2015_Medicago:miPEP164a:tamanho_aa": "37",
   "mipep:P6_Lauressergues2015_Medicago:miPEP319a:sequencia_aa": "MNIHTYHHLLFPSLVFHQSSDVPNALSLHIHTYEYIIVVIDPFRITLAFR",
-  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:tamanho_aa": "50"
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:tamanho_aa": "50",
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:genes_alvo": "PHV, PHB, REV"
  }
 }

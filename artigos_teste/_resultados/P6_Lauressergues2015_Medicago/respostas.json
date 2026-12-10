@@ -205,8 +205,9 @@
    "trecho": "Treatment of A. thaliana seedlings with synthetic miPEP165a increased the accumulation of miR165a (Fig. 3b)."
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP165a:genes_alvo": {
-   "resposta": "PHAVOLUTA (PHV), PHABOLUSA (PHB) and REVOLUTA (REV)",
-   "trecho": "c, Quantification of miR165a and of its target genes (PHAVOLUTA (PHV), PHABOLUSA (PHB) and REVOLUTA (REV))5 in seedlings treated with water or with synthetic miPEP165a."
+   "resposta": "PHV, PHB, REV",
+   "figura": "paper_p3_pagina.png",
+   "trecho": "Figure 3 | Expression and effect of A. thaliana miPEP165a. a, Immunobloting of miPEP165a in wild-type (Col-0) and in miPEP165a overexpressing seedlings. b, Northern blot analysis of miR165a in seedlings treated with water or with synthetic miPEP165a. (a, b, see full scan blots in Supplementary Information.) c, Quantification of miR165a and of its target genes (PHAVOLUTA (PHV), PHABOLUSA (PHB) and REVOLUTA (REV))5 in seedlings treated with water or with synthetic miPEP165a. Darker bars represent increasing concentration of miPEP165a. One representative experiment of three (a) or four (b) performed is shown. Error bars, s.e.m.; asterisks, significant difference according to a Kruskal–Wallis test; n 5 10 seedlings, P , 0.05."
   },
   "mipep:P6_Lauressergues2015_Medicago:miPEP165a:fenotipo": {
    "resposta": "increase of root length",
@@ -836,6 +837,34 @@
   "orf:P6_Lauressergues2015_Medicago:miPEP171e:tissue_or_cell": {
    "resposta": null,
    "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171b:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP160b:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP164a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP319a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP169d:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP171e:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
+  },
+  "mipep:P6_Lauressergues2015_Medicago:miPEP165a:genes_alvo_testados": {
+   "resposta": "PHAVOLUTA (PHV), PHABOLUSA (PHB) and REVOLUTA (REV)",
+   "trecho": "c, Quantification of miR165a and of its target genes (PHAVOLUTA (PHV), PHABOLUSA (PHB) and REVOLUTA (REV))5 in seedlings treated with water or with synthetic miPEP165a."
   }
  }
 }

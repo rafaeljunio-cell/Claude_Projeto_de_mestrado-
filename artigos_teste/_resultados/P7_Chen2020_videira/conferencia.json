@@ -118,7 +118,13 @@
   "orf:P7_Chen2020_videira:ath-miPEP171c:associated_mirna": "CONFIRMA",
   "orf:P7_Chen2020_videira:ath-miPEP171c:original_evidence": "DISCORDA",
   "orf:P7_Chen2020_videira:ath-miPEP171c:functional_information": "CONFIRMA",
-  "orf:P7_Chen2020_videira:ath-miPEP171c:tissue_or_cell": "DISCORDA"
+  "orf:P7_Chen2020_videira:ath-miPEP171c:tissue_or_cell": "DISCORDA",
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d2:genes_alvo_testados": "CONFIRMA",
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d3:genes_alvo_testados": "CONFIRMA",
+  "mipep:P7_Chen2020_videira:ath-miPEP171c:genes_alvo_testados": "CONFIRMA",
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:genes_alvo_testados": "CONFIRMA"
  },
- "transcricoes": {}
+ "transcricoes": {
+  "mipep:P7_Chen2020_videira:vvi-miPEP171d1:genes_alvo": "VvSCL15, VvSCL27"
+ }
 }

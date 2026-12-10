@@ -1,4 +1,4 @@
-﻿artigo,mipep,origem,DOI,paper_title,especie_artigo,especie,pri_mirna,mirna_maduro,gene_mir,posicao_orf,sequencia_aa,tamanho_aa,sequencia_nt,codon_inicio,evidencia_traducao,peptideo_sintetico,concentracao,superexpressao,efeito_pri_mirna,efeito_mirna_maduro,genes_alvo,fenotipo,funcao_biologica,tecido,condicao,localizacao_subcelular,mecanismo,especificidade,conservacao,tamanho_aa_contado,comeca_com_M,traducao_confere,paginas,campos_preenchidos,conferente,status,alertas
+﻿artigo,mipep,origem,DOI,paper_title,especie_artigo,especie,pri_mirna,mirna_maduro,gene_mir,posicao_orf,sequencia_aa,tamanho_aa,sequencia_nt,codon_inicio,evidencia_traducao,peptideo_sintetico,concentracao,superexpressao,efeito_pri_mirna,efeito_mirna_maduro,genes_alvo,genes_alvo_testados,fenotipo,funcao_biologica,tecido,condicao,localizacao_subcelular,mecanismo,especificidade,conservacao,tamanho_aa_contado,comeca_com_M,traducao_confere,paginas,campos_preenchidos,conferente,status,alertas
 P15_Sharma2020_Arabidopsis,miPEP858a,texto,10.1038/s41477-020-00769-x,"Primary transcript of miR858 encodes regulatory
 peptide and controls flavonoid biosynthesis and
 development in Arabidopsis",Arabidopsis thaliana,Arabidopsis thaliana,pri-miR858a,miR858a,NA,"a 1,000-base-pair
@@ -7,8 +7,7 @@ acid residues",NA,ATG1,"Histochemical
 GUS staining demonstrated that ORF1 is translated in planta and
 encodes miPEP858",diluted in the agar medium or in water,0.1 to 0.25 μM,"transgenic plants overexpressing AtmiPEP858a under the control
 of the CaMV35S promoter",increase in the root length and the expression of pri-miR858a,"leading to the enhanced
-accumulation of mature miR858a","a substantial decrease in transcript levels of the target and associated
-genes",increase in the root length,"exerting control over plant development
+accumulation of mature miR858a",AtMYB12,AtMYB12,increase in the root length,"exerting control over plant development
 and the phenylpropanoid pathway",Arabidopsis roots,half-strength MS medium supplemented with water (control) or different concentrations of miPEP858a,localized to vascular bundles,"miPEP858a regulates its own promoter activity
 and increases the transcription of the miR858a gene","no significant changes in the expression of these miRNAs in response
-to the supplementation with miPEP858a in the growth media",NA,44,sim,NA,"1,2,3,4,6,11",21/24,"22 confirma, 2 discorda, 0 incerto",aviso,genes_alvo: conferente discorda | localizacao_subcelular: conferente discorda
+to the supplementation with miPEP858a in the growth media",NA,44,sim,NA,"1,2,3,4,6,11",22/25,"24 confirma, 1 discorda, 0 incerto",aviso,localizacao_subcelular: conferente discorda

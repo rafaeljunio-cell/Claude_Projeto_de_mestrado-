@@ -145,6 +145,10 @@
   "mipep:P17_Erokhina2020_Brassicaceae:miPEP156a:conservacao": {
    "resposta": "11 genera in the Brassicaceae family",
    "trecho": "representatives of 11 genera in the Brassicaceae family (Morozov et al., 2019). The"
+  },
+  "mipep:P17_Erokhina2020_Brassicaceae:miPEP156a:genes_alvo_testados": {
+   "resposta": null,
+   "trecho": null
   }
  }
 }

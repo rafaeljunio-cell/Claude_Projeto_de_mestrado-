@@ -1,4 +1,5 @@
-{"vereditos": {
+{
+ "vereditos": {
   "campo:P11_Wang2024_tomate:paper_title": "CONFIRMA",
   "campo:P11_Wang2024_tomate:paper_citation": "CONFIRMA",
   "campo:P11_Wang2024_tomate:original_genome_version": "CONFIRMA",
@@ -33,5 +34,8 @@
   "orf:P11_Wang2024_tomate:miPEP396a:associated_mirna": "CONFIRMA",
   "orf:P11_Wang2024_tomate:miPEP396a:original_evidence": "CONFIRMA",
   "orf:P11_Wang2024_tomate:miPEP396a:functional_information": "CONFIRMA",
-  "orf:P11_Wang2024_tomate:miPEP396a:tissue_or_cell": "CONFIRMA"
-}}
+  "orf:P11_Wang2024_tomate:miPEP396a:tissue_or_cell": "CONFIRMA",
+  "mipep:P11_Wang2024_tomate:miPEP396a:genes_alvo_testados": "CONFIRMA"
+ },
+ "transcricoes": {}
+}
